@@ -1,0 +1,241 @@
+/* ==========================================================================
+   [NAMA PERUSAHAAN COCOFIBER] - Custom Styles & Design Tokens
+   Color Palette:
+   - Espresso Deep: #2A180E / #3B2314
+   - Warm Cocoa:    #5C3A21
+   - Gold Accent:   #D4AF37 / #C59B27
+   - Warm Ivory:    #FAF7F2
+   - Clean White:   #FFFFFF
+   ========================================================================== */
+
+:root {
+  --espresso-950: #2A180E;
+  --espresso-900: #3B2314;
+  --cocoa-700: #5C3A21;
+  --gold-500: #D4AF37;
+  --gold-600: #C59B27;
+  --ivory-50: #FAF7F2;
+  --white: #FFFFFF;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--ivory-50);
+  color: var(--espresso-950);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, .font-display {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* Subtle natural weave / organic dot accent background */
+.bg-espresso-weave {
+  background-color: var(--espresso-950);
+  background-image:
+    radial-gradient(rgba(212, 175, 55, 0.08) 1px, transparent 1px),
+    linear-gradient(135deg, rgba(59, 35, 20, 0.92) 0%, rgba(42, 24, 14, 0.98) 100%);
+  background-size: 26px 26px, 100% 100%;
+}
+
+.bg-gold-shimmer {
+  background: linear-gradient(135deg, #D4AF37 0%, #E7CA66 48%, #C59B27 100%);
+}
+
+/* Sticky Header states */
+.site-header {
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.site-header.scrolled {
+  background-color: rgba(42, 24, 14, 0.97);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px -10px rgba(24, 13, 7, 0.45);
+  border-bottom-color: rgba(212, 175, 55, 0.25);
+}
+
+/* Scroll-spy active nav underline */
+.nav-link {
+  position: relative;
+  transition: color 0.25s ease;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 2px;
+  background-color: var(--gold-500);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.25s ease;
+  border-radius: 9999px;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  transform: scaleX(1);
+}
+
+.nav-link.active {
+  color: #F4DE8A;
+}
+
+/* Product Card hover & filter animation */
+.product-card {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.3s ease,
+              border-color 0.3s ease,
+              opacity 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 36px -14px rgba(42, 24, 14, 0.16);
+  border-color: rgba(212, 175, 55, 0.65);
+}
+
+.product-card-img {
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.product-card:hover .product-card-img {
+  transform: scale(1.05);
+}
+
+/* Filter Pill Buttons */
+.filter-btn {
+  transition: all 0.22s ease;
+}
+
+.filter-btn.active {
+  background-color: var(--espresso-900);
+  color: #FAF7F2;
+  border-color: var(--espresso-900);
+  box-shadow: 0 6px 16px -4px rgba(59, 35, 20, 0.35);
+}
+
+/* Smooth CSS Grid Accordion for FAQ */
+.faq-content {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.faq-item[data-open="true"] .faq-content {
+  grid-template-rows: 1fr;
+}
+
+.faq-inner {
+  overflow: hidden;
+}
+
+.faq-chevron {
+  transition: transform 0.28s ease;
+}
+
+.faq-item[data-open="true"] .faq-chevron {
+  transform: rotate(180deg);
+}
+
+.faq-item[data-open="true"] {
+  border-color: rgba(212, 175, 55, 0.65);
+  box-shadow: 0 10px 25px -10px rgba(42, 24, 14, 0.1);
+}
+
+/* Modal & Lightbox transitions */
+.modal-overlay {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.26s ease;
+}
+
+.modal-overlay.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.modal-panel {
+  transform: translateY(18px) scale(0.98);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.modal-overlay.open .modal-panel {
+  transform: translateY(0) scale(1);
+}
+
+/* Custom Range Input (Gold & Espresso) */
+input[type="range"].cocofiber-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: rgba(212, 175, 55, 0.25);
+  outline: none;
+}
+
+input[type="range"].cocofiber-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: var(--gold-500);
+  border: 3px solid var(--espresso-950);
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+input[type="range"].cocofiber-range::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+  background: #E7CA66;
+}
+
+input[type="range"].cocofiber-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: var(--gold-500);
+  border: 3px solid var(--espresso-950);
+  cursor: pointer;
+}
+
+/* Brief pulse highlight when RFQ field is auto-populated */
+@keyframes rfqHighlight {
+  0% {
+    box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.65);
+    border-color: #D4AF37;
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(212, 175, 55, 0);
+    border-color: #D4AF37;
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(212, 175, 55, 0);
+  }
+}
+
+.rfq-autofill-flash {
+  animation: rfqHighlight 1.4s ease-out;
+}
+
+/* Subtle section reveal */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-on-scroll.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}

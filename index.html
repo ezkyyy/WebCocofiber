@@ -1,0 +1,1419 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>[NAMA PERUSAHAAN COCOFIBER] — Indonesian Cocofiber Exporter &amp; B2B Supplier</title>
+  <meta name="description"
+    content="[NAMA PERUSAHAAN COCOFIBER] adalah eksportir dan produsen serat sabut kelapa (cocofiber / coir fiber) terpercaya dari Indonesia untuk industri matras, geotekstil, sikat, hortikultura, dan komposit global." />
+
+  <!-- Google Fonts: Playfair Display (Authoritative Headings) & Plus Jakarta Sans (Clean B2B UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN with Custom Brand Palette -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            espresso: {
+              950: '#2A180E',
+              900: '#3B2314',
+              800: '#4A2C19'
+            },
+            cocoa: {
+              700: '#5C3A21',
+              600: '#6F482B',
+              100: '#EFE6DC'
+            },
+            gold: {
+              400: '#E7CA66',
+              500: '#D4AF37',
+              600: '#C59B27',
+              700: '#A67E1B'
+            },
+            ivory: {
+              50: '#FAF7F2',
+              100: '#F3ECE2',
+              200: '#E5DACB'
+            }
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body class="bg-ivory-50 text-espresso-950 selection:bg-gold-500 selection:text-espresso-950">
+
+  <!-- ========================================================================
+       1. HEADER / STICKY NAVIGATION
+       ======================================================================== -->
+  <header id="site-header"
+    class="site-header fixed top-0 inset-x-0 z-50 border-b border-gold-500/15 bg-espresso-950/85 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+          <div
+            class="w-10 h-10 rounded-lg bg-gradient-to-br from-gold-500 to-gold-600 flex items-center justify-center shadow-md shadow-black/30 ring-1 ring-gold-400/50 group-hover:scale-105 transition-transform">
+            <!-- Coir Fiber Emblem SVG -->
+            <svg class="w-6 h-6 text-espresso-950" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 2C7.5 6 5 10.5 5 14.5A7 7 0 0 0 19 14.5C19 10.5 16.5 6 12 2Z" />
+              <path d="M12 7v14" />
+              <path d="M9 12c1.2 1 2.2 2 3 3.5" />
+              <path d="M15 10.5c-1.2 1-2.2 2-3 3.5" />
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <span
+              class="block font-display text-base sm:text-lg font-bold tracking-wide text-white group-hover:text-gold-400 transition-colors">
+              [NAMA <span class="text-gold-500">PERUSAHAAN]</span>
+            </span>
+            <span class="block text-[10px] sm:text-[11px] uppercase tracking-[0.2em] text-ivory-200/75">
+              Indonesian Cocofiber Exporter
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary Navigation"
+          class="hidden lg:flex items-center gap-7 text-sm font-medium text-ivory-100/90">
+          <a href="#home" class="nav-link active" data-section="home">Home</a>
+          <a href="#about" class="nav-link" data-section="about">About</a>
+          <a href="#products" class="nav-link" data-section="products">Products</a>
+          <a href="#calculator" class="nav-link" data-section="calculator">Calculator</a>
+          <a href="#gallery" class="nav-link" data-section="gallery">Gallery</a>
+          <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        </nav>
+
+        <!-- Desktop CTA & Mobile Trigger -->
+        <div class="flex items-center gap-3">
+          <a href="#contact"
+            class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-gradient-to-r from-gold-500 to-gold-600 text-espresso-950 font-semibold text-sm shadow-lg shadow-black/25 hover:from-gold-400 hover:to-gold-500 hover:-translate-y-0.5 transition-all">
+            <span>Request Quote</span>
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"
+              aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+            </svg>
+          </a>
+
+          <!-- Mobile Hamburger -->
+          <button id="mobile-menu-btn" type="button"
+            class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-lg text-ivory-100 hover:text-gold-400 hover:bg-espresso-800/70 border border-gold-500/25 transition-colors"
+            aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+            <svg id="menu-icon-open" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+              stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+              stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Drawer -->
+    <div id="mobile-menu" class="lg:hidden hidden border-t border-gold-500/20 bg-espresso-950/98 backdrop-blur-lg">
+      <div class="px-4 py-5 space-y-2 text-sm font-medium text-ivory-100">
+        <a href="#home"
+          class="mobile-nav-link block px-4 py-2.5 rounded-lg hover:bg-espresso-800 hover:text-gold-400 transition-colors">Home</a>
+        <a href="#about"
+          class="mobile-nav-link block px-4 py-2.5 rounded-lg hover:bg-espresso-800 hover:text-gold-400 transition-colors">About</a>
+        <a href="#products"
+          class="mobile-nav-link block px-4 py-2.5 rounded-lg hover:bg-espresso-800 hover:text-gold-400 transition-colors">Products</a>
+        <a href="#calculator"
+          class="mobile-nav-link block px-4 py-2.5 rounded-lg hover:bg-espresso-800 hover:text-gold-400 transition-colors">Calculator</a>
+        <a href="#gallery"
+          class="mobile-nav-link block px-4 py-2.5 rounded-lg hover:bg-espresso-800 hover:text-gold-400 transition-colors">Gallery</a>
+        <a href="#contact"
+          class="mobile-nav-link block px-4 py-2.5 rounded-lg hover:bg-espresso-800 hover:text-gold-400 transition-colors">Contact</a>
+        <div class="pt-3">
+          <a href="#contact"
+            class="mobile-nav-link flex items-center justify-center gap-2 w-full px-5 py-3 rounded-lg bg-gradient-to-r from-gold-500 to-gold-600 text-espresso-950 font-semibold">
+            Request Quote
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================================================================
+         2. HERO SECTION
+         ====================================================================== -->
+    <section id="home" class="relative min-h-[92vh] flex items-center pt-28 pb-20 overflow-hidden bg-espresso-950">
+      <!-- Background Image -->
+      <img src="assets/images/hero-cocofiber.jpg" alt="Serat sabut kelapa alami Indonesia kualitas ekspor"
+        class="absolute inset-0 w-full h-full object-cover object-center scale-105 opacity-65" />
+      <!-- Deep Espresso Gradient Overlay -->
+      <div class="absolute inset-0 bg-gradient-to-r from-espresso-950 via-espresso-950/90 to-espresso-900/65"
+        aria-hidden="true"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-espresso-950 via-transparent to-espresso-950/40"
+        aria-hidden="true"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-8 space-y-7">
+            <!-- Gold Exporter Badge -->
+            <div
+              class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-espresso-900/90 border border-gold-500/45 text-gold-400 text-xs sm:text-sm font-semibold tracking-wide uppercase shadow-md">
+              <span class="w-2 h-2 rounded-full bg-gold-500 animate-pulse"></span>
+              <span>Indonesian Cocofiber Producer &amp; Global B2B Exporter</span>
+            </div>
+
+            <!-- Main Headline -->
+            <h1
+              class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-[1.12] tracking-tight">
+              [NAMA PERUSAHAAN COCOFIBER]
+              <span class="block mt-2 text-2xl sm:text-3xl lg:text-4xl font-semibold text-gold-400">
+                Trusted Indonesian Natural Coir Fiber for Global Industries
+              </span>
+            </h1>
+
+            <!-- Value Proposition -->
+            <p class="text-base sm:text-lg text-ivory-100/90 max-w-2xl leading-relaxed">
+              Pemasok dan eksportir serat sabut kelapa (<em>cocofiber / coir fiber</em>) langsung dari sentra perkebunan
+              kelapa Indonesia. Menghadirkan serat tersortir dengan kadar air terkontrol, impuritas rendah, dan
+              pengemasan bal press hidrolik berstandar kontainer ekspor untuk manufaktur matras, geotekstil, sikat
+              industri, hortikultura, dan komposit alami.
+            </p>
+
+            <!-- Hero CTAs -->
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#contact"
+                class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-xl bg-gradient-to-r from-gold-500 to-gold-600 text-espresso-950 font-bold text-sm sm:text-base shadow-xl shadow-black/35 hover:from-gold-400 hover:to-gold-500 hover:-translate-y-0.5 transition-all">
+                <span>Request Export Quote</span>
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                </svg>
+              </a>
+              <a href="#products"
+                class="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-espresso-900/75 text-white border border-gold-500/40 font-semibold text-sm sm:text-base hover:bg-espresso-800 hover:border-gold-400 transition-all">
+                <span>Lihat Katalog Grade</span>
+              </a>
+              <a href="#calculator"
+                class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl text-gold-400 hover:text-gold-300 font-semibold text-sm transition-colors">
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                </svg>
+                <span>Hitung Muatan Kontainer</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Highlight Spec Card -->
+          <div class="lg:col-span-4">
+            <div
+              class="rounded-2xl bg-espresso-950/85 backdrop-blur-md border border-gold-500/35 p-6 sm:p-7 shadow-2xl space-y-5">
+              <div class="flex items-center justify-between border-b border-gold-500/20 pb-4">
+                <div>
+                  <p class="text-xs uppercase tracking-widest text-gold-400 font-semibold">Export Readiness</p>
+                  <h2 class="font-display text-xl text-white font-bold mt-0.5">Standard Quality Matrix</h2>
+                </div>
+                <span
+                  class="px-2.5 py-1 rounded-md bg-gold-500/15 text-gold-400 text-xs font-semibold border border-gold-500/30">
+                  HS 5305.00
+                </span>
+              </div>
+
+              <dl class="grid grid-cols-2 gap-4 text-sm">
+                <div class="p-3 rounded-xl bg-espresso-900/70 border border-white/5">
+                  <dt class="text-ivory-200/70 text-xs">Moisture Content</dt>
+                  <dd class="text-white font-bold text-base mt-1">14% – 18% Max</dd>
+                </div>
+                <div class="p-3 rounded-xl bg-espresso-900/70 border border-white/5">
+                  <dt class="text-ivory-200/70 text-xs">Impurity / Dust</dt>
+                  <dd class="text-white font-bold text-base mt-1">2% – 5% Max</dd>
+                </div>
+                <div class="p-3 rounded-xl bg-espresso-900/70 border border-white/5">
+                  <dt class="text-ivory-200/70 text-xs">40ft HC Loadability</dt>
+                  <dd class="text-gold-400 font-bold text-base mt-1">Up to 24.5 MT</dd>
+                </div>
+                <div class="p-3 rounded-xl bg-espresso-900/70 border border-white/5">
+                  <dt class="text-ivory-200/70 text-xs">Shipping Terms</dt>
+                  <dd class="text-white font-bold text-base mt-1">EXW / FOB / CIF</dd>
+                </div>
+              </dl>
+
+              <p class="text-xs text-ivory-200/80 leading-relaxed">
+                Dilengkapi <span class="text-gold-400 font-medium">Phytosanitary Certificate</span>, <span
+                  class="text-gold-400 font-medium">Certificate of Origin (COO)</span>, dan inspeksi QC pra-muat untuk
+                memastikan kelancaran bea cukai di pelabuhan tujuan.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. COMPANY OVERVIEW (ABOUT)
+         ====================================================================== -->
+    <section id="about" class="py-20 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+          <!-- Text Profile -->
+          <div class="lg:col-span-6 space-y-6 reveal-on-scroll">
+            <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-gold-600">
+              <span class="w-8 h-0.5 bg-gold-500"></span>
+              <span>Company Overview</span>
+            </div>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-espresso-950 leading-tight">
+              Produsen &amp; Eksportir Cocofiber Indonesia untuk Rantai Pasok Industri Global
+            </h2>
+            <p class="text-cocoa-700 leading-relaxed">
+              <strong class="text-espresso-950">[NAMA PERUSAHAAN COCOFIBER]</strong> bermitra langsung dengan jaringan
+              petani dan sentra pengolahan sabut kelapa terkemuka di Indonesia. Kami memproduksi berbagai grade
+              cocofiber berkualitas konsisten yang siap memenuhi standar spesifikasi pabrik di Asia Timur, Timur Tengah,
+              Eropa, dan Amerika Utara.
+            </p>
+            <p class="text-cocoa-700 leading-relaxed">
+              Setiap batch melalui proses <em>decortication</em>, pengayakan (<em>rotary sieving</em>), pengeringan
+              terkontrol, hingga pengepakan bal press hidrolik agar siap diaplikasikan pada berbagai sektor industri:
+            </p>
+
+            <!-- Target Industrial Sectors -->
+            <div class="grid sm:grid-cols-2 gap-3 pt-1">
+              <div class="flex items-start gap-3 p-3.5 rounded-xl bg-ivory-50 border border-ivory-200">
+                <span class="w-2.5 h-2.5 mt-1.5 rounded-full bg-gold-500 shrink-0"></span>
+                <div>
+                  <h3 class="font-sans font-bold text-sm text-espresso-950">Matras &amp; Jok Otomotif</h3>
+                  <p class="text-xs text-cocoa-700 mt-0.5">Rubberized coir pad, kasur ortopedi, &amp; bantalan kursi.
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3 p-3.5 rounded-xl bg-ivory-50 border border-ivory-200">
+                <span class="w-2.5 h-2.5 mt-1.5 rounded-full bg-gold-500 shrink-0"></span>
+                <div>
+                  <h3 class="font-sans font-bold text-sm text-espresso-950">Geotekstil &amp; Sipil</h3>
+                  <p class="text-xs text-cocoa-700 mt-0.5">Coir geotextile mat, pengendali erosi lereng, &amp; bio-roll.
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3 p-3.5 rounded-xl bg-ivory-50 border border-ivory-200">
+                <span class="w-2.5 h-2.5 mt-1.5 rounded-full bg-gold-500 shrink-0"></span>
+                <div>
+                  <h3 class="font-sans font-bold text-sm text-espresso-950">Sikat Industri &amp; Tali</h3>
+                  <p class="text-xs text-cocoa-700 mt-0.5">Bristle fiber tahan abrasi untuk sapu, sikat, &amp; coir
+                    twine.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3 p-3.5 rounded-xl bg-ivory-50 border border-ivory-200">
+                <span class="w-2.5 h-2.5 mt-1.5 rounded-full bg-gold-500 shrink-0"></span>
+                <div>
+                  <h3 class="font-sans font-bold text-sm text-espresso-950">Hortikultura &amp; Komposit</h3>
+                  <p class="text-xs text-cocoa-700 mt-0.5">Mulsa organik, coir pot liner, &amp; material biokomposit.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Supporting Photo Collage (Raw Material, Processing, Baled Warehouse) -->
+          <div class="lg:col-span-6 reveal-on-scroll">
+            <div class="grid grid-cols-12 gap-4">
+              <div class="col-span-7 relative rounded-2xl overflow-hidden shadow-lg border border-ivory-200 group">
+                <img src="assets/images/baled-cocofiber.jpg" alt="Bal press cocofiber standar ekspor di gudang"
+                  class="w-full h-72 sm:h-80 object-cover group-hover:scale-105 transition-transform duration-500" />
+                <div
+                  class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-espresso-950/90 via-espresso-950/50 to-transparent">
+                  <span class="text-[11px] uppercase tracking-wider text-gold-400 font-semibold">Warehouse &amp;
+                    Baling</span>
+                  <p class="text-white text-sm font-semibold">Bal Press Hidrolik Palletized</p>
+                </div>
+              </div>
+              <div class="col-span-5 flex flex-col gap-4">
+                <div class="relative rounded-2xl overflow-hidden shadow-md border border-ivory-200 group flex-1">
+                  <img src="assets/images/raw-cocofiber.jpg" alt="Bahan baku serat sabut kelapa pilihan"
+                    class="w-full h-36 sm:h-[152px] object-cover group-hover:scale-105 transition-transform duration-500" />
+                  <div class="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-espresso-950/90 to-transparent">
+                    <p class="text-white text-xs font-semibold">Bahan Baku Tersortir</p>
+                  </div>
+                </div>
+                <div class="relative rounded-2xl overflow-hidden shadow-md border border-ivory-200 group flex-1">
+                  <img src="assets/images/processing-cocofiber.jpg" alt="Proses pengolahan dan pengayakan cocofiber"
+                    class="w-full h-36 sm:h-[152px] object-cover group-hover:scale-105 transition-transform duration-500" />
+                  <div class="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-espresso-950/90 to-transparent">
+                    <p class="text-white text-xs font-semibold">Proses Decortication &amp; QC</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. WHAT WE PROVIDE (RINGKASAN PRODUK)
+         ====================================================================== -->
+    <section class="py-20 bg-ivory-50 border-y border-ivory-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal-on-scroll">
+          <div class="max-w-2xl space-y-3">
+            <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-gold-600">
+              <span class="w-8 h-0.5 bg-gold-500"></span>
+              <span>What We Provide</span>
+            </div>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-espresso-950">
+              Lini Produk Utama Cocofiber Standar Ekspor
+            </h2>
+            <p class="text-cocoa-700">
+              Tersedia dalam berbagai bentuk pengolahan dan kepadatan kemasan untuk menyesuaikan kebutuhan mesin
+              produksi serta efisiensi kapasitas muatan kontainer Anda.
+            </p>
+          </div>
+          <a href="#products"
+            class="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl bg-espresso-900 text-white font-semibold text-sm hover:bg-espresso-950 border border-gold-500/40 shadow-md hover:-translate-y-0.5 transition-all shrink-0">
+            <span>Explore Our Products</span>
+            <svg class="w-4 h-4 text-gold-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- 4 Summary Product Line Cards -->
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 reveal-on-scroll">
+          <div
+            class="bg-white rounded-2xl p-6 border border-ivory-200 hover:border-gold-500/70 shadow-sm hover:shadow-xl transition-all group">
+            <div
+              class="w-12 h-12 rounded-xl bg-espresso-900 text-gold-400 flex items-center justify-center mb-5 group-hover:bg-gold-500 group-hover:text-espresso-950 transition-colors">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-espresso-950 mb-2">Raw / Natural Fiber</h3>
+            <p class="text-sm text-cocoa-700 leading-relaxed mb-4">
+              Serat sabut alami berwarna cokelat keemasan dengan panjang 10–30 cm untuk tali, keset tenun, dan
+              geotekstil.
+            </p>
+            <span class="text-xs font-semibold text-gold-600 uppercase tracking-wider">Long &amp; Medium Staple</span>
+          </div>
+
+          <div
+            class="bg-white rounded-2xl p-6 border border-ivory-200 hover:border-gold-500/70 shadow-sm hover:shadow-xl transition-all group">
+            <div
+              class="w-12 h-12 rounded-xl bg-espresso-900 text-gold-400 flex items-center justify-center mb-5 group-hover:bg-gold-500 group-hover:text-espresso-950 transition-colors">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-espresso-950 mb-2">Compressed Baled Fiber</h3>
+            <p class="text-sm text-cocoa-700 leading-relaxed mb-4">
+              Bal press hidrolik 100–120 kg yang padat dan rapi dengan strapping PP/baja untuk memaksimalkan tonase 40ft
+              HC.
+            </p>
+            <span class="text-xs font-semibold text-gold-600 uppercase tracking-wider">Up to 24.5 MT / 40ft HC</span>
+          </div>
+
+          <div
+            class="bg-white rounded-2xl p-6 border border-ivory-200 hover:border-gold-500/70 shadow-sm hover:shadow-xl transition-all group">
+            <div
+              class="w-12 h-12 rounded-xl bg-espresso-900 text-gold-400 flex items-center justify-center mb-5 group-hover:bg-gold-500 group-hover:text-espresso-950 transition-colors">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-espresso-950 mb-2">Curled / Twisted Fiber</h3>
+            <p class="text-sm text-cocoa-700 leading-relaxed mb-4">
+              Untaian serat sabut yang dipintal menjadi gulungan berdaya pegas tinggi untuk bahan baku rubberized coir
+              mattress.
+            </p>
+            <span class="text-xs font-semibold text-gold-600 uppercase tracking-wider">High Spring Elasticity</span>
+          </div>
+
+          <div
+            class="bg-white rounded-2xl p-6 border border-ivory-200 hover:border-gold-500/70 shadow-sm hover:shadow-xl transition-all group">
+            <div
+              class="w-12 h-12 rounded-xl bg-espresso-900 text-gold-400 flex items-center justify-center mb-5 group-hover:bg-gold-500 group-hover:text-espresso-950 transition-colors">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M3 10h18M3 14h18m-9-4v8m-7 0h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-espresso-950 mb-2">Mattress / Short Fiber</h3>
+            <p class="text-sm text-cocoa-700 leading-relaxed mb-4">
+              Serat pendek hingga menengah dengan kadar debu rendah untuk matras, felt jarum, papan insulasi, dan
+              hortikultura.
+            </p>
+            <span class="text-xs font-semibold text-gold-600 uppercase tracking-wider">Low Dust &amp; Clean
+              Sieved</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. WHY CHOOSE US
+         ====================================================================== -->
+    <section class="py-20 bg-espresso-weave text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto space-y-3 mb-14 reveal-on-scroll">
+          <span class="inline-block text-xs font-bold uppercase tracking-[0.22em] text-gold-400">
+            Why Partner With Us
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-white">
+            Keunggulan Kompetitif untuk Importir &amp; Manufaktur Global
+          </h2>
+          <p class="text-ivory-200/80 text-sm sm:text-base">
+            Kami memprioritaskan konsistensi kualitas teknis, keandalan pasokan sepanjang tahun, dan komunikasi ekspor
+            yang profesional.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 reveal-on-scroll">
+          <div
+            class="rounded-2xl bg-espresso-900/75 border border-gold-500/25 p-6 hover:border-gold-500/65 transition-all">
+            <div
+              class="w-11 h-11 rounded-lg bg-gold-500/15 border border-gold-500/40 text-gold-400 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-white mb-2">Kualitas Serat Terjaga &amp; Tersortir</h3>
+            <p class="text-sm text-ivory-200/80 leading-relaxed">
+              Setiap lot diperiksa kadar airnya dengan <em>moisture meter</em> serta disaring berlapis untuk menekan
+              kadar cocopeat dan kotoran.
+            </p>
+          </div>
+
+          <div
+            class="rounded-2xl bg-espresso-900/75 border border-gold-500/25 p-6 hover:border-gold-500/65 transition-all">
+            <div
+              class="w-11 h-11 rounded-lg bg-gold-500/15 border border-gold-500/40 text-gold-400 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-white mb-2">Kontinuitas Suplai Sentra Kelapa</h3>
+            <p class="text-sm text-ivory-200/80 leading-relaxed">
+              Akses langsung ke sentra kelapa produktif di Indonesia memastikan kapasitas produksi stabil untuk kontrak
+              pengiriman bulanan.
+            </p>
+          </div>
+
+          <div
+            class="rounded-2xl bg-espresso-900/75 border border-gold-500/25 p-6 hover:border-gold-500/65 transition-all">
+            <div
+              class="w-11 h-11 rounded-lg bg-gold-500/15 border border-gold-500/40 text-gold-400 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-white mb-2">Pengemasan Standar Ekspor</h3>
+            <p class="text-sm text-ivory-200/80 leading-relaxed">
+              Dikemas dalam bal press hidrolik berlabel batch yang rapi, rapat, dan tahan kelembapan untuk memaksimalkan
+              tonase kontainer.
+            </p>
+          </div>
+
+          <div
+            class="rounded-2xl bg-espresso-900/75 border border-gold-500/25 p-6 hover:border-gold-500/65 transition-all">
+            <div
+              class="w-11 h-11 rounded-lg bg-gold-500/15 border border-gold-500/40 text-gold-400 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-white mb-2">Respon Cepat Buyer Luar Negeri</h3>
+            <p class="text-sm text-ivory-200/80 leading-relaxed">
+              Tim ekspor berdedikasi melayani penawaran harga (FOB/CIF), foto inspeksi muat, pelacakan kapal, dan
+              korespondensi lintas zona waktu.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         6. COMPANY LEGALITY & COMPLIANCE
+         ====================================================================== -->
+    <section class="py-20 bg-white border-b border-ivory-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-start reveal-on-scroll">
+          <div class="lg:col-span-5 space-y-4">
+            <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-gold-600">
+              <span class="w-8 h-0.5 bg-gold-500"></span>
+              <span>Legality &amp; Export Compliance</span>
+            </div>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-espresso-950">
+              Legalitas Resmi &amp; Kepatuhan Dokumen Ekspor Produk Nabati
+            </h2>
+            <p class="text-cocoa-700 leading-relaxed">
+              Keamanan transaksi internasional dimulai dari legalitas usaha yang sah dan kelengkapan sertifikasi ekspor.
+              Seluruh pengiriman <strong class="text-espresso-950">[NAMA PERUSAHAAN COCOFIBER]</strong> mengikuti
+              regulasi kepabeanan Republik Indonesia dan persyaratan karantina negara tujuan.
+            </p>
+            <div class="p-4 rounded-xl bg-ivory-50 border border-gold-500/35 text-xs text-cocoa-700">
+              <strong class="text-espresso-950 block mb-1">Catatan Kustomisasi Legalitas:</strong>
+              Ganti placeholder nomor NIB, NPWP, dan Akta Pendirian PT di bawah ini dengan dokumen resmi perusahaan Anda
+              sebelum dipublikasikan.
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 grid sm:grid-cols-2 gap-5">
+            <div class="p-6 rounded-2xl bg-ivory-50 border border-ivory-200 hover:border-gold-500/60 transition-colors">
+              <div class="flex items-center justify-between mb-3">
+                <span class="px-3 py-1 rounded-full bg-espresso-900 text-gold-400 text-xs font-semibold">Corporate
+                  Entity</span>
+                <svg class="w-5 h-5 text-gold-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                  stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                </svg>
+              </div>
+              <h3 class="font-display text-lg font-bold text-espresso-950">Legalitas Badan Usaha &amp; NIB</h3>
+              <p class="text-sm text-cocoa-700 mt-1.5 leading-relaxed">
+                Terdaftar resmi sebagai badan hukum eksportir Indonesia melalui sistem OSS RBA:
+              </p>
+              <ul class="mt-3 space-y-1 text-xs font-medium text-espresso-900">
+                <li>• NIB: <span class="text-cocoa-700">[0000000000000 - Placeholder]</span></li>
+                <li>• Badan Usaha: <span class="text-cocoa-700">[PT / CV Nama Perusahaan]</span></li>
+                <li>• NPWP &amp; Akses Kepabeanan Ekspor Aktif</li>
+              </ul>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-ivory-50 border border-ivory-200 hover:border-gold-500/60 transition-colors">
+              <div class="flex items-center justify-between mb-3">
+                <span class="px-3 py-1 rounded-full bg-espresso-900 text-gold-400 text-xs font-semibold">Origin &amp;
+                  Tariff</span>
+                <svg class="w-5 h-5 text-gold-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                  stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M3 21v-4m0 0V5a2 2 0 012-2h6.5l1 1H21l-3 6 3 6h-8.5l-1-1H5a2 2 0 00-2 2zm9-13.5V9" />
+                </svg>
+              </div>
+              <h3 class="font-display text-lg font-bold text-espresso-950">Certificate of Origin (COO / SKA)</h3>
+              <p class="text-sm text-cocoa-700 mt-1.5 leading-relaxed">
+                Penerbitan Surat Keterangan Asal resmi dari Kementerian Perdagangan RI (Form E, Form AK, Form IJEPA,
+                Non-Preferential COO) untuk kemudahan tarif bea masuk.
+              </p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-ivory-50 border border-ivory-200 hover:border-gold-500/60 transition-colors">
+              <div class="flex items-center justify-between mb-3">
+                <span class="px-3 py-1 rounded-full bg-espresso-900 text-gold-400 text-xs font-semibold">Plant
+                  Quarantine</span>
+                <svg class="w-5 h-5 text-gold-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                  stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                </svg>
+              </div>
+              <h3 class="font-display text-lg font-bold text-espresso-950">Phytosanitary Certificate</h3>
+              <p class="text-sm text-cocoa-700 mt-1.5 leading-relaxed">
+                Pemeriksaan dan sertifikasi resmi oleh Badan Karantina Indonesia untuk memastikan produk nabati
+                cocofiber bebas hama, jamur, dan tanah sebelum dikapalkan.
+              </p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-ivory-50 border border-ivory-200 hover:border-gold-500/60 transition-colors">
+              <div class="flex items-center justify-between mb-3">
+                <span class="px-3 py-1 rounded-full bg-espresso-900 text-gold-400 text-xs font-semibold">Shipping
+                  Docs</span>
+                <svg class="w-5 h-5 text-gold-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                  stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M8 7v8a2 2 0 002 2h6M8 7V5a2 2 0 012-2h4.586a1 1 0 01.707.293l4.414 4.414a1 1 0 01.293.707V15a2 2 0 01-2 2h-2M8 7H6a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2v-2" />
+                </svg>
+              </div>
+              <h3 class="font-display text-lg font-bold text-espresso-950">Dokumen Ekspor &amp; Fumigasi</h3>
+              <p class="text-sm text-cocoa-700 mt-1.5 leading-relaxed">
+                Commercial Invoice, Detailed Packing List, Bill of Lading (B/L), Fumigation Certificate, serta ISPM-15
+                Wood Packaging Certificate (bila menggunakan palet kayu).
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         7. EXPORT OPERATIONS & LOGISTICS PARTNERS
+         ====================================================================== -->
+    <section class="py-20 bg-ivory-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto space-y-3 mb-12 reveal-on-scroll">
+          <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-gold-600">
+            Global Freight &amp; Delivery
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-espresso-950">
+            Reliable Export Operations and Logistics
+          </h2>
+          <p class="text-cocoa-700">
+            Didukung jaringan pelayaran kontainer internasional dan kurir udara tepercaya dari pelabuhan utama Indonesia
+            (Tanjung Priok, Tanjung Perak, Belawan) ke pelabuhan tujuan Anda.
+          </p>
+        </div>
+
+        <!-- Logistics Partners Logo Grid -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-5 mb-12 reveal-on-scroll">
+          <!-- Maersk -->
+          <div
+            class="bg-white rounded-xl border border-ivory-200 p-5 flex flex-col items-center justify-center gap-2 hover:border-gold-500 hover:shadow-md transition-all">
+            <div class="flex items-center gap-2.5">
+              <svg class="w-7 h-7 text-espresso-900" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="4" fill="#3B2314" />
+                <path d="M12 5l1.6 4.4L18 11l-4.4 1.6L12 17l-1.6-4.4L6 11l4.4-1.6L12 5z" fill="#D4AF37" />
+              </svg>
+              <span class="font-sans font-extrabold tracking-wider text-espresso-950 text-base">MAERSK</span>
+            </div>
+            <span class="text-[11px] text-cocoa-700">Ocean Container Line</span>
+          </div>
+
+          <!-- MSC -->
+          <div
+            class="bg-white rounded-xl border border-ivory-200 p-5 flex flex-col items-center justify-center gap-2 hover:border-gold-500 hover:shadow-md transition-all">
+            <div class="flex items-center gap-2.5">
+              <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" fill="#2A180E" />
+                <text x="12" y="15.5" text-anchor="middle" fill="#D4AF37" font-size="8.5" font-weight="800"
+                  font-family="sans-serif">MSC</text>
+              </svg>
+              <span class="font-sans font-extrabold tracking-wider text-espresso-950 text-base">MSC</span>
+            </div>
+            <span class="text-[11px] text-cocoa-700">Global Sea Freight</span>
+          </div>
+
+          <!-- COSCO -->
+          <div
+            class="bg-white rounded-xl border border-ivory-200 p-5 flex flex-col items-center justify-center gap-2 hover:border-gold-500 hover:shadow-md transition-all">
+            <div class="flex items-center gap-2.5">
+              <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="3" fill="#3B2314" />
+                <path d="M5 14c3-3 11-3 14 0" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" />
+                <circle cx="12" cy="9.5" r="2" fill="#D4AF37" />
+              </svg>
+              <span class="font-sans font-extrabold tracking-wide text-espresso-950 text-base">COSCO</span>
+            </div>
+            <span class="text-[11px] text-cocoa-700">COSCO Shipping</span>
+          </div>
+
+          <!-- Hapag-Lloyd -->
+          <div
+            class="bg-white rounded-xl border border-ivory-200 p-5 flex flex-col items-center justify-center gap-2 hover:border-gold-500 hover:shadow-md transition-all">
+            <div class="flex items-center gap-2">
+              <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="4" fill="#5C3A21" />
+                <path d="M7 16V8m10 8V8M7 12h10" stroke="#D4AF37" stroke-width="2.2" stroke-linecap="round" />
+              </svg>
+              <span class="font-sans font-extrabold text-espresso-950 text-sm sm:text-base">Hapag-Lloyd</span>
+            </div>
+            <span class="text-[11px] text-cocoa-700">Container Liner</span>
+          </div>
+
+          <!-- ONE -->
+          <div
+            class="bg-white rounded-xl border border-ivory-200 p-5 flex flex-col items-center justify-center gap-2 hover:border-gold-500 hover:shadow-md transition-all">
+            <div class="flex items-center gap-2.5">
+              <span
+                class="px-2.5 py-0.5 rounded bg-espresso-900 text-gold-400 font-extrabold text-sm tracking-widest">ONE</span>
+              <span class="font-sans font-bold text-espresso-950 text-sm">Ocean Network</span>
+            </div>
+            <span class="text-[11px] text-cocoa-700">Asia &amp; Europe Routes</span>
+          </div>
+
+          <!-- CMA CGM -->
+          <div
+            class="bg-white rounded-xl border border-ivory-200 p-5 flex flex-col items-center justify-center gap-2 hover:border-gold-500 hover:shadow-md transition-all">
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-gold-500"></span>
+              <span class="font-sans font-extrabold tracking-wide text-espresso-950 text-base">CMA CGM</span>
+            </div>
+            <span class="text-[11px] text-cocoa-700">International Carrier</span>
+          </div>
+
+          <!-- DHL -->
+          <div
+            class="bg-white rounded-xl border border-ivory-200 p-5 flex flex-col items-center justify-center gap-2 hover:border-gold-500 hover:shadow-md transition-all">
+            <div class="flex items-center gap-2">
+              <span
+                class="px-2.5 py-0.5 rounded bg-gold-500 text-espresso-950 font-black italic text-sm tracking-wider">DHL</span>
+              <span class="font-sans font-bold text-espresso-950 text-sm">Express &amp; Global</span>
+            </div>
+            <span class="text-[11px] text-cocoa-700">Sample &amp; Air Cargo</span>
+          </div>
+
+          <!-- FedEx -->
+          <div
+            class="bg-white rounded-xl border border-ivory-200 p-5 flex flex-col items-center justify-center gap-2 hover:border-gold-500 hover:shadow-md transition-all">
+            <div class="flex items-center gap-2">
+              <span class="font-sans font-black text-espresso-950 text-base tracking-tight">Fed<span
+                  class="text-gold-600">Ex</span></span>
+            </div>
+            <span class="text-[11px] text-cocoa-700">Priority Sample Courier</span>
+          </div>
+        </div>
+
+        <!-- Incoterms Cards: FOB / CIF / EXW -->
+        <div class="grid md:grid-cols-3 gap-6 reveal-on-scroll">
+          <div class="rounded-2xl bg-espresso-900 text-white p-6 border border-gold-500/30">
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-display text-2xl font-bold text-gold-400">FOB</span>
+              <span class="text-xs px-2.5 py-1 rounded-full bg-white/10 text-ivory-100">Most Popular</span>
+            </div>
+            <h3 class="font-sans font-bold text-sm text-white mb-2">Free On Board (Port of Loading)</h3>
+            <p class="text-xs text-ivory-200/80 leading-relaxed">
+              Kami menangani truk kontainer, clearance ekspor, karantina, hingga muat kapal di pelabuhan Indonesia
+              (Jakarta / Surabaya / Belawan). Buyer mengatur kontrak kapal utama.
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-espresso-900 text-white p-6 border border-gold-500/30">
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-display text-2xl font-bold text-gold-400">CIF</span>
+              <span class="text-xs px-2.5 py-1 rounded-full bg-white/10 text-ivory-100">Door-to-Port</span>
+            </div>
+            <h3 class="font-sans font-bold text-sm text-white mb-2">Cost, Insurance &amp; Freight</h3>
+            <p class="text-xs text-ivory-200/80 leading-relaxed">
+              Harga mencakup barang, biaya ekspor Indonesia, asuransi kargo laut, dan ocean freight hingga ke pelabuhan
+              tujuan internasional pilihan buyer.
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-espresso-900 text-white p-6 border border-gold-500/30">
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-display text-2xl font-bold text-gold-400">EXW</span>
+              <span class="text-xs px-2.5 py-1 rounded-full bg-white/10 text-ivory-100">Ex-Works</span>
+            </div>
+            <h3 class="font-sans font-bold text-sm text-white mb-2">Ex-Works (Factory / Warehouse)</h3>
+            <p class="text-xs text-ivory-200/80 leading-relaxed">
+              Barang disiapkan siap muat di gudang/pabrik kami untuk pengambilan langsung oleh forwarder atau agen
+              logistik yang ditunjuk oleh buyer.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         8. PRODUCT CATALOG & TECHNICAL SPECIFICATIONS
+         ====================================================================== -->
+    <section id="products" class="py-20 lg:py-24 bg-white border-t border-ivory-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section Header -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 reveal-on-scroll">
+          <div class="max-w-2xl space-y-3">
+            <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-gold-600">
+              <span class="w-8 h-0.5 bg-gold-500"></span>
+              <span>Product Catalog &amp; Specifications</span>
+            </div>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-espresso-950">
+              Katalog Grade Cocofiber &amp; Spesifikasi Teknis
+            </h2>
+            <p class="text-cocoa-700">
+              Pilih kategori grade untuk melihat spesifikasi kadar air, impuritas, panjang serat, berat bal, dan MOQ.
+              Klik kartu atau tombol detail untuk inspeksi teknis &amp; inquiry cepat.
+            </p>
+          </div>
+
+          <!-- Active Product Counter -->
+          <div
+            class="text-sm font-medium text-cocoa-700 bg-ivory-50 px-4 py-2.5 rounded-xl border border-ivory-200 self-start lg:self-auto">
+            Menampilkan <span id="catalog-count" class="font-bold text-espresso-950">6</span> varian ekspor
+          </div>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div id="catalog-filters" role="tablist" aria-label="Filter kategori produk cocofiber"
+          class="flex flex-wrap items-center gap-2.5 mb-10">
+          <!-- Rendered dynamically by main.js -->
+        </div>
+
+        <!-- Product Cards Grid -->
+        <div id="product-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+          <!-- Rendered dynamically by main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         9. INTERACTIVE CONTAINER & VOLUME ESTIMATOR CALCULATOR
+         ====================================================================== -->
+    <section id="calculator" class="py-20 lg:py-24 bg-espresso-weave text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl space-y-3 mb-12 reveal-on-scroll">
+          <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-gold-400">
+            Interactive Export Planner
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-white">
+            Kalkulator Estimasi Muatan Kontainer &amp; Kebutuhan Volume
+          </h2>
+          <p class="text-ivory-200/80">
+            Perkirakan jumlah bal, tonase bersih, serta kapasitas kontainer <strong class="text-gold-400">20ft</strong>
+            maupun <strong class="text-gold-400">40ft High Cube (HC)</strong> berdasarkan grade cocofiber sebelum
+            mengirim permintaan penawaran.
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-stretch reveal-on-scroll">
+          <!-- Left Controls Panel -->
+          <div
+            class="lg:col-span-7 rounded-2xl bg-espresso-900/90 border border-gold-500/30 p-6 sm:p-8 space-y-6 shadow-2xl">
+            <!-- Grade Selection -->
+            <div>
+              <label for="calc-grade" class="block text-xs font-bold uppercase tracking-wider text-gold-400 mb-2">
+                1. Pilih Grade / Varian Cocofiber
+              </label>
+              <select id="calc-grade"
+                class="w-full rounded-xl bg-espresso-950 border border-gold-500/35 text-white px-4 py-3 text-sm focus:outline-none focus:border-gold-400">
+                <!-- Populated by main.js -->
+              </select>
+            </div>
+
+            <!-- Calculation Mode Toggle -->
+            <div>
+              <span class="block text-xs font-bold uppercase tracking-wider text-gold-400 mb-2">
+                2. Metode Estimasi
+              </span>
+              <div class="grid grid-cols-2 gap-3">
+                <button type="button" id="mode-container-btn" data-calc-mode="container"
+                  class="calc-mode-btn px-4 py-3 rounded-xl text-sm font-semibold border border-gold-500 bg-gold-500 text-espresso-950 transition-all">
+                  Berdasarkan Ukuran Kontainer
+                </button>
+                <button type="button" id="mode-weight-btn" data-calc-mode="weight"
+                  class="calc-mode-btn px-4 py-3 rounded-xl text-sm font-semibold border border-gold-500/30 bg-espresso-950/70 text-ivory-100 hover:border-gold-400 transition-all">
+                  Berdasarkan Target Berat / Bal
+                </button>
+              </div>
+            </div>
+
+            <!-- Panel A: By Container Size -->
+            <div id="calc-panel-container" class="space-y-5">
+              <div>
+                <span class="block text-xs font-semibold text-ivory-200 mb-2">Pilih Tipe Kontainer</span>
+                <div class="grid sm:grid-cols-2 gap-3">
+                  <label class="cursor-pointer">
+                    <input type="radio" name="container-type" value="20ft" class="peer sr-only" />
+                    <div
+                      class="p-4 rounded-xl border border-gold-500/25 bg-espresso-950/60 peer-checked:border-gold-500 peer-checked:bg-espresso-800 transition-all">
+                      <div class="flex items-center justify-between">
+                        <span class="font-bold text-white text-sm">20ft Standard Container</span>
+                        <span class="text-xs text-gold-400 font-semibold">~33 CBM</span>
+                      </div>
+                      <p class="text-xs text-ivory-200/70 mt-1">Cocok untuk trial order / MOQ awal (9 – 11.5 MT).</p>
+                    </div>
+                  </label>
+                  <label class="cursor-pointer">
+                    <input type="radio" name="container-type" value="40hc" class="peer sr-only" checked />
+                    <div
+                      class="p-4 rounded-xl border border-gold-500/25 bg-espresso-950/60 peer-checked:border-gold-500 peer-checked:bg-espresso-800 transition-all">
+                      <div class="flex items-center justify-between">
+                        <span class="font-bold text-white text-sm">40ft High Cube (HC)</span>
+                        <span class="text-xs text-gold-400 font-semibold">~76 CBM</span>
+                      </div>
+                      <p class="text-xs text-ivory-200/70 mt-1">Paling efisien untuk freight ekspor (19.5 – 24.5 MT).
+                      </p>
+                    </div>
+                  </label>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex items-center justify-between text-xs mb-2">
+                  <span class="font-semibold text-ivory-200">Jumlah Kontainer</span>
+                  <span id="calc-container-qty-label" class="font-bold text-gold-400 text-sm">1 Kontainer</span>
+                </div>
+                <input id="calc-container-qty" type="range" min="1" max="10" value="1" class="cocofiber-range w-full" />
+                <div class="flex justify-between text-[11px] text-ivory-200/60 mt-1">
+                  <span>1 Unit</span>
+                  <span>5 Unit</span>
+                  <span>10 Unit</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel B: By Custom Weight or Bale Count -->
+            <div id="calc-panel-weight" class="hidden space-y-4">
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="calc-input-unit" class="block text-xs font-semibold text-ivory-200 mb-2">
+                    Satuan Input Kebutuhan
+                  </label>
+                  <select id="calc-input-unit"
+                    class="w-full rounded-xl bg-espresso-950 border border-gold-500/35 text-white px-4 py-3 text-sm focus:outline-none focus:border-gold-400">
+                    <option value="mt">Metric Ton (MT)</option>
+                    <option value="bales">Jumlah Bal / Coil (Unit)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="calc-input-value" class="block text-xs font-semibold text-ivory-200 mb-2">
+                    Nilai Estimasi Kebutuhan
+                  </label>
+                  <input id="calc-input-value" type="number" min="1" step="0.5" value="24"
+                    class="w-full rounded-xl bg-espresso-950 border border-gold-500/35 text-white px-4 py-3 text-sm focus:outline-none focus:border-gold-400" />
+                </div>
+              </div>
+              <p class="text-xs text-ivory-200/75">
+                Sistem otomatis mengonversi target berat atau jumlah bal Anda ke estimasi kebutuhan kontainer 20ft &amp;
+                40ft HC.
+              </p>
+            </div>
+
+            <!-- Preferred Incoterm for Quote Transfer -->
+            <div class="pt-2 border-t border-gold-500/20 flex flex-wrap items-center justify-between gap-4">
+              <div class="text-xs text-ivory-200/80">
+                <span class="block font-semibold text-white">Pelabuhan Muat Standar:</span>
+                <span>Tanjung Priok / Tanjung Perak / Belawan (Indonesia)</span>
+              </div>
+              <button type="button" id="calc-to-rfq-btn"
+                class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-gold-500 to-gold-600 text-espresso-950 font-bold text-sm hover:from-gold-400 hover:to-gold-500 shadow-lg transition-all">
+                <span>Gunakan Estimasi ke Form RFQ</span>
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Results Summary Card -->
+          <div
+            class="lg:col-span-5 rounded-2xl bg-white text-espresso-950 p-6 sm:p-8 shadow-2xl border border-gold-500/40 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between border-b border-ivory-200 pb-4 mb-5">
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-wider text-gold-600">Estimation Output</span>
+                  <h3 id="calc-res-grade" class="font-display text-xl font-bold text-espresso-950 mt-0.5">
+                    Compressed Baled Fiber
+                  </h3>
+                </div>
+                <span id="calc-res-badge"
+                  class="px-3 py-1 rounded-full bg-espresso-900 text-gold-400 text-xs font-semibold">
+                  40ft HC
+                </span>
+              </div>
+
+              <div class="grid grid-cols-2 gap-4 mb-6">
+                <div class="p-4 rounded-xl bg-ivory-50 border border-ivory-200">
+                  <span class="text-xs text-cocoa-700 block">Estimasi Berat Bersih</span>
+                  <strong id="calc-res-mt"
+                    class="font-display text-2xl sm:text-3xl font-bold text-espresso-950 mt-1 block">24.5 MT</strong>
+                  <span id="calc-res-kg" class="text-xs text-cocoa-700">24,500 kg</span>
+                </div>
+                <div class="p-4 rounded-xl bg-ivory-50 border border-ivory-200">
+                  <span class="text-xs text-cocoa-700 block">Estimasi Jumlah Bal/Coil</span>
+                  <strong id="calc-res-bales"
+                    class="font-display text-2xl sm:text-3xl font-bold text-gold-600 mt-1 block">220 Bal</strong>
+                  <span id="calc-res-bale-weight" class="text-xs text-cocoa-700">±110 kg / unit</span>
+                </div>
+              </div>
+
+              <div class="space-y-3 text-sm border-t border-ivory-200 pt-4">
+                <div class="flex items-center justify-between">
+                  <span class="text-cocoa-700">Rekomendasi Kontainer</span>
+                  <strong id="calc-res-containers" class="text-espresso-950">1 x 40ft HC</strong>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="text-cocoa-700">Estimasi Utilisasi Ruang</span>
+                  <strong id="calc-res-utilization" class="text-espresso-950">96% Max Load</strong>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="text-cocoa-700">Estimasi Lead Time Produksi</span>
+                  <strong id="calc-res-leadtime" class="text-espresso-950">10 – 15 Hari Kerja</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 p-4 rounded-xl bg-espresso-950 text-ivory-100 text-xs leading-relaxed">
+              <strong class="text-gold-400">Disclaimer Estimasi:</strong> Angka di atas merupakan perkiraan teknis
+              berdasarkan rata-rata densitas bal press standar. Tonase aktual dapat bervariasi ±5% mengikuti kadar
+              kelembapan alami dan permintaan ukuran bal custom.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         10. PRODUCTION & WAREHOUSE GALLERY
+         ====================================================================== -->
+    <section id="gallery" class="py-20 bg-ivory-50 border-b border-ivory-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 reveal-on-scroll">
+          <div class="max-w-2xl space-y-3">
+            <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-gold-600">
+              <span class="w-8 h-0.5 bg-gold-500"></span>
+              <span>Operations Gallery</span>
+            </div>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-espresso-950">
+              Dokumentasi Bahan Baku, Pengolahan &amp; Gudang Ekspor
+            </h2>
+            <p class="text-cocoa-700">
+              Transparansi proses dari pemilihan sabut kelapa, penguraian serat, quality control kadar air, hingga
+              pengepakan bal siap kontainer.
+            </p>
+          </div>
+        </div>
+
+        <div id="gallery-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal-on-scroll">
+          <!-- Populated dynamically by main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         11. FREQUENTLY ASKED QUESTIONS (FAQ)
+         ====================================================================== -->
+    <section id="faq" class="py-20 bg-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center space-y-3 mb-12 reveal-on-scroll">
+          <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-gold-600">
+            Buyer Information &amp; Terms
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-espresso-950">
+            Frequently Asked Questions (FAQ)
+          </h2>
+          <p class="text-cocoa-700">
+            Informasi cepat mengenai spesifikasi grade cocofiber, MOQ, pemesanan sampel, metode pembayaran T/T &amp;
+            L/C, serta ketentuan Incoterms.
+          </p>
+        </div>
+
+        <div id="faq-accordion" class="space-y-4 reveal-on-scroll">
+          <!-- Populated dynamically by main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         12. RFQ / CONTACT SECTION
+         ====================================================================== -->
+    <section id="contact" class="py-20 lg:py-24 bg-ivory-50 border-t border-ivory-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+          <!-- Contact Info & Export Desk -->
+          <div class="lg:col-span-5 space-y-6 reveal-on-scroll">
+            <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-gold-600">
+              <span class="w-8 h-0.5 bg-gold-500"></span>
+              <span>Request For Quotation (RFQ)</span>
+            </div>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-espresso-950 leading-tight">
+              Ajukan Penawaran Harga &amp; Jadwal Pengapalan
+            </h2>
+            <p class="text-cocoa-700 leading-relaxed">
+              Isi formulir RFQ di samping untuk mendapatkan Proforma Quotation (FOB / CIF / EXW), spesifikasi teknis
+              lengkap (COA), dan ketersediaan jadwal kontainer dalam 1 x 24 jam kerja.
+            </p>
+
+            <div
+              class="rounded-2xl bg-espresso-950 text-white p-6 sm:p-7 space-y-5 border border-gold-500/30 shadow-xl">
+              <h3 class="font-display text-xl font-bold text-gold-400 border-b border-gold-500/20 pb-3">
+                Export Sales Desk — [NAMA PERUSAHAAN]
+              </h3>
+              <div class="space-y-4 text-sm">
+                <div class="flex items-start gap-3.5">
+                  <svg class="w-5 h-5 text-gold-400 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                  <div>
+                    <span class="text-xs text-ivory-200/70 block">Export Email</span>
+                    <span class="font-semibold text-white">export@namaperusahaancocofiber.co.id</span>
+                  </div>
+                </div>
+                <div class="flex items-start gap-3.5">
+                  <svg class="w-5 h-5 text-gold-400 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                  </svg>
+                  <div>
+                    <span class="text-xs text-ivory-200/70 block">WhatsApp / Direct Trade Line</span>
+                    <span class="font-semibold text-white">+62 812-0000-0000</span>
+                  </div>
+                </div>
+                <div class="flex items-start gap-3.5">
+                  <svg class="w-5 h-5 text-gold-400 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                  <div>
+                    <span class="text-xs text-ivory-200/70 block">Factory &amp; Export Warehouse</span>
+                    <span class="font-medium text-ivory-100">[Alamat Pabrik &amp; Gudang Sentra Kelapa,
+                      Indonesia]</span>
+                  </div>
+                </div>
+              </div>
+              <div class="pt-3 border-t border-gold-500/20 text-xs text-ivory-200/75">
+                Jam Operasional Ekspor: Senin – Sabtu (08:00 – 17:00 WIB / GMT+7)
+              </div>
+            </div>
+          </div>
+
+          <!-- RFQ Interactive Form -->
+          <div class="lg:col-span-7 reveal-on-scroll">
+            <form id="rfq-form" novalidate
+              class="rounded-2xl bg-white p-6 sm:p-8 shadow-xl border border-ivory-200 space-y-5">
+              <!-- Selected Grade Indicator Banner (shown when auto-filled) -->
+              <div id="rfq-autofill-banner"
+                class="hidden items-center justify-between gap-3 px-4 py-3 rounded-xl bg-ivory-50 border border-gold-500 text-xs sm:text-sm text-espresso-950">
+                <div class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-gold-500"></span>
+                  <span>Varian dipilih otomatis: <strong id="rfq-autofill-label"></strong></span>
+                </div>
+                <button type="button" id="rfq-clear-autofill"
+                  class="text-xs font-semibold text-cocoa-700 hover:text-espresso-950 underline">
+                  Reset
+                </button>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="rfq-name"
+                    class="block text-xs font-bold uppercase tracking-wider text-espresso-900 mb-1.5">
+                    Nama Lengkap <span class="text-red-600">*</span>
+                  </label>
+                  <input id="rfq-name" name="name" type="text" required
+                    placeholder="e.g. Mr. Kenji Tanaka / Budi Santoso"
+                    class="w-full rounded-xl bg-ivory-50 border border-ivory-200 px-4 py-3 text-sm text-espresso-950 focus:outline-none focus:border-gold-500 focus:bg-white transition-colors" />
+                  <p class="rfq-error hidden text-xs text-red-600 mt-1" data-error-for="rfq-name"></p>
+                </div>
+
+                <div>
+                  <label for="rfq-company"
+                    class="block text-xs font-bold uppercase tracking-wider text-espresso-900 mb-1.5">
+                    Nama Perusahaan <span class="text-red-600">*</span>
+                  </label>
+                  <input id="rfq-company" name="company" type="text" required
+                    placeholder="e.g. Global Bedding Manufacturing Ltd."
+                    class="w-full rounded-xl bg-ivory-50 border border-ivory-200 px-4 py-3 text-sm text-espresso-950 focus:outline-none focus:border-gold-500 focus:bg-white transition-colors" />
+                  <p class="rfq-error hidden text-xs text-red-600 mt-1" data-error-for="rfq-company"></p>
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="rfq-country"
+                    class="block text-xs font-bold uppercase tracking-wider text-espresso-900 mb-1.5">
+                    Negara / Pelabuhan Tujuan <span class="text-red-600">*</span>
+                  </label>
+                  <input id="rfq-country" name="country" type="text" required
+                    placeholder="e.g. Japan (Osaka) / Germany (Hamburg)"
+                    class="w-full rounded-xl bg-ivory-50 border border-ivory-200 px-4 py-3 text-sm text-espresso-950 focus:outline-none focus:border-gold-500 focus:bg-white transition-colors" />
+                  <p class="rfq-error hidden text-xs text-red-600 mt-1" data-error-for="rfq-country"></p>
+                </div>
+
+                <div>
+                  <label for="rfq-email"
+                    class="block text-xs font-bold uppercase tracking-wider text-espresso-900 mb-1.5">
+                    Email Bisnis <span class="text-red-600">*</span>
+                  </label>
+                  <input id="rfq-email" name="email" type="email" required placeholder="procurement@company.com"
+                    class="w-full rounded-xl bg-ivory-50 border border-ivory-200 px-4 py-3 text-sm text-espresso-950 focus:outline-none focus:border-gold-500 focus:bg-white transition-colors" />
+                  <p class="rfq-error hidden text-xs text-red-600 mt-1" data-error-for="rfq-email"></p>
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-3 gap-5">
+                <div class="sm:col-span-1">
+                  <label for="rfq-grade"
+                    class="block text-xs font-bold uppercase tracking-wider text-espresso-900 mb-1.5">
+                    Produk / Grade <span class="text-red-600">*</span>
+                  </label>
+                  <select id="rfq-grade" name="grade" required
+                    class="w-full rounded-xl bg-ivory-50 border border-ivory-200 px-3.5 py-3 text-sm text-espresso-950 focus:outline-none focus:border-gold-500 focus:bg-white transition-colors">
+                    <option value="">-- Pilih Grade --</option>
+                    <!-- Populated dynamically by main.js -->
+                  </select>
+                  <p class="rfq-error hidden text-xs text-red-600 mt-1" data-error-for="rfq-grade"></p>
+                </div>
+
+                <div class="sm:col-span-1">
+                  <label for="rfq-volume"
+                    class="block text-xs font-bold uppercase tracking-wider text-espresso-900 mb-1.5">
+                    Estimasi Volume <span class="text-red-600">*</span>
+                  </label>
+                  <input id="rfq-volume" name="volume" type="text" required placeholder="e.g. 1 x 40ft HC (24 MT)"
+                    class="w-full rounded-xl bg-ivory-50 border border-ivory-200 px-4 py-3 text-sm text-espresso-950 focus:outline-none focus:border-gold-500 focus:bg-white transition-colors" />
+                  <p class="rfq-error hidden text-xs text-red-600 mt-1" data-error-for="rfq-volume"></p>
+                </div>
+
+                <div class="sm:col-span-1">
+                  <label for="rfq-incoterms"
+                    class="block text-xs font-bold uppercase tracking-wider text-espresso-900 mb-1.5">
+                    Incoterms
+                  </label>
+                  <select id="rfq-incoterms" name="incoterms"
+                    class="w-full rounded-xl bg-ivory-50 border border-ivory-200 px-3.5 py-3 text-sm text-espresso-950 focus:outline-none focus:border-gold-500 focus:bg-white transition-colors">
+                    <option value="FOB Indonesia">FOB (Indonesia Port)</option>
+                    <option value="CIF Destination">CIF (Destination Port)</option>
+                    <option value="EXW Factory">EXW (Ex-Works)</option>
+                    <option value="Sample Request">Sample Courier (DHL/FedEx)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="rfq-message"
+                  class="block text-xs font-bold uppercase tracking-wider text-espresso-900 mb-1.5">
+                  Pesan / Spesifikasi Tambahan
+                </label>
+                <textarea id="rfq-message" name="message" rows="4"
+                  placeholder="Tuliskan target kadar air, berat bal yang diinginkan, kebutuhan dokumen khusus, atau jadwal pengiriman rutin..."
+                  class="w-full rounded-xl bg-ivory-50 border border-ivory-200 px-4 py-3 text-sm text-espresso-950 focus:outline-none focus:border-gold-500 focus:bg-white transition-colors"></textarea>
+              </div>
+
+              <!-- Submit Row -->
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
+                <p class="text-xs text-cocoa-700">
+                  Data inquiry Anda bersifat rahasia dan hanya digunakan untuk penyusunan penawaran resmi.
+                </p>
+                <button type="submit" id="rfq-submit-btn"
+                  class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-gradient-to-r from-espresso-900 to-espresso-950 text-gold-400 font-bold text-sm border border-gold-500/50 hover:from-gold-500 hover:to-gold-600 hover:text-espresso-950 shadow-lg transition-all shrink-0">
+                  <span>Kirim Permintaan Penawaran</span>
+                  <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+                  </svg>
+                </button>
+              </div>
+
+              <!-- Status Notification Container -->
+              <div id="rfq-status" class="hidden rounded-xl p-4 text-sm" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer class="bg-espresso-950 text-ivory-200 border-t border-gold-500/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid md:grid-cols-12 gap-10 pb-10 border-b border-white/10">
+        <!-- Profile -->
+        <div class="md:col-span-5 space-y-4">
+          <div class="flex items-center gap-3">
+            <div
+              class="w-9 h-9 rounded-lg bg-gradient-to-br from-gold-500 to-gold-600 flex items-center justify-center text-espresso-950 font-bold">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M12 2C7.5 6 5 10.5 5 14.5A7 7 0 0 0 19 14.5C19 10.5 16.5 6 12 2Z" />
+                <path d="M12 7v14" />
+              </svg>
+            </div>
+            <div>
+              <span class="font-display text-lg font-bold text-white block">[NAMA PERUSAHAAN COCOFIBER]</span>
+              <span class="text-[11px] uppercase tracking-[0.18em] text-gold-400">Indonesian Coir Fiber Exporter</span>
+            </div>
+          </div>
+          <p class="text-sm text-ivory-200/75 leading-relaxed max-w-md">
+            Produsen dan eksportir cocofiber (serat sabut kelapa) berstandar internasional dari Indonesia. Melayani
+            kontrak pengadaan jangka panjang untuk industri matras, geotekstil, sikat, dan hortikultura.
+          </p>
+          <div class="text-xs text-ivory-200/60">
+            HS Code: 5305.00.20 &bull; NIB: [0000000000000] &bull; Origin: Indonesia
+          </div>
+        </div>
+
+        <!-- Quick Navigation -->
+        <div class="md:col-span-3 space-y-3">
+          <h3 class="font-display text-base font-bold text-gold-400">Navigasi Cepat</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#home" class="hover:text-gold-400 transition-colors">Home</a></li>
+            <li><a href="#about" class="hover:text-gold-400 transition-colors">Company Overview</a></li>
+            <li><a href="#products" class="hover:text-gold-400 transition-colors">Katalog &amp; Spesifikasi</a></li>
+            <li><a href="#calculator" class="hover:text-gold-400 transition-colors">Kalkulator Kontainer</a></li>
+            <li><a href="#gallery" class="hover:text-gold-400 transition-colors">Galeri Produksi</a></li>
+            <li><a href="#faq" class="hover:text-gold-400 transition-colors">FAQ Ekspor</a></li>
+            <li><a href="#contact" class="hover:text-gold-400 transition-colors">Request for Quotation</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact & Loading Ports -->
+        <div class="md:col-span-4 space-y-3">
+          <h3 class="font-display text-base font-bold text-gold-400">Kontak Ekspor &amp; Lokasi</h3>
+          <ul class="space-y-2.5 text-sm text-ivory-200/80">
+            <li><strong class="text-white">Email:</strong> export@namaperusahaancocofiber.co.id</li>
+            <li><strong class="text-white">WhatsApp / Telp:</strong> +62 812-0000-0000</li>
+            <li><strong class="text-white">Pabrik &amp; Gudang:</strong> [Alamat Pabrik Sentra Kelapa, Indonesia]</li>
+            <li><strong class="text-white">Port of Loading:</strong> Tanjung Priok / Tanjung Perak / Belawan</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ivory-200/60">
+        <p>&copy; <span id="footer-year">2026</span> [NAMA PERUSAHAAN COCOFIBER]. All rights reserved.</p>
+        <p>Export-Grade Natural Indonesian Cocofiber &bull; FOB / CIF / EXW Worldwide</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       PRODUCT SPECIFICATION DETAIL MODAL
+       ======================================================================== -->
+  <div id="product-modal"
+    class="modal-overlay fixed inset-0 z-50 flex items-center justify-center p-4 bg-espresso-950/80 backdrop-blur-sm"
+    role="dialog" aria-modal="true" aria-labelledby="modal-product-title">
+    <div
+      class="modal-panel relative w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-2xl bg-white text-espresso-950 shadow-2xl border border-gold-500/40">
+      <!-- Close Button -->
+      <button type="button" id="modal-close-btn" aria-label="Tutup detail produk"
+        class="sticky top-4 float-right mr-4 mt-4 z-10 w-9 h-9 rounded-full bg-espresso-950/90 text-white hover:bg-gold-500 hover:text-espresso-950 flex items-center justify-center shadow-md transition-colors">
+        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <div id="modal-body" class="p-6 sm:p-8">
+        <!-- Populated dynamically by main.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       GALLERY LIGHTBOX MODAL
+       ======================================================================== -->
+  <div id="gallery-modal"
+    class="modal-overlay fixed inset-0 z-50 flex items-center justify-center p-4 bg-espresso-950/90 backdrop-blur-sm"
+    role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div
+      class="modal-panel relative w-full max-w-3xl rounded-2xl bg-espresso-950 border border-gold-500/40 overflow-hidden shadow-2xl">
+      <button type="button" id="lightbox-close-btn" aria-label="Tutup pratinjau galeri"
+        class="absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-espresso-950/80 text-white hover:bg-gold-500 hover:text-espresso-950 flex items-center justify-center border border-gold-500/30 transition-colors">
+        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+      <img id="lightbox-img" src="" alt="" class="w-full max-h-[65vh] object-cover" />
+      <div class="p-5 sm:p-6 text-white">
+        <span id="lightbox-category" class="text-xs font-bold uppercase tracking-wider text-gold-400"></span>
+        <h3 id="lightbox-title" class="font-display text-xl font-bold mt-1"></h3>
+        <p id="lightbox-caption" class="text-sm text-ivory-200/85 mt-1.5 leading-relaxed"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
