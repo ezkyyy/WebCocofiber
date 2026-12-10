@@ -1,0 +1,965 @@
+@view-transition {
+  navigation: auto;
+}
+
+::view-transition-old(root) {
+  animation: cocofiber-page-fade-out 360ms ease-in both;
+}
+
+::view-transition-new(root) {
+  animation: cocofiber-page-fade-in 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes cocofiber-page-fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes cocofiber-page-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ========================================================================== 
+   [NAMA PERUSAHAAN COCOFIBER] - Custom Styles & Design Tokens
+   Color Palette:
+   - Espresso Deep: #2A180E / #3B2314
+   - Warm Cocoa:    #5C3A21
+   - Gold Accent:   #D4AF37 / #C59B27
+   - Warm Ivory:    #FAF7F2
+   - Clean White:   #FFFFFF
+   ========================================================================== */
+
+:root {
+  --espresso-950: #3D2314;
+  --espresso-900: #4A2C11;
+  --cocoa-700: #5C3A21;
+  --gold-500: #D4AF37;
+  --gold-600: #C5A059;
+  --ivory-50: #FDFBF7;
+  --ivory-100: #F5F0EB;
+  --leaf-green: #2E6F40;
+  --white: #FFFFFF;
+
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --motion-fast: 220ms;
+  --motion-base: 350ms;
+  --motion-reveal: 650ms;
+}
+
+.bg-espresso-950,
+[class*="bg-espresso-950/"] {
+  background-color: #3D2314;
+}
+
+.bg-espresso-900,
+[class*="bg-espresso-900/"] {
+  background-color: #4A2C11;
+}
+
+.bg-espresso-800,
+[class*="bg-espresso-800/"] {
+  background-color: #5C3A21;
+}
+
+.bg-cocoa-700,
+[class*="bg-cocoa-700/"] {
+  background-color: #5C3A21;
+}
+
+.bg-gold-500,
+[class*="bg-gold-500/"] {
+  background-color: #D4AF37;
+}
+
+.bg-gold-600,
+[class*="bg-gold-600/"] {
+  background-color: #C5A059;
+}
+
+.bg-ivory-50,
+[class*="bg-ivory-50/"] {
+  background-color: #FDFBF7;
+}
+
+.bg-ivory-100,
+[class*="bg-ivory-100/"] {
+  background-color: #F5F0EB;
+}
+
+.bg-ivory-200,
+[class*="bg-ivory-200/"] {
+  background-color: #E5DACB;
+}
+
+.text-espresso-950 {
+  color: #3D2314;
+}
+
+.text-espresso-900 {
+  color: #4A2C11;
+}
+
+.text-cocoa-700 {
+  color: #5C3A21;
+}
+
+.text-gold-400,
+[class*="text-gold-400/"] {
+  color: #E7CA66;
+}
+
+.text-gold-500,
+[class*="text-gold-500/"] {
+  color: #D4AF37;
+}
+
+.text-gold-600,
+[class*="text-gold-600/"] {
+  color: #8A6815 !important;
+}
+
+.text-gold-700,
+[class*="text-gold-700/"] {
+  color: #795B13 !important;
+}
+
+.text-ivory-100,
+[class*="text-ivory-100/"] {
+  color: #F3ECE2;
+}
+
+.text-ivory-200,
+[class*="text-ivory-200/"] {
+  color: #E5DACB;
+}
+
+.border-espresso-950 {
+  border-color: #3D2314;
+}
+
+.border-espresso-900 {
+  border-color: #4A2C11;
+}
+
+.border-gold-500,
+[class*="border-gold-500/"] {
+  border-color: #D4AF37;
+}
+
+.border-gold-600 {
+  border-color: #C59B27;
+}
+
+.border-ivory-200,
+[class*="border-ivory-200/"] {
+  border-color: #E5DACB;
+}
+
+[class~="hover:bg-gold-400"]:hover {
+  background-color: #C5A059;
+}
+
+[class~="hover:bg-gold-500"]:hover {
+  background-color: #D4AF37;
+}
+
+[class~="hover:bg-cocoa-700"]:hover {
+  background-color: #5C3A21;
+}
+
+[class~="hover:text-gold-400"]:hover {
+  color: #E7CA66;
+}
+
+[class~="hover:border-gold-400"]:hover {
+  border-color: #E7CA66;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+  overflow-x: clip;
+  background-color: var(--ivory-50);
+}
+
+html.cf-scrolling-raf {
+  scroll-behavior: auto !important;
+}
+
+body {
+  font-family: 'Poppins', system-ui, sans-serif !important;
+  background-color: var(--ivory-50);
+  color: var(--espresso-950);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-sans {
+  font-family: 'Poppins', system-ui, sans-serif !important;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: 'Lora', Georgia, serif;
+}
+
+.bg-leaf-green {
+  background-color: var(--leaf-green);
+}
+
+.text-leaf-green {
+  color: var(--leaf-green);
+}
+
+.border-leaf-green {
+  border-color: var(--leaf-green);
+}
+
+.language-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: rgba(253, 251, 247, 0.58);
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.language-switcher a {
+  padding: 5px 3px;
+  color: rgba(253, 251, 247, 0.65);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.language-switcher a.active,
+.language-switcher a:hover {
+  color: #D4AF37;
+}
+
+.language-switcher a:focus-visible {
+  outline: 2px solid #D4AF37;
+  outline-offset: 2px;
+}
+
+.whatsapp-float {
+  position: fixed;
+  right: max(18px, env(safe-area-inset-right));
+  bottom: max(18px, env(safe-area-inset-bottom));
+  z-index: 60;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 48px;
+  padding: 0 17px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  background: #2E6F40;
+  color: #fff;
+  box-shadow: 0 8px 26px rgba(28, 54, 35, 0.3);
+  font-size: 12px;
+  font-weight: 600;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.whatsapp-float:hover {
+  background: #245B34;
+  transform: translateY(-2px);
+}
+
+.whatsapp-float svg {
+  width: 21px;
+  height: 21px;
+  flex: none;
+}
+
+.whatsapp-float:focus-visible {
+  outline: 3px solid #D4AF37;
+  outline-offset: 3px;
+}
+
+.honeypot {
+  position: absolute !important;
+  left: -10000px !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+}
+
+/* Subtle natural weave / organic dot accent background */
+.bg-espresso-weave {
+  background-color: var(--espresso-950);
+  background-image:
+    radial-gradient(rgba(212, 175, 55, 0.08) 1px, transparent 1px),
+    linear-gradient(135deg, rgba(74, 44, 17, 0.92) 0%, rgba(61, 35, 20, 0.98) 100%);
+  background-size: 26px 26px, 100% 100%;
+}
+
+.bg-gold-shimmer {
+  background: linear-gradient(135deg, #D4AF37 0%, #E7CA66 48%, #C59B27 100%);
+}
+
+/* Sticky Header states */
+.site-header {
+  background-color: rgba(61, 35, 20, 0.94);
+  border-bottom: 0 !important;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .site-header:hover {
+    border-bottom-color: rgba(212, 175, 55, 0.45);
+  }
+}
+
+.site-header.scrolled,
+.site-header.is-scrolled {
+  background-color: rgba(61, 35, 20, 0.97);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 28px -12px rgba(24, 13, 7, 0.42);
+  border-bottom-color: rgba(212, 175, 55, 0.25);
+}
+
+.home-hero-scrim {
+  background: linear-gradient(90deg, rgba(61, 35, 20, 0.98) 0%, rgba(61, 35, 20, 0.84) 48%, rgba(74, 44, 17, 0.34) 100%);
+}
+
+.home-hero-vignette {
+  background: linear-gradient(0deg, rgba(61, 35, 20, 0.82), transparent 44%, rgba(61, 35, 20, 0.24));
+}
+
+.home-hero-tagline {
+  color: #FFFFFF !important;
+  background-color: transparent !important;
+}
+
+/* Header Navigation Hover, Focus & Sliding Gold Indicator */
+#site-header nav.has-nav-indicator {
+  position: relative;
+}
+
+.cf-nav-indicator {
+  position: absolute;
+  left: 0;
+  bottom: -7px;
+  height: 2.5px;
+  width: var(--nav-ind-w, 0px);
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #C59B27 0%, #F4DE8A 50%, #D4AF37 100%);
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.55);
+  pointer-events: none;
+  opacity: 0;
+  transform: translate3d(var(--nav-ind-x, 0px), 0, 0);
+  transition:
+    transform 280ms var(--ease-smooth),
+    width 280ms var(--ease-smooth),
+    opacity 200ms ease;
+  will-change: transform, width;
+}
+
+.cf-nav-indicator.is-visible {
+  opacity: 1;
+}
+
+body #site-header .nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  margin: -6px -10px;
+  border-radius: 6px;
+  transition:
+    color 220ms var(--ease-smooth),
+    transform 220ms var(--ease-smooth),
+    background-color 220ms ease,
+    text-shadow 220ms ease;
+}
+
+body #site-header .nav-link::after {
+  content: '';
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: -1px;
+  height: 2px;
+  background: linear-gradient(90deg, #D4AF37, #F4DE8A);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 250ms var(--ease-smooth);
+  border-radius: 9999px;
+}
+
+#site-header nav.has-nav-indicator .nav-link::after {
+  display: none;
+}
+
+body #site-header .nav-link:hover,
+body #site-header .nav-link:focus-visible {
+  color: #FFFFFF;
+  background-color: rgba(212, 175, 55, 0.11);
+  transform: translate3d(0, -1.5px, 0);
+  text-shadow: 0 0 12px rgba(244, 222, 138, 0.28);
+}
+
+body #site-header .nav-link:focus-visible {
+  outline: 2px solid #E7CA66;
+  outline-offset: 3px;
+}
+
+body #site-header .nav-link:hover::after,
+body #site-header .nav-link:focus-visible::after,
+body #site-header .nav-link.active::after {
+  transform: scaleX(1);
+}
+
+body #site-header .nav-link.active {
+  color: #F4DE8A;
+}
+
+#site-header .nav-link::after,
+#site-header .cf-nav-indicator {
+  display: none !important;
+}
+
+body #site-header .mobile-nav-link:not(.bg-gold-500) {
+  transition:
+    color 200ms ease,
+    transform 220ms var(--ease-smooth);
+}
+
+body #site-header .mobile-nav-link:not(.bg-gold-500):hover,
+body #site-header .mobile-nav-link:not(.bg-gold-500):focus-visible {
+  color: #F4DE8A;
+  transform: translate3d(4px, 0, 0);
+}
+
+body #site-header .mobile-nav-link.active:not(.bg-gold-500) {
+  color: #F4DE8A;
+  border-left: 2px solid #D4AF37;
+  padding-left: 10px;
+}
+
+body #site-header .mobile-nav-link:focus-visible {
+  outline: 2px solid #E7CA66;
+  outline-offset: -2px;
+}
+
+/* Product Card hover & filter animation */
+.product-card {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.3s ease,
+    border-color 0.3s ease,
+    opacity 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 36px -14px rgba(42, 24, 14, 0.16);
+  border-color: rgba(212, 175, 55, 0.65);
+}
+
+.product-card-img {
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.product-card:hover .product-card-img {
+  transform: scale(1.05);
+}
+
+/* Filter Pill Buttons */
+.filter-btn {
+  transition: color 0.22s ease, background-color 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.filter-btn.active {
+  background-color: var(--espresso-900);
+  color: #FAF7F2;
+  border-color: var(--espresso-900);
+  box-shadow: 0 6px 16px -4px rgba(59, 35, 20, 0.35);
+}
+
+/* Smooth CSS Grid Accordion for FAQ */
+.faq-content {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.faq-item[data-open="true"] .faq-content {
+  grid-template-rows: 1fr;
+}
+
+.faq-inner {
+  overflow: hidden;
+}
+
+.faq-chevron {
+  transition: transform 0.28s ease;
+}
+
+.faq-item[data-open="true"] .faq-chevron {
+  transform: rotate(180deg);
+}
+
+.faq-item[data-open="true"] {
+  border-color: rgba(212, 175, 55, 0.65);
+  box-shadow: 0 10px 25px -10px rgba(42, 24, 14, 0.1);
+}
+
+/* Modal & Lightbox transitions */
+.modal-overlay {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.26s ease;
+}
+
+.modal-overlay.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.modal-panel {
+  transform: translateY(18px) scale(0.98);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.modal-overlay.open .modal-panel {
+  transform: translateY(0) scale(1);
+}
+
+/* Custom Range Input (Gold & Espresso) */
+input[type="range"].cocofiber-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: rgba(212, 175, 55, 0.25);
+  outline: none;
+}
+
+input[type="range"].cocofiber-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: var(--gold-500);
+  border: 3px solid var(--espresso-950);
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+input[type="range"].cocofiber-range::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+  background: #E7CA66;
+}
+
+input[type="range"].cocofiber-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: var(--gold-500);
+  border: 3px solid var(--espresso-950);
+  cursor: pointer;
+}
+
+/* Brief pulse highlight when RFQ field is auto-populated */
+@keyframes rfqHighlight {
+  0% {
+    box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.65);
+    border-color: #D4AF37;
+  }
+
+  70% {
+    box-shadow: 0 0 0 10px rgba(212, 175, 55, 0);
+    border-color: #D4AF37;
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(212, 175, 55, 0);
+  }
+}
+
+.rfq-autofill-flash {
+  animation: rfqHighlight 1.4s ease-out;
+}
+
+.brand-logo {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 6px;
+  padding: 3px;
+}
+
+.nav-link.active::after {
+  transform: scaleX(1);
+}
+
+.partner-mark {
+  filter: grayscale(1);
+  opacity: 0.72;
+  transition: filter 0.25s ease, opacity 0.25s ease, transform 0.25s ease;
+}
+
+.partner-mark:hover {
+  filter: grayscale(0);
+  opacity: 1;
+  transform: translateY(-2px);
+}
+
+.partner-mark:nth-child(1) {
+  color: #00858A;
+}
+
+.partner-mark:nth-child(2) {
+  color: #D71920;
+}
+
+.partner-mark:nth-child(3) {
+  color: #145A9E;
+}
+
+.partner-mark:nth-child(4) {
+  color: #D71920;
+}
+
+.partner-mark:nth-child(5) {
+  color: #E6007E;
+}
+
+.partner-mark:nth-child(6) {
+  color: #007C83;
+}
+
+.partner-mark:nth-child(7) {
+  color: #D40511;
+}
+
+.partner-mark:nth-child(8) {
+  color: #4D148C;
+}
+
+.product-thumbnail {
+  border: 1px solid #E5DACB;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.product-thumbnail:hover,
+.product-thumbnail.is-selected {
+  border-color: var(--gold-500);
+  transform: translateY(-2px);
+}
+
+.timeline-step:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: 17px;
+  left: calc(50% + 24px);
+  width: calc(100% - 48px);
+  height: 1px;
+  background: rgba(212, 175, 55, 0.55);
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--gold-600);
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.18);
+  background-color: #fff;
+}
+
+@media (max-width: 639px) {
+  .timeline-step:not(:last-child)::after {
+    top: 36px;
+    left: 17px;
+    width: 1px;
+    height: calc(100% + 2rem);
+  }
+
+  .whatsapp-float {
+    right: 14px;
+    bottom: 14px;
+  }
+}
+
+/* =========================================
+   Cocofiber Global Motion System (Glitch-Free)
+   ========================================= */
+
+/* =========================================
+   1. Bidirectional Scroll Reveal
+   ========================================= */
+body .reveal-on-scroll,
+body .cf-reveal {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity var(--motion-reveal) var(--ease-smooth) var(--reveal-delay, 0ms),
+    transform var(--motion-reveal) var(--ease-smooth) var(--reveal-delay, 0ms);
+}
+
+body .reveal-on-scroll.cf-reveal-pending,
+body .cf-reveal.cf-reveal-pending {
+  opacity: 0;
+  transform: translate3d(0, 22px, 0);
+}
+
+body .reveal-on-scroll.cf-reveal-pending[data-reveal="down"],
+body .reveal-on-scroll.cf-reveal-pending[data-reveal-dir="up"],
+body .cf-reveal.cf-reveal-pending[data-reveal="down"],
+body .cf-reveal.cf-reveal-pending[data-reveal-dir="up"] {
+  transform: translate3d(0, -18px, 0);
+}
+
+body .reveal-on-scroll.revealed,
+body .reveal-on-scroll.is-visible,
+body .cf-reveal.revealed,
+body .cf-reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* =========================================
+   2. Cursor Motion (Hanya Pointer Halus)
+   ========================================= */
+@media (hover: hover) and (pointer: fine) {
+  body .cf-cursor-card {
+    position: relative;
+    transition:
+      opacity var(--motion-reveal) var(--ease-smooth) var(--reveal-delay, 0ms),
+      transform 420ms var(--ease-smooth),
+      box-shadow 300ms var(--ease-smooth),
+      border-color 240ms ease;
+  }
+
+  body .cf-cursor-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0;
+    background: radial-gradient(280px circle at var(--cf-mx, 50%) var(--cf-my, 50%),
+        rgba(212, 175, 55, 0.14),
+        rgba(212, 175, 55, 0.04) 40%,
+        transparent 70%);
+    transition: opacity 280ms var(--ease-smooth);
+  }
+
+  body .cf-cursor-card.revealed,
+  body .cf-cursor-card.is-visible,
+  body .cf-cursor-card:not(.reveal-on-scroll):not(.cf-reveal) {
+    transform:
+      perspective(960px) rotateX(var(--cf-rx, 0deg)) rotateY(var(--cf-ry, 0deg)) translate3d(0, var(--cf-lift, 0px), 0);
+  }
+
+  body .cf-cursor-card:hover {
+    --cf-lift: -3px;
+    border-color: rgba(212, 175, 55, 0.6);
+    box-shadow: 0 18px 34px -16px rgba(42, 24, 14, 0.22);
+  }
+
+  body .cf-cursor-card.is-cursor-active {
+    will-change: transform;
+    transition:
+      opacity var(--motion-reveal) var(--ease-smooth),
+      transform 110ms linear,
+      box-shadow 260ms var(--ease-smooth),
+      border-color 220ms ease;
+  }
+
+  body .cf-cursor-card.is-cursor-active::before {
+    opacity: 1;
+  }
+
+  body .cf-cursor-media>img {
+    transition:
+      transform 460ms var(--ease-smooth),
+      filter var(--motion-base) ease;
+  }
+
+  body .cf-cursor-media:hover>img,
+  body .group:hover .cf-cursor-media>img {
+    transform: translate3d(var(--cf-px, 0px), var(--cf-py, 0px), 0) scale(1.045);
+  }
+
+  body .cf-cursor-media.is-cursor-active>img,
+  body .product-card:hover .cf-cursor-media.is-cursor-active>.product-card-img {
+    will-change: transform;
+    transition: transform 120ms linear, filter var(--motion-base) ease;
+    transform: translate3d(var(--cf-px, 0px), var(--cf-py, 0px), 0) scale(1.05);
+  }
+}
+
+/* =========================================
+   3. Interactive & Pressable Buttons
+   ========================================= */
+body .cf-pressable {
+  transition:
+    transform 180ms var(--ease-smooth),
+    box-shadow 220ms var(--ease-smooth),
+    background-color 200ms ease,
+    border-color 200ms ease,
+    color 200ms ease,
+    filter 180ms ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body .cf-pressable:focus-visible {
+  outline: 2px solid var(--gold-500);
+  outline-offset: 2px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  body .cf-pressable:not(:disabled):hover {
+    transform: translate3d(0, -1.5px, 0);
+    box-shadow: 0 10px 22px -12px rgba(42, 24, 14, 0.34);
+  }
+
+  body .faq-trigger.cf-pressable:not(:disabled):hover {
+    transform: translate3d(0, -1px, 0);
+    box-shadow: none;
+  }
+}
+
+body .cf-pressable:not(:disabled):active,
+body .cf-pressable:not(:disabled).is-pressed {
+  transform: translate3d(0, 0.5px, 0) scale(0.972);
+  filter: brightness(0.97);
+  box-shadow: 0 4px 10px -6px rgba(42, 24, 14, 0.28);
+  transition-duration: 90ms;
+}
+
+body .faq-trigger.cf-pressable:not(:disabled):active,
+body .faq-trigger.cf-pressable:not(:disabled).is-pressed {
+  transform: scale(0.992);
+  box-shadow: none;
+}
+
+.cf-ripple-host {
+  overflow: hidden;
+}
+
+.cf-ripple-host:not(.whatsapp-float) {
+  position: relative;
+}
+
+.cf-ripple-wave {
+  position: absolute;
+  border-radius: 9999px;
+  pointer-events: none;
+  transform: scale(0);
+  opacity: 0.44;
+  background: radial-gradient(circle,
+      rgba(255, 255, 255, 0.72) 0%,
+      rgba(212, 175, 55, 0.36) 62%,
+      transparent 100%);
+  animation: cfRippleExpand 560ms var(--ease-smooth) forwards;
+  z-index: 2;
+}
+
+@keyframes cfRippleExpand {
+  to {
+    transform: scale(1);
+    opacity: 0;
+  }
+}
+
+/* Animasi hover kursor pada kartu / blok interaktif */
+.cf-hover-lift {
+  transition:
+    transform var(--motion-base) var(--ease-smooth),
+    box-shadow var(--motion-base) var(--ease-smooth),
+    border-color var(--motion-fast) ease;
+}
+
+.cf-hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px -14px rgba(61, 35, 20, 0.22);
+}
+
+/* Optimalisasi hover kursor pada foto */
+.cf-photo-frame {
+  overflow: hidden;
+  position: relative;
+}
+
+.cf-photo-frame>img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 650ms var(--ease-smooth), filter var(--motion-base) ease;
+}
+
+.cf-photo-frame:hover>img,
+.group:hover .cf-photo-frame>img {
+  will-change: transform;
+  transform: scale(1.05);
+}
+
+.cf-photo-frame:not(:hover)>img {
+  will-change: auto;
+}
+
+/* Hormati preferensi pengurangan gerak pengguna */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  main,
+  footer,
+  body #site-header .nav-link,
+  body #site-header .nav-link:hover,
+  body #site-header .nav-link:focus-visible,
+  body #site-header .mobile-nav-link,
+  .cf-nav-indicator,
+  .reveal-on-scroll,
+  .reveal-on-scroll.revealed,
+  .reveal-on-scroll.is-visible,
+  .cf-reveal,
+  .cf-reveal.revealed,
+  .cf-reveal.is-visible,
+  .cf-cursor-card,
+  .cf-cursor-card:hover,
+  .cf-cursor-media>img,
+  .cf-cursor-media:hover>img,
+  .cf-pressable,
+  .cf-pressable:hover,
+  .cf-pressable:active,
+  .cf-hover-lift,
+  .cf-hover-lift:hover,
+  .cf-photo-frame>img,
+  .cf-photo-frame:hover>img {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+    will-change: auto !important;
+    filter: none !important;
+    pointer-events: auto !important;
+  }
+
+  .cf-cursor-card::before,
+  .cf-ripple-wave {
+    display: none !important;
+  }
+}
