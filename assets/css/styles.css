@@ -1,22 +1,34 @@
-@view-transition {
-  navigation: auto;
+/* ==========================================================================
+   Page Transition
+   Driven by main.js, not by cross-document `@view-transition`. A browser that
+   snapshots the incoming document for an automatic view transition captures it
+   before the deferred Tailwind runtime stylesheet is injected, so the fade-in
+   reveals an unstyled layout that reflows a few hundred ms later.
+   ========================================================================== */
+
+/* Opacity only. A transform or filter on <body> would turn it into the
+   containing block for the fixed header and the floating WhatsApp button. */
+html.cf-page-leaving body {
+  opacity: 0;
+  transition: opacity var(--cf-page-leave) ease-in;
 }
 
-::view-transition-old(root) {
-  animation: cocofiber-page-fade-out 360ms ease-in both;
+html.cf-page-booting body {
+  opacity: 0;
+  animation: cf-page-boot-release 1ms linear 900ms forwards;
 }
 
-::view-transition-new(root) {
-  animation: cocofiber-page-fade-in 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+html.cf-page-entering body {
+  animation: cf-page-enter var(--cf-page-enter) ease-out both;
 }
 
-@keyframes cocofiber-page-fade-out {
+@keyframes cf-page-boot-release {
   to {
-    opacity: 0;
+    opacity: 1;
   }
 }
 
-@keyframes cocofiber-page-fade-in {
+@keyframes cf-page-enter {
   from {
     opacity: 0;
   }
@@ -50,6 +62,8 @@
   --motion-fast: 220ms;
   --motion-base: 350ms;
   --motion-reveal: 650ms;
+  --cf-page-leave: 180ms;
+  --cf-page-enter: 300ms;
 }
 
 .bg-espresso-950,
@@ -961,5 +975,13 @@ body .faq-trigger.cf-pressable:not(:disabled).is-pressed {
   .cf-cursor-card::before,
   .cf-ripple-wave {
     display: none !important;
+  }
+
+  html.cf-page-booting body,
+  html.cf-page-leaving body,
+  html.cf-page-entering body {
+    opacity: 1 !important;
+    animation: none !important;
+    transition: none !important;
   }
 }

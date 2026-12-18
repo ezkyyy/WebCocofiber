@@ -1594,7 +1594,7 @@
         message: customNoteText
       });
       const targetUrl = `contact.html?${params.toString()}#rfq-form`;
-      window.location.href = targetUrl;
+      window.cocofiberNavigate(targetUrl);
       return;
     }
 
@@ -1717,7 +1717,7 @@
           badgeText = currentLocale === 'id' ? '20ft cocok' : '20ft fit';
           containerText = currentLocale === 'id' ? '1 x kontainer standar 20ft' : '1 x 20ft Standard';
           utilizationText = currentLocale === 'id' ? `${pct}% kapasitas 20ft` : `${pct}% of 20ft capacity`;
-          leadTimeText = currentLocale === 'id' ? '10 – 14 hari kerja' : '10 – 14 business days';
+          leadTimeText = currentLocale === 'id' ? '10 â€“ 14 hari kerja' : '10 â€“ 14 business days';
         } else {
           const count40 = Math.ceil(totalMt / cap40);
           const pct = Math.min(100, Math.round((totalMt / (count40 * cap40)) * 100));
@@ -2719,4 +2719,97 @@
   } else {
     window.initCocofiberMotion();
   }
+})();
+
+/* =========================================
+   Page Transition
+   (Exit fade + enter fade gated on the Tailwind runtime stylesheet)
+   ========================================= */
+(() => {
+  const rootEl = document.documentElement;
+  const headerEl = document.getElementById('site-header');
+  const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const BOOT_LIMIT_MS = 900;
+  const BOOT_RETRY_MS = 40;
+  const LEAVE_MS = 180;
+  const ENTER_MS = 300;
+
+  const enterCutoff = performance.now() + BOOT_LIMIT_MS - ENTER_MS;
+  let bootReleased = !rootEl.classList.contains('cf-page-booting');
+  let leaving = false;
+
+  /* `fixed` on the header comes only from the deferred Tailwind runtime sheet;
+     styles.css never positions #site-header. */
+  const isTailwindApplied = () =>
+    !!headerEl && window.getComputedStyle(headerEl).position === 'fixed';
+
+  const releaseBootGate = () => {
+    if (bootReleased) return;
+    bootReleased = true;
+    rootEl.classList.remove('cf-page-booting');
+    if (reducedMotionQuery.matches || performance.now() > enterCutoff) return;
+    rootEl.classList.add('cf-page-entering');
+    window.setTimeout(() => rootEl.classList.remove('cf-page-entering'), ENTER_MS + 60);
+  };
+
+  const releaseWhenStyled = () => {
+    if (bootReleased) return;
+    if (isTailwindApplied()) {
+      releaseBootGate();
+      return;
+    }
+    if (performance.now() > enterCutoff) {
+      releaseBootGate();
+      return;
+    }
+    window.setTimeout(releaseWhenStyled, BOOT_RETRY_MS);
+  };
+
+  if (!bootReleased) {
+    // Hard ceiling: covers main.js loading before the stylesheet ever settles.
+    window.setTimeout(releaseBootGate, BOOT_LIMIT_MS);
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', releaseWhenStyled);
+    } else {
+      releaseWhenStyled();
+    }
+    window.addEventListener('load', releaseWhenStyled, { once: true });
+  }
+
+  const leaveTo = (url) => {
+    if (leaving) return;
+    leaving = true;
+    rootEl.classList.remove('cf-page-entering');
+    rootEl.classList.add('cf-page-leaving');
+    window.setTimeout(() => window.location.assign(url), LEAVE_MS);
+  };
+
+  window.cocofiberNavigate = leaveTo;
+
+  const isSameSiteLink = (anchor) => {
+    if (anchor.target && anchor.target !== '_self') return false;
+    if (anchor.hasAttribute('download')) return false;
+    const rawHref = (anchor.getAttribute('href') || '').trim();
+    if (!rawHref || rawHref.startsWith('#') || /^[a-z][a-z0-9+.-]*:/i.test(rawHref)) return false;
+    try {
+      return new URL(anchor.href, window.location.href).origin === window.location.origin;
+    } catch (err) {
+      return false;
+    }
+  };
+
+  document.addEventListener('click', (event) => {
+    if (event.defaultPrevented || event.button !== 0) return;
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (reducedMotionQuery.matches) return;
+    const anchor = event.target instanceof Element ? event.target.closest('a[href]') : null;
+    if (!anchor || !isSameSiteLink(anchor)) return;
+    event.preventDefault();
+    leaveTo(anchor.href);
+  });
+
+  window.addEventListener('pageshow', () => {
+    leaving = false;
+    rootEl.classList.remove('cf-page-leaving');
+  });
 })();
