@@ -20,15 +20,19 @@ window.COCOFIBER_DATA = {
     tagline: "Indonesian Coconut & Agricultural By-Products Exporter",
     owner: "Adit Prayogo",
     ownerRole: "Owner",
+    contactName: "Wawan Agama",
+    contactRole: "Export Sales",
     established: 2025,
     marketplace: "go4WorldBusiness",
     marketplaceMemberSince: "17 August 2025",
     profileUpdated: "5 September 2026",
-    commodities: ["Cocofiber", "Coco peat", "Rice husk"],
-    profileUrl: "https://www.go4worldbusiness.com/member/view/4507914/pt-multi-agro-sulawesi.html#contact",
-    email: "",
+    commodities: ["Cocofiber", "Cocopeat"],
+    profileUrl: "https://www.go4worldbusiness.com/members/view/MASCOCOFIBER",
+    email: "multiagrosulawesi@gmail.com",
     whatsapp: "+62 851-5128-1115",
     whatsappDigits: "6285151281115",
+    whatsappAlt: "+62 856-9679-8557",
+    whatsappAltDigits: "6285696798557",
     phone: "",
     rfqEndpoint: "",
     factoryAddress: "Not publicly listed",
@@ -36,61 +40,16 @@ window.COCOFIBER_DATA = {
     portOfLoading: "Confirmed during buyer inquiry",
     nibPlaceholder: "[NIB: 0000000000000]",
     npwpPlaceholder: "[NPWP Badan Usaha Terdaftar]",
-    hsCodeDefault: "5305.00.20 (Coconut / Coir Fiber, Raw & Processed)"
+    hsCodeDefault: "5305.00.21 (Coconut / Coir Fiber, Raw & Processed)"
   },
 
   categories: [
     { id: "all", label: "Semua" },
-    { id: "raw", label: "Raw/Natural Fiber" },
     { id: "baled", label: "Baled Fiber" },
-    { id: "curled", label: "Curled/Twisted" },
     { id: "mattress", label: "Mattress/Short Fiber" }
   ],
 
   products: [
-    {
-      id: "cf-raw-golden",
-      name: "Golden Coco Fiber (Coconut Fiber)",
-      shortName: "Golden Coco Fiber",
-      category: "raw",
-      categoryLabel: "Raw/Natural Fiber",
-      badge: "Export Best Seller",
-      image: "assets/images/raw-cocofiber.webp",
-      imageAlt: "Serat kelapa kuning keemasan yang bersih dan panjang dari Sulawesi Tengah",
-      summary:
-        "Natural fiber extracted from the fibrous husk of Central Sulawesi coconuts. Processed using modern decorticating machinery to ensure long, clean, and golden-yellow fibers.",
-      keyFeatures: [
-        "Low moisture content",
-        "Low dust percentage",
-        "High tensile strength",
-        "Uniform bale compaction"
-      ],
-      exportPackaging: "Hydraulic pressed bales bound with plastic straps (custom bale weight upon request)",
-      specs: {
-        gradeType: "Golden-yellow long, clean coconut fiber",
-        moistureContent: "Max. 15% – 18% (Sun-dried & QC checked)",
-        impurityDust: "Low dust percentage",
-        fiberLength: "Long fiber (grade confirmed on inquiry)",
-        baleWeight: "Custom bale weight upon request",
-        moq: "1 x 20ft Container (Min. 10 MT)",
-        processing: "Modern Decorticating Machinery",
-        origin: "Central Sulawesi, Indonesia",
-        color: "Golden-yellow",
-        hsCode: "5305.00.20"
-      },
-      containerLoad: {
-        "20ft": { mt: 10.5, bales: 105 },
-        "40hc": { mt: 23.0, bales: 230 }
-      },
-      baleAvgKg: 100,
-      applications: [
-        "Spring mattresses",
-        "Car seat cushioning",
-        "Coconut fiber mats",
-        "Erosion control netting",
-        "Acoustic insulation panels"
-      ]
-    },
     {
       id: "cf-baled-std",
       name: "Hydraulic Compressed Baled Cocofiber (Export Block)",
@@ -98,7 +57,7 @@ window.COCOFIBER_DATA = {
       category: "baled",
       categoryLabel: "Baled Fiber",
       badge: "High Density Load",
-      image: "assets/images/baled-cocofiber.webp",
+      image: "assets/images/cocofiber-bales-warehouse.webp",
       imageAlt: "Bal press cocofiber standar ekspor tersusun di atas palet gudang",
       summary:
         "Cocofiber yang dipadatkan menggunakan mesin press hidrolik bertekanan tinggi guna memaksimalkan tonase muatan kontainer dan efisiensi biaya freight internasional.",
@@ -108,14 +67,13 @@ window.COCOFIBER_DATA = {
         impurityDust: "Max. 3% – 5%",
         fiberLength: "8 – 22 cm (Sorted Mix)",
         baleWeight: "100 – 120 kg / Hydraulic Bale (PP/Steel Strapped)",
-        moq: "1 x 20ft Container (11 MT) / 1 x 40ft HC (24 MT)",
+        moq: "40 HC – Minimum 19 MT",
         processing: "Decorticated, Sun-Dried, Hydraulic Pressed",
         origin: "Indonesia",
         color: "Golden Brown to Medium Brown",
-        hsCode: "5305.00.20"
+        hsCode: "5305.00.21"
       },
       containerLoad: {
-        "20ft": { mt: 11.5, bales: 105 },
         "40hc": { mt: 24.5, bales: 220 }
       },
       baleAvgKg: 110,
@@ -133,7 +91,7 @@ window.COCOFIBER_DATA = {
       category: "baled",
       categoryLabel: "Baled Fiber",
       badge: "Low Impurity < 2%",
-      image: "assets/images/processing-cocofiber.webp",
+      image: "assets/images/cocofiber-decorticator-machine.webp",
       imageAlt: "Proses penyortiran dan pengayakan ganda serat cocofiber rendah debu",
       summary:
         "Varian bal press dengan proses penyaringan ganda untuk menghasilkan kadar cocopeat/debu sangat rendah, ideal bagi manufaktur yang mensyaratkan lini produksi bersih.",
@@ -143,14 +101,13 @@ window.COCOFIBER_DATA = {
         impurityDust: "Max. 2% (Extra Screened)",
         fiberLength: "10 – 20 cm",
         baleWeight: "100 kg / Bale (±2 kg tolerance)",
-        moq: "1 x 40ft HC Container (22 – 24 MT)",
+        moq: "40 HC – Minimum 19 MT",
         processing: "Double Rotary Sieving & High-Pressure Baling",
         origin: "Indonesia",
         color: "Clean Golden Brown",
-        hsCode: "5305.00.20"
+        hsCode: "5305.00.21"
       },
       containerLoad: {
-        "20ft": { mt: 11.0, bales: 110 },
         "40hc": { mt: 23.5, bales: 235 }
       },
       baleAvgKg: 100,
@@ -162,48 +119,13 @@ window.COCOFIBER_DATA = {
       ]
     },
     {
-      id: "cf-curled-twisted",
-      name: "Curled / Twisted Coir Fiber (Coir Rope Coil)",
-      shortName: "Curled / Twisted Fiber",
-      category: "curled",
-      categoryLabel: "Curled/Twisted",
-      badge: "Spring Elasticity",
-      image: "assets/images/curled-cocofiber.webp",
-      imageAlt: "Gulungan cocofiber keriting atau twisted coir untuk industri matras dan jok",
-      summary:
-        "Serat sabut kelapa yang dipintal menjadi untaian keriting permanen untuk memberikan daya pegas alami (springiness) tinggi bagi industri matras karet dan jok otomotif.",
-      specs: {
-        gradeType: "Twisted / Curled Coir Rope (Coil Form)",
-        moistureContent: "Max. 15% – 18%",
-        impurityDust: "Max. 3%",
-        fiberLength: "12 – 25 cm (Pre-twist staple) / Coil 25 – 35 kg",
-        baleWeight: "30 kg / Coil or 100 kg / Bundled Bale",
-        moq: "1 x 20ft Container (8.5 – 9.5 MT)",
-        processing: "Curling / Twisting Machine & Steam-Set Option",
-        origin: "Indonesia",
-        color: "Natural Golden Brown",
-        hsCode: "5305.00.20"
-      },
-      containerLoad: {
-        "20ft": { mt: 9.0, bales: 300 },
-        "40hc": { mt: 19.5, bales: 650 }
-      },
-      baleAvgKg: 30,
-      applications: [
-        "Rubberized Coir Mattresses (Spring Core)",
-        "Automotive & Railway Seat Cushions",
-        "Upholstery & Sofa Padding",
-        "Shock-Absorbing Packaging Pads"
-      ]
-    },
-    {
       id: "cf-mattress-grade",
       name: "Mattress & Upholstery Grade Cocofiber",
       shortName: "Mattress Grade Fiber",
       category: "mattress",
       categoryLabel: "Mattress/Short Fiber",
       badge: "Mattress Standard",
-      image: "assets/images/mattress-cocofiber.webp",
+      image: "assets/images/cocofiber-bale-closeup.webp",
       imageAlt: "Cocofiber grade matras dan serat pendek bersih untuk bantalan industri",
       summary:
         "Kombinasi serat pendek hingga menengah dengan tekstur fleksibel, seragam, dan daya sirkulasi udara tinggi untuk bahan baku matras sehat serta panel akustik.",
@@ -213,14 +135,13 @@ window.COCOFIBER_DATA = {
         impurityDust: "Max. 4% (Clean Sieved)",
         fiberLength: "5 – 15 cm (Short to Medium)",
         baleWeight: "95 – 110 kg / Compressed Bale",
-        moq: "1 x 20ft Container (10 MT)",
+        moq: "40 HC – Minimum 19 MT",
         processing: "Decortication, Carding-Ready Sorting & Pressing",
         origin: "Indonesia",
         color: "Light to Golden Brown",
-        hsCode: "5305.00.20"
+        hsCode: "5305.00.21"
       },
       containerLoad: {
-        "20ft": { mt: 10.0, bales: 100 },
         "40hc": { mt: 22.0, bales: 220 }
       },
       baleAvgKg: 100,
@@ -229,41 +150,6 @@ window.COCOFIBER_DATA = {
         "Needle-Punched Coir Felt",
         "Erosion Control Bio-Rolls",
         "Eco-Friendly Pet & Livestock Bedding"
-      ]
-    },
-    {
-      id: "cf-raw-bristle",
-      name: "Long Bristle Coir Fiber (Brush & Broom Grade)",
-      shortName: "Long Bristle Coir",
-      category: "raw",
-      categoryLabel: "Raw/Natural Fiber",
-      badge: "Extra Long Staple",
-      image: "assets/images/raw-cocofiber.webp",
-      imageAlt: "Serat panjang bristle coir fiber untuk industri sikat dan sapu ekspor",
-      summary:
-        "Serat sabut kelapa ekstra panjang yang kaku dan tahan abrasi, disisir khusus untuk manufaktur sikat industri, sapu jalan, dan bahan tenun keset berkualitas tinggi.",
-      specs: {
-        gradeType: "Combed Long Bristle Fiber (1-Tie / 2-Tie Spec)",
-        moistureContent: "Max. 14% – 16%",
-        impurityDust: "Max. 2% (Combed & Cleaned)",
-        fiberLength: "18 – 30 cm (Long Stiff Staple)",
-        baleWeight: "50 kg / Tied Bundle or 100 kg / Bale",
-        moq: "1 x 20ft Container (9 – 10 MT)",
-        processing: "Husk Soaking, Drum Extraction & Manual Combing",
-        origin: "Indonesia",
-        color: "Rich Golden to Chestnut Brown",
-        hsCode: "5305.00.20"
-      },
-      containerLoad: {
-        "20ft": { mt: 9.5, bales: 95 },
-        "40hc": { mt: 20.5, bales: 205 }
-      },
-      baleAvgKg: 100,
-      applications: [
-        "Heavy-Duty Industrial & Street Brushes",
-        "Woven Coir Doormats & Carpets",
-        "Specialty Marine & Handicraft Rope",
-        "High-Tensile Geo-Mesh"
       ]
     }
   ],
@@ -281,21 +167,14 @@ window.COCOFIBER_DATA = {
       title: "Mesin Decorticator & Pengayakan",
       category: "Proses Pengolahan",
       caption: "Pemisahan serat dari cocopeat menggunakan mesin pengurai mekanis dan saringan putar (rotary sieve) untuk menekan kadar debu.",
-      image: "assets/images/processing-cocofiber.webp"
+      image: "assets/images/cocofiber-decorticator-machine.webp"
     },
     {
       id: "gal-qc",
       title: "Inspeksi Kadar Air & Panjang Serat",
       category: "Quality Control",
       caption: "Setiap batch melalui pengecekan kadar air (moisture meter), kadar pengotor, dan panjang serat sebelum masuk tahap pengepakan.",
-      image: "assets/images/raw-cocofiber.webp"
-    },
-    {
-      id: "gal-curled",
-      title: "Proses Pemintalan Curled Fiber",
-      category: "Varian Produk",
-      caption: "Pembuatan gulungan curled/twisted coir fiber dengan elastisitas pegas untuk industri matras dan jok internasional.",
-      image: "assets/images/curled-cocofiber.webp"
+      image: "assets/images/processing-cocofiber.webp"
     },
     {
       id: "gal-mattress",
@@ -309,7 +188,7 @@ window.COCOFIBER_DATA = {
       title: "Bal Press Hidrolik & Gudang Ekspor",
       category: "Gudang & Packing",
       caption: "Bal press standar ekspor diikat kuat dengan strapping PP/baja dan ditata di atas palet di gudang kering siap muat kontainer.",
-      image: "assets/images/baled-cocofiber.webp"
+      image: "assets/images/cocofiber-bales-warehouse.webp"
     }
   ],
 
@@ -318,17 +197,17 @@ window.COCOFIBER_DATA = {
       question: "Apa saja grade dan spesifikasi cocofiber yang tersedia untuk ekspor?",
       questionEn: "Which cocofiber grades and export specifications are available?",
       answer:
-        "Kami menyediakan beberapa varian utama meliputi Raw/Natural Golden Brown Coir Fiber, Hydraulic Compressed Baled Fiber, Double-Screened Low-Dust Fiber, Curled/Twisted Coir Rope, Mattress/Short Fiber, serta Long Bristle Fiber. Standar kadar air dijaga pada kisaran 14%–18% dengan kadar pengotor/debu 2%–5% sesuai grade yang dipilih. Spesifikasi khusus (custom moisture, ukuran bal, atau strapping) dapat didiskusikan untuk pesanan kontrak rutin.",
+        "Kami berfokus pada serat kelapa (coir fiber) dengan varian utama Hydraulic Compressed Baled Fiber, Double-Screened Low-Dust Baled Fiber, serta Mattress/Short Fiber. Standar kadar air dijaga pada kisaran 14%–18% dengan kadar pengotor/debu 2%–5% sesuai grade yang dipilih. Spesifikasi khusus (custom moisture, ukuran bal, atau strapping) dapat didiskusikan untuk pesanan kontrak rutin.",
       answerEn:
-        "Available cocofiber options include raw natural golden fiber, hydraulic compressed bales, low-dust screened fiber, curled or twisted coir, mattress fiber, and long bristle fiber. Moisture and impurity specifications vary by grade and are confirmed against the buyer's requirements before order."
+        "Our focus is coir fiber, available as hydraulic compressed baled fiber, double-screened low-dust baled fiber, and mattress/short fiber. Moisture and impurity specifications vary by grade and are confirmed against the buyer's requirements before order."
     },
     {
       question: "Berapa Minimum Order Quantity (MOQ) dan kapasitas muatan per kontainer?",
       questionEn: "What are the minimum order quantity (MOQ) and container load estimates?",
       answer:
-        "MOQ standar kami adalah 1 x 20ft Container (sekitar 9–11,5 MT tergantung varian dan tingkat kompresi bal). Untuk efisiensi biaya pengiriman laut internasional, mayoritas buyer memilih 1 x 40ft High Cube (HC) yang mampu memuat 19,5–24,5 MT (±200–235 bal untuk bal press ±100–110 kg, atau ±650 coil untuk curled fiber).",
+        "MOQ kami adalah 40 HC – Minimum 19 MT. Kapasitas muat penuh satu kontainer 40 feet High Cube berkisar 19–24,5 MT tergantung varian dan tingkat kompresi bal (±200–235 bal untuk bal press ±100–110 kg).",
       answerEn:
-        "The standard MOQ is one 20ft container. Indicative capacity varies by product and compression; a 40ft High Cube may suit larger orders. Confirm the selected grade, bale format, and final load estimate with the export team."
+        "Our MOQ is 40 HC – Minimum 19 MT. A full 40 feet High Cube container carries roughly 19–24.5 MT depending on the grade and bale compression (±200–235 bales for 100–110 kg pressed bales)."
     },
     {
       question: "Apakah buyer dapat memesan sampel sebelum kontrak volume besar?",
@@ -347,18 +226,18 @@ window.COCOFIBER_DATA = {
         "Payment terms are agreed during quotation and may depend on order volume, buyer verification, and the final sales contract. Please include your preferred terms in the inquiry."
     },
     {
-      question: "Incoterms dan dokumen ekspor apa saja yang disediakan?",
-      questionEn: "Which Incoterms and export documents can be discussed?",
+      question: "Metode pengiriman (Incoterms) dan dokumen ekspor apa saja yang disediakan?",
+      questionEn: "Which shipping terms (Incoterms) and export documents can be discussed?",
       answer:
-        "Pilihan Incoterms seperti EXW, FOB, atau CIF, pelabuhan muat, dan dokumen ekspor dibahas sesuai produk, tujuan, serta persyaratan negara buyer. Kebutuhan dokumen dapat mencakup Commercial Invoice, Packing List, Bill of Lading, COO/SKA, phytosanitary, dan fumigasi bila dipersyaratkan.",
+        "Metode pengiriman kami adalah EXW dan FOB. Pelabuhan muat dan dokumen ekspor dibahas sesuai produk, tujuan, serta persyaratan negara buyer. Kebutuhan dokumen dapat mencakup Commercial Invoice, Packing List, Bill of Lading, COO/SKA, phytosanitary, dan fumigasi bila dipersyaratkan.",
       answerEn:
-        "EXW, FOB, or CIF terms, loading port, and export documents are confirmed for the product, destination, and buyer requirements. Documents may include a commercial invoice, packing list, bill of lading, certificate of origin, phytosanitary certificate, and fumigation certificate where required."
+        "We ship EXW and FOB. The loading port and export documents are confirmed for the product, destination, and buyer requirements. Documents may include a commercial invoice, packing list, bill of lading, certificate of origin, phytosanitary certificate, and fumigation certificate where required."
     },
     {
       question: "Berapa lama lead time produksi dan persiapan muat kontainer?",
       questionEn: "What is the production and container-loading lead time?",
       answer:
-        "Untuk pesanan perdana 1–2 kontainer 40ft HC, waktu persiapan produksi, pengeringan, pengepakan bal, dan pengurusan dokumen karantina berkisar antara 10–18 hari kerja setelah konfirmasi pembayaran/L/C diterima. Untuk buyer dengan jadwal pengiriman rutin bulanan, kami menyiapkan alokasi stok khusus agar pengiriman berjalan tepat waktu.",
+        "Untuk pesanan perdana 1–2 kontainer 40 feet High Cube, waktu persiapan produksi, pengeringan, pengepakan bal, dan pengurusan dokumen karantina berkisar antara 10–18 hari kerja setelah konfirmasi pembayaran/L/C diterima. Untuk buyer dengan jadwal pengiriman rutin bulanan, kami menyiapkan alokasi stok khusus agar pengiriman berjalan tepat waktu.",
       answerEn:
         "Production and loading schedules depend on the selected product, order size, and current availability. Share your target shipment date in the inquiry so the team can confirm a schedule."
     }

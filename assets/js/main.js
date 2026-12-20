@@ -31,7 +31,6 @@
     'Indonesian Cocofiber Exporter': { id: 'Eksportir Cocofiber Indonesia', en: 'Indonesian Cocofiber Exporter' },
     'Producer · Processor · Exporter': { id: 'Produsen · Pengolah · Eksportir', en: 'Producer · Processor · Exporter' },
     'Natural coir fiber, prepared for global industry.': { id: 'Produsen & Eksportir Serat Kelapa Premium Sulawesi Tengah', en: 'Premium Indonesian Coco Fiber & Sustainable Coconut Derivatives' },
-    'Pemasok dan eksportir serat sabut kelapa langsung dari Indonesia. Cocofiber tersortir dengan kadar air terkontrol dan kemasan bal press untuk kebutuhan matras, geotekstil, sikat, hortikultura, serta komposit alami.': { id: 'Memasok bahan baku pertanian berkualitas tinggi langsung dari Indonesia Timur ke pasar global dengan jaminan standar ekspor, rantai pasok berkelanjutan, dan pelayanan terpercaya.', en: 'Exporting high-grade agricultural raw materials directly from Central Sulawesi to global markets with guaranteed quality, fair trade, and reliable supply chains.' },
     'A dependable supply partner': { id: 'Keunggulan Utama', en: 'Value Proposition' },
     'Built around consistency, care and export discipline.': { id: 'Pasokan unggul, perdagangan adil, dan layanan ekspor terpercaya.', en: 'Quality supply, fair trade, and reliable export service.' },
     'Kami bermitra dengan jaringan petani dan sentra pengolahan kelapa, menyelaraskan sortasi, pengeringan, dan pengepakan dengan spesifikasi industri buyer.': { id: 'Kami menghubungkan hasil bumi Sulawesi Tengah dengan pasar global melalui kemitraan langsung dan rantai pasok yang adil.', en: 'We connect Central Sulawesi agricultural produce with global markets through direct partnerships and fair supply chains.' },
@@ -44,28 +43,21 @@
     'Export support': { id: 'Pengiriman Tepat Waktu', en: 'Global Shipping Reliability' },
     'Dukungan spesifikasi dan koordinasi dokumen ekspor untuk buyer B2B.': { id: 'Komunikasi responsif dan kepastian jadwal kontainer untuk buyer internasional.', en: 'On-time container shipping and responsive communication for international buyers.' },
     'Featured product': { id: 'Produk Unggulan', en: 'Featured Products' },
-    'Compressed Baled Cocofiber': { id: 'Cocofiber Emas', en: 'Golden Coco Fiber' },
     'From husk to industry': { id: 'Produk Unggulan', en: 'Featured Products' },
-    'A natural material with a global role.': { id: 'Cocofiber Emas (Serat Kelapa)', en: 'Golden Coco Fiber (Coconut Fiber)' },
-    'Serat kelapa menjadi bahan baku bernilai untuk matras dan jok, geotekstil pengendali erosi, tali dan sikat, hingga hortikultura serta material komposit. Pilih grade, panjang serat, dan kepadatan bal sesuai kebutuhan lini produksi.': { id: 'Serat alam fleksibel dan kuat untuk bahan kasur, jok otomotif, dan sabut pengendali erosi.', en: 'High-tensile natural fiber for mattress manufacturing, automotive seating, and erosion control mats.' },
     'View product specifications': { id: 'Lihat spesifikasi produk', en: 'View product specifications' },
     'Export operations & logistics partners': { id: 'Operasi ekspor & mitra logistik', en: 'Export operations & logistics partners' },
     'Connected to global freight routes.': { id: 'Terhubung dengan jalur pengiriman global.', en: 'Connected to global freight routes.' },
     'Pilihan layanan pelayaran dan kurir bergantung pada rute, jadwal, dan ketersediaan. Pelabuhan muat mencakup Tanjung Priok, Tanjung Perak, dan Belawan.': { id: 'Pilihan pelayaran dan kurir disesuaikan dengan rute, jadwal, dan ketersediaan. Pelabuhan muat dikonfirmasi saat inquiry.', en: 'Carrier and courier options depend on route, schedule, and availability. The loading port is confirmed during inquiry.' },
-    'Three export commodities.': { id: 'Ringkasan Produk Unggulan', en: 'Featured Products Teaser' },
-    'Cocofiber': { id: 'Cocofiber Emas', en: 'Golden Coco Fiber' },
-    'Coco peat': { id: 'Coco Peat Organik', en: 'Organic Coco Peat' },
-    'Rice husk': { id: 'Sekam Padi Alami', en: 'Natural Rice Husk' },
+    'Cocopeat': { id: 'Cocopeat Organik', en: 'Organic Cocopeat' },
     'Serat sabut kelapa': { id: 'Serat alami fleksibel dan kuat untuk bahan kasur, jok otomotif, dan sabut pengendali erosi.', en: 'High-tensile natural fiber for mattresses, automotive seating, and erosion-control mats.' },
     'Serbuk sabut kelapa': { id: 'Media tanam berkualitas dengan daya serap air tinggi untuk hortikultura dan rumah kaca.', en: 'High water-retention growing medium for horticulture, commercial greenhouses, and soil conditioning.' },
-    'Sekam padi': { id: 'Produk sampingan pertanian ramah lingkungan untuk bahan bakar industri dan alas kandang unggas.', en: 'Eco-friendly agricultural byproduct for industrial fuel, poultry bedding, and silica extraction.' },
     'Planning your next agricultural supply?': { id: 'Siap Mengimpor Cocofiber Berkualitas dari Indonesia?', en: 'Ready to Source Premium Coco Fiber from Indonesia?' },
     'Request a quotation': { id: 'Hubungi Tim Sales via WhatsApp', en: 'Contact Sales via WhatsApp' },
     'Start a conversation': { id: 'Hubungi Tim Ekspor Kami', en: 'Contact Our Export Team' },
     'Established & Registered Indonesian Export Supplier': { id: 'Terdaftar Resmi sebagai Pemasok Ekspor Indonesia', en: 'Established & Registered Indonesian Export Supplier' },
     'Sustainable & Eco-Friendly Sourcing': { id: 'Bahan Baku Ramah Lingkungan & Berkelanjutan', en: 'Sustainable & Eco-Friendly Sourcing' },
     'Strategic Agricultural Export Hub': { id: 'Pusat Komoditas Kelapa Indonesia Timur', en: 'Strategic Agricultural Export Hub' },
-    'Contact our sales export team today to receive detailed specification sheets and competitive FOB/CIF shipping quotes.': { id: 'Hubungi tim ekspor kami hari ini untuk mendapatkan lembar spesifikasi teknis dan penawaran harga FOB/CIF terbaik.', en: 'Contact our sales export team today to receive detailed specification sheets and competitive FOB/CIF shipping quotes.' },
+    'Contact our sales export team today to receive detailed specification sheets and competitive FOB shipping quotes.': { id: 'Hubungi tim ekspor kami hari ini untuk mendapatkan lembar spesifikasi teknis dan penawaran harga FOB terbaik.', en: 'Contact our sales export team today to receive detailed specification sheets and competitive FOB shipping quotes.' },
     'Explore': { id: 'Jelajahi', en: 'Explore' },
     'Trade terms': { id: 'Ketentuan perdagangan', en: 'Trade terms' },
     'Contact export desk ↗': { id: 'Hubungi tim ekspor ↗', en: 'Contact export desk ↗' },
@@ -86,7 +78,6 @@
     'Cocofiber, made ready': { id: 'Cocofiber, disiapkan', en: 'Cocofiber, made ready' },
     'for your production line.': { id: 'untuk lini produksi Anda.', en: 'for your production line.' },
     'Hydraulic Compressed Baled Cocofiber': { id: 'Cocofiber Bal Press Hidrolik', en: 'Hydraulic Compressed Baled Cocofiber' },
-    'Serat sabut kelapa yang dikeringkan, disortir, lalu dipadatkan dengan mesin press hidrolik untuk memaksimalkan efisiensi muatan. Ditujukan bagi kebutuhan industri matras, otomotif, geotekstil, hortikultura, dan komposit.': { id: 'Serat sabut kelapa dikeringkan, disortir, dan dipadatkan dengan mesin press hidrolik untuk efisiensi muatan. Cocok untuk industri matras, otomotif, geotekstil, hortikultura, dan komposit.', en: 'Coconut fiber is dried, sorted, and hydraulically compressed to improve container efficiency. Intended for mattress, automotive, geotextile, horticulture, and composite industries.' },
     'Technical specifications': { id: 'Spesifikasi teknis', en: 'Technical specifications' },
     'Container load estimator': { id: 'Estimator muatan kontainer', en: 'Container load estimator' },
     'Plan an indicative load.': { id: 'Rencanakan estimasi muatan.', en: 'Plan an indicative load.' },
@@ -106,7 +97,6 @@
     'Public telephone': { id: 'Telepon publik', en: 'Public telephone' },
     'Not listed publicly': { id: 'Tidak dicantumkan untuk publik', en: 'Not listed publicly' },
     'Products': { id: 'Produk', en: 'Products' },
-    'Cocofiber · Coco peat · Rice husk': { id: 'Cocofiber · Coco peat · Rice husk', en: 'Cocofiber · Coco peat · Rice husk' },
     'Nomor telepon tidak dipublikasikan. Permintaan awal diarahkan melalui formulir inquiry pada profil go4WorldBusiness.': { id: 'Nomor telepon tidak dipublikasikan. Permintaan awal diarahkan melalui formulir inquiry profil go4WorldBusiness.', en: 'The telephone number is not public. Initial inquiries are directed through the inquiry form on the go4WorldBusiness profile.' },
     'Inquire Now on go4WorldBusiness': { id: 'Kirim Inquiry di go4WorldBusiness', en: 'Inquire Now on go4WorldBusiness' },
     'Request for quotation': { id: 'Permintaan penawaran', en: 'Request for quotation' },
@@ -134,10 +124,9 @@
     'Panjang serat pilihan': { id: 'Panjang serat pilihan', en: 'Selected fiber length' },
     'Rentang berat bal': { id: 'Rentang berat bal', en: 'Bale weight range' },
     'Bal press hidrolik dan pengaturan muatan untuk efisiensi pengiriman.': { id: 'Bal press hidrolik dan pengaturan muatan untuk efisiensi pengiriman.', en: 'Hydraulic baling and load planning for shipping efficiency.' },
-    'Produsen dan pemasok cocofiber Indonesia untuk kebutuhan industri global. HS Code 5305.00.20 · Origin: Indonesia.': { id: 'Produsen dan pemasok cocofiber Indonesia untuk industri global. HS Code 5305.00.20 · Asal: Indonesia.', en: 'Indonesian cocofiber producer and supplier for global industry. HS Code 5305.00.20 · Origin: Indonesia.' },
+    'Produsen dan pemasok cocofiber Indonesia untuk kebutuhan industri global. HS Code 5305.00.21 · Indonesia.': { id: 'Produsen dan pemasok cocofiber Indonesia untuk industri global. HS Code 5305.00.21 · Indonesia.', en: 'Indonesian cocofiber producer and supplier for global industry. HS Code 5305.00.21 · Indonesia.' },
     'Start a conversation': { id: 'Mulai percakapan', en: 'Start a conversation' },
     'Agricultural product portfolio': { id: 'Portofolio produk pertanian', en: 'Agricultural product portfolio' },
-    'Three export commodities.': { id: 'Tiga komoditas ekspor.', en: 'Three export commodities.' },
     'Company profile': { id: 'Profil perusahaan', en: 'Company profile' },
     'Rooted in Indonesia.': { id: 'Berakar di Indonesia.', en: 'Rooted in Indonesia.' },
     'Ready for industry.': { id: 'Siap untuk industri.', en: 'Ready for industry.' },
@@ -149,14 +138,11 @@
     'Local value, responsibly sourced.': { id: 'Nilai lokal dari rantai pasok bertanggung jawab.', en: 'Local value, responsibly sourced.' },
     'Rantai pasok perusahaan berfokus pada pemberdayaan petani dan pengolah lokal di Sulawesi Tengah. Pemanfaatan cocofiber dan hasil pertanian membantu meningkatkan nilai tambah bahan lokal melalui praktik usaha yang adil, berkelanjutan, dan berintegritas.': { id: 'Rantai pasok perusahaan berfokus pada pemberdayaan petani dan pengolah lokal di Sulawesi Tengah. Cocofiber dan hasil pertanian meningkatkan nilai tambah bahan lokal melalui praktik usaha yang adil, berkelanjutan, dan berintegritas.', en: 'The company focuses on empowering farmers and local processors in Central Sulawesi. Cocofiber and agricultural products add value to local resources through fair, sustainable, and integrity-led business practices.' },
     'Operasi berbasis di Sulawesi Tengah, Indonesia Timur; alamat kantor atau gudang tidak dicantumkan sebagai pin publik.': { id: 'Wilayah operasi berada di Sulawesi Tengah, Indonesia Timur. Alamat kantor atau gudang tidak ditampilkan sebagai pin publik.', en: 'Operations are based in Central Sulawesi, Eastern Indonesia. No public office or warehouse pin is listed.' },
-    'Regional operating area': { id: 'Wilayah operasional', en: 'Regional operating area' },
     'Natural fiber, prepared with industrial needs in mind.': { id: 'Serat alami yang disiapkan untuk kebutuhan industri.', en: 'Natural fiber, prepared with industrial needs in mind.' },
     'Matras & jok otomotif': { id: 'Matras & jok otomotif', en: 'Mattress & automotive upholstery' },
     'Rubberized coir pad, kasur, bantalan kursi.': { id: 'Bantalan coir berlapis karet, kasur, dan jok.', en: 'Rubberized coir pads, mattresses, and seat cushions.' },
     'Geotekstil & sipil': { id: 'Geotekstil & sipil', en: 'Geotextiles & civil works' },
     'Pengendali erosi lereng, matras, bio-roll.': { id: 'Pengendali erosi lereng, matras, dan bio-roll.', en: 'Slope erosion control, mats, and bio-rolls.' },
-    'Sikat industri & tali': { id: 'Sikat industri & tali', en: 'Industrial brushes & rope' },
-    'Bristle fiber, sapu, sikat, dan coir twine.': { id: 'Serat bristle, sapu, sikat, dan tali coir.', en: 'Bristle fiber, brooms, brushes, and coir twine.' },
     'Hortikultura & komposit': { id: 'Hortikultura & komposit', en: 'Horticulture & composites' },
     'Mulsa, pot liner, dan material biokomposit.': { id: 'Mulsa, pelapis pot, dan material biokomposit.', en: 'Mulch, pot liners, and biocomposite materials.' },
     'Warehouse & baling': { id: 'Gudang & pengepresan bal', en: 'Warehouse & baling' },
@@ -182,8 +168,6 @@
     'Indonesia origin': { id: 'Asal Indonesia', en: 'Indonesia origin' },
     'Container load estimator': { id: 'Estimator muatan kontainer', en: 'Container load estimator' },
     'Plan an indicative load.': { id: 'Rencanakan estimasi muatan.', en: 'Plan an indicative load.' },
-    'Container type': { id: 'Jenis kontainer', en: 'Container type' },
-    '20ft Standard': { id: '20ft standar', en: '20ft Standard' },
     '40ft High Cube': { id: '40ft High Cube', en: '40ft High Cube' },
     'Estimated weight per bale': { id: 'Estimasi berat per bal', en: 'Estimated weight per bale' },
     'Production & quality control': { id: 'Produksi & pengendalian mutu', en: 'Production & quality control' },
@@ -200,10 +184,8 @@
     'More from our product portfolio.': { id: 'Komoditas lain dalam portofolio kami.', en: 'More from our product portfolio.' },
     'Coconut by-product': { id: 'Produk turunan kelapa', en: 'Coconut by-product' },
     'Agricultural by-product': { id: 'Produk samping pertanian', en: 'Agricultural by-product' },
-    'Coco peat': { id: 'Coco peat', en: 'Coco peat' },
-    'Rice husk': { id: 'Rice husk', en: 'Rice husk' },
+    'Cocopeat': { id: 'Cocopeat', en: 'Cocopeat' },
     'Serbuk sabut kelapa untuk kebutuhan buyer hortikultura dan media tanam.': { id: 'Serbuk sabut kelapa untuk buyer hortikultura dan media tanam.', en: 'Coconut coir pith for horticulture and growing media buyers.' },
-    'Sekam padi untuk inquiry pasokan hasil pertanian.': { id: 'Sekam padi untuk permintaan pasokan hasil pertanian.', en: 'Rice husk supply available by inquiry.' },
     'Electrical conductivity (EC)': { id: 'Daya hantar listrik (EC)', en: 'Electrical conductivity (EC)' },
     'Confirm by grade': { id: 'Konfirmasi per grade', en: 'Confirm by grade' },
     'Expansion ratio': { id: 'Rasio ekspansi', en: 'Expansion ratio' },
@@ -215,8 +197,7 @@
     'Bulk / container loading': { id: 'Curah / muat kontainer', en: 'Bulk / container loading' },
     'Quantity & destination': { id: 'Kuantitas & tujuan', en: 'Quantity & destination' },
     'Discuss on inquiry': { id: 'Dibahas saat inquiry', en: 'Discuss on inquiry' },
-    'Request coco peat specs ↗': { id: 'Minta spesifikasi coco peat ↗', en: 'Request coco peat specs ↗' },
-    'Request rice husk specs ↗': { id: 'Minta spesifikasi sekam padi ↗', en: 'Request rice husk specs ↗' },
+    'Request Cocopeat specs ↗': { id: 'Minta spesifikasi Cocopeat ↗', en: 'Request Cocopeat specs ↗' },
     'Country / destination port *': { id: 'Negara / pelabuhan tujuan *', en: 'Country / destination port *' },
     'Product / grade *': { id: 'Produk / grade *', en: 'Product / grade *' },
     'Estimated volume *': { id: 'Estimasi volume *', en: 'Estimated volume *' },
@@ -237,25 +218,16 @@
     'Select language': { id: 'Pilih bahasa', en: 'Select language' },
     'Chat via WhatsApp': { id: 'Chat via WhatsApp', en: 'Chat via WhatsApp' },
     'Semua': { id: 'Semua', en: 'All' },
-    'Raw/Natural Fiber': { id: 'Serat mentah/alami', en: 'Raw/Natural Fiber' },
     'Baled Fiber': { id: 'Serat bal press', en: 'Baled Fiber' },
-    'Curled/Twisted': { id: 'Serat keriting/pilin', en: 'Curled/Twisted' },
     'Mattress/Short Fiber': { id: 'Serat matras/pendek', en: 'Mattress/Short Fiber' },
-    'Serat sabut kelapa alami berwarna cokelat keemasan dengan panjang serat optimal, disortir bersih dan dikeringkan secara alami untuk kebutuhan industri tali, geotekstil, dan kerajinan.': { id: 'Serat sabut kelapa cokelat keemasan dengan panjang optimal, disortir dan dikeringkan untuk industri tali, geotekstil, dan kerajinan.', en: 'Naturally dried golden-brown coir fiber, sorted for length and cleanliness for rope, geotextile, and craft applications.' },
     'Cocofiber yang dipadatkan menggunakan mesin press hidrolik bertekanan tinggi guna memaksimalkan tonase muatan kontainer dan efisiensi biaya freight internasional.': { id: 'Cocofiber dipadatkan dengan mesin press hidrolik untuk memaksimalkan muatan kontainer dan efisiensi biaya pengiriman.', en: 'Cocofiber compressed using a high-pressure hydraulic press to improve container payload and international freight efficiency.' },
     'Varian bal press dengan proses penyaringan ganda untuk menghasilkan kadar cocopeat/debu sangat rendah, ideal bagi manufaktur yang mensyaratkan lini produksi bersih.': { id: 'Bal press yang disaring dua kali untuk menekan kadar cocopeat dan debu, cocok bagi manufaktur yang memerlukan lini produksi bersih.', en: 'Double-screened baled fiber with reduced coir pith and dust for manufacturers requiring cleaner production lines.' },
-    'Serat sabut kelapa yang dipintal menjadi untaian keriting permanen untuk memberikan daya pegas alami (springiness) tinggi bagi industri matras karet dan jok otomotif.': { id: 'Serat sabut kelapa yang dipintal menjadi untaian keriting dengan daya pegas alami untuk matras karet dan jok otomotif.', en: 'Coconut fiber twisted into permanently curled strands with natural resilience for rubberized mattresses and automotive upholstery.' },
     'Kombinasi serat pendek hingga menengah dengan tekstur fleksibel, seragam, dan daya sirkulasi udara tinggi untuk bahan baku matras sehat serta panel akustik.': { id: 'Serat pendek hingga menengah yang fleksibel, seragam, dan berpori untuk matras serta panel akustik.', en: 'A flexible, uniform short-to-medium fiber blend with airflow for mattress materials and acoustic panels.' },
-    'Serat sabut kelapa ekstra panjang yang kaku dan tahan abrasi, disisir khusus untuk manufaktur sikat industri, sapu jalan, dan bahan tenun keset berkualitas tinggi.': { id: 'Serat sabut ekstra panjang, kaku, dan tahan abrasi untuk sikat industri, sapu jalan, dan keset tenun.', en: 'Extra-long, stiff, abrasion-resistant coir fiber combed for industrial brushes, street brooms, and quality woven mats.' },
-    'Export Best Seller': { id: 'Produk ekspor unggulan', en: 'Export Best Seller' },
     'High Density Load': { id: 'Muatan berdensitas tinggi', en: 'High Density Load' },
-    'Spring Elasticity': { id: 'Elastisitas pegas', en: 'Spring Elasticity' },
     'Mattress Standard': { id: 'Standar matras', en: 'Mattress Standard' },
-    'Extra Long Staple': { id: 'Serat ekstra panjang', en: 'Extra Long Staple' },
     'Bahan Baku Sabut Kelapa Pilihan': { id: 'Bahan baku sabut kelapa pilihan', en: 'Selected coconut husk raw material' },
     'Mesin Decorticator & Pengayakan': { id: 'Mesin decorticator & pengayakan', en: 'Decorticator & screening process' },
     'Inspeksi Kadar Air & Panjang Serat': { id: 'Inspeksi kadar air & panjang serat', en: 'Moisture & fiber-length inspection' },
-    'Proses Pemintalan Curled Fiber': { id: 'Proses pemintalan curled fiber', en: 'Curled fiber spinning process' },
     'Sortasi Serat Pendek / Mattress Grade': { id: 'Sortasi serat pendek / grade matras', en: 'Short fiber / mattress grade sorting' },
     'Bal Press Hidrolik & Gudang Ekspor': { id: 'Bal press hidrolik & gudang ekspor', en: 'Hydraulic baling & export warehouse' },
     'Bahan Baku': { id: 'Bahan baku', en: 'Raw material' },
@@ -266,7 +238,6 @@
     'Seleksi sabut kelapa kering dari sentra perkebunan kelapa Indonesia untuk menjamin warna serat alami dan kekuatan tarik optimal.': { id: 'Seleksi sabut kelapa kering dari sentra perkebunan Indonesia untuk menjaga warna alami dan kekuatan serat.', en: 'Dried coconut husks selected from Indonesian growing regions for natural fiber color and tensile strength.' },
     'Pemisahan serat dari cocopeat menggunakan mesin pengurai mekanis dan saringan putar (rotary sieve) untuk menekan kadar debu.': { id: 'Pemisahan serat dari cocopeat menggunakan mesin pengurai mekanis dan saringan putar untuk mengurangi debu.', en: 'Fiber separated from coir pith with mechanical decortication and rotary sieving to reduce dust.' },
     'Setiap batch melalui pengecekan kadar air (moisture meter), kadar pengotor, dan panjang serat sebelum masuk tahap pengepakan.': { id: 'Setiap batch diperiksa kadar air, pengotor, dan panjang serat sebelum dikemas.', en: 'Each batch is checked for moisture, impurities, and fiber length before packing.' },
-    'Pembuatan gulungan curled/twisted coir fiber dengan elastisitas pegas untuk industri matras dan jok internasional.': { id: 'Pembuatan gulungan curled/twisted coir fiber yang elastis untuk industri matras dan jok.', en: 'Curled or twisted coir fiber coils with spring resilience for mattress and upholstery industries.' },
     'Serat sabut pendek dan menengah yang bersih serta bebas benda asing, siap untuk kebutuhan matras dan felt industri.': { id: 'Serat sabut pendek dan menengah yang bersih untuk matras dan felt industri.', en: 'Clean short- and medium-length coir fiber for mattresses and industrial felt.' },
     'Bal press standar ekspor diikat kuat dengan strapping PP/baja dan ditata di atas palet di gudang kering siap muat kontainer.': { id: 'Bal press standar ekspor diikat dengan strapping PP/baja dan disimpan kering sebelum pemuatan kontainer.', en: 'Export bales are secured with PP or steel strapping and stored dry before container loading.' },
     'Select cocofiber grade': { id: 'Pilih produk', en: 'Select product' },
@@ -291,15 +262,14 @@
     'COO / SKA dapat diproses sesuai skema perdagangan dan persyaratan tarif negara tujuan.': { id: 'COO / SKA dapat diproses sesuai skema perdagangan dan persyaratan tarif negara tujuan.', en: 'A certificate of origin can be arranged according to the trade scheme and destination tariff requirements.' },
     'Sertifikasi karantina tumbuhan mengikuti pemeriksaan dan ketentuan yang berlaku untuk komoditas serta negara tujuan.': { id: 'Sertifikasi karantina tumbuhan mengikuti pemeriksaan dan ketentuan yang berlaku untuk komoditas serta negara tujuan.', en: 'Plant-quarantine certification follows inspection procedures and requirements for the commodity and destination.' },
     'Commercial Invoice, Packing List, Bill of Lading, Fumigation Certificate, dan dokumen kemasan kayu bila disyaratkan.': { id: 'Commercial Invoice, Packing List, Bill of Lading, Fumigation Certificate, dan dokumen kemasan kayu bila disyaratkan.', en: 'Commercial invoice, packing list, bill of lading, fumigation certificate, and wood-packaging documents where required.' },
-    'Pemasok cocofiber Indonesia untuk industri global. HS Code 5305.00.20 · Origin: Indonesia.': { id: 'Pemasok cocofiber Indonesia untuk industri global. Kode HS 5305.00.20 · Asal: Indonesia.', en: 'Indonesian cocofiber supplier for global industry. HS Code 5305.00.20 · Origin: Indonesia.' },
+    'Pemasok cocofiber Indonesia untuk industri global. HS Code 5305.00.21 · Indonesia.': { id: 'Pemasok cocofiber Indonesia untuk industri global. Kode HS 5305.00.21 · Indonesia.', en: 'Indonesian cocofiber supplier for global industry. HS Code 5305.00.21 · Indonesia.' },
     '110 kg / bal': { id: '110 kg / bal', en: '110 kg / bale' },
     'Panjang serat pilihan': { id: 'Panjang serat pilihan', en: 'Selected fiber length' },
     'Rentang berat bal': { id: 'Rentang berat bal', en: 'Bale weight range' },
     'Bal press hidrolik dan pengaturan muatan untuk efisiensi pengiriman.': { id: 'Bal press hidrolik dan pengaturan muatan untuk efisiensi pengiriman.', en: 'Hydraulic baling and load planning for shipping efficiency.' },
-    'Produsen dan pemasok cocofiber Indonesia untuk kebutuhan industri global. HS Code 5305.00.20 · Origin: Indonesia.': { id: 'Produsen dan pemasok cocofiber Indonesia untuk industri global. HS Code 5305.00.20 · Asal: Indonesia.', en: 'Indonesian cocofiber producer and supplier for global industry. HS Code 5305.00.20 · Origin: Indonesia.' },
+    'Produsen dan pemasok cocofiber Indonesia untuk kebutuhan industri global. HS Code 5305.00.21 · Indonesia.': { id: 'Produsen dan pemasok cocofiber Indonesia untuk industri global. HS Code 5305.00.21 · Indonesia.', en: 'Indonesian cocofiber producer and supplier for global industry. HS Code 5305.00.21 · Indonesia.' },
     'Start a conversation': { id: 'Mulai percakapan', en: 'Start a conversation' },
     'Agricultural product portfolio': { id: 'Portofolio produk pertanian', en: 'Agricultural product portfolio' },
-    'Three export commodities.': { id: 'Tiga komoditas ekspor.', en: 'Three export commodities.' },
     'Company profile': { id: 'Profil perusahaan', en: 'Company profile' },
     'Rooted in Indonesia.': { id: 'Berakar di Indonesia.', en: 'Rooted in Indonesia.' },
     'Ready for industry.': { id: 'Siap untuk industri.', en: 'Ready for industry.' },
@@ -311,14 +281,11 @@
     'Local value, responsibly sourced.': { id: 'Nilai lokal dari rantai pasok bertanggung jawab.', en: 'Local value, responsibly sourced.' },
     'Rantai pasok perusahaan berfokus pada pemberdayaan petani dan pengolah lokal di Sulawesi Tengah. Pemanfaatan cocofiber dan hasil pertanian membantu meningkatkan nilai tambah bahan lokal melalui praktik usaha yang adil, berkelanjutan, dan berintegritas.': { id: 'Rantai pasok perusahaan berfokus pada pemberdayaan petani dan pengolah lokal di Sulawesi Tengah. Cocofiber dan hasil pertanian meningkatkan nilai tambah bahan lokal melalui praktik usaha yang adil, berkelanjutan, dan berintegritas.', en: 'The company focuses on empowering farmers and local processors in Central Sulawesi. Cocofiber and agricultural products add value to local resources through fair, sustainable, and integrity-led business practices.' },
     'Operasi berbasis di Sulawesi Tengah, Indonesia Timur; alamat kantor atau gudang tidak dicantumkan sebagai pin publik.': { id: 'Wilayah operasi berada di Sulawesi Tengah, Indonesia Timur. Alamat kantor atau gudang tidak ditampilkan sebagai pin publik.', en: 'Operations are based in Central Sulawesi, Eastern Indonesia. No public office or warehouse pin is listed.' },
-    'Regional operating area': { id: 'Wilayah operasional', en: 'Regional operating area' },
     'Natural fiber, prepared with industrial needs in mind.': { id: 'Serat alami yang disiapkan untuk kebutuhan industri.', en: 'Natural fiber, prepared with industrial needs in mind.' },
     'Matras & jok otomotif': { id: 'Matras & jok otomotif', en: 'Mattress & automotive upholstery' },
     'Rubberized coir pad, kasur, bantalan kursi.': { id: 'Bantalan coir berlapis karet, kasur, dan jok.', en: 'Rubberized coir pads, mattresses, and seat cushions.' },
     'Geotekstil & sipil': { id: 'Geotekstil & sipil', en: 'Geotextiles & civil works' },
     'Pengendali erosi lereng, matras, bio-roll.': { id: 'Pengendali erosi lereng, matras, dan bio-roll.', en: 'Slope erosion control, mats, and bio-rolls.' },
-    'Sikat industri & tali': { id: 'Sikat industri & tali', en: 'Industrial brushes & rope' },
-    'Bristle fiber, sapu, sikat, dan coir twine.': { id: 'Serat bristle, sapu, sikat, dan tali coir.', en: 'Bristle fiber, brooms, brushes, and coir twine.' },
     'Hortikultura & komposit': { id: 'Hortikultura & komposit', en: 'Horticulture & composites' },
     'Mulsa, pot liner, dan material biokomposit.': { id: 'Mulsa, pelapis pot, dan material biokomposit.', en: 'Mulch, pot liners, and biocomposite materials.' },
     'Warehouse & baling': { id: 'Gudang & pengepresan bal', en: 'Warehouse & baling' },
@@ -344,8 +311,6 @@
     'Indonesia origin': { id: 'Asal Indonesia', en: 'Indonesia origin' },
     'Container load estimator': { id: 'Estimator muatan kontainer', en: 'Container load estimator' },
     'Plan an indicative load.': { id: 'Rencanakan estimasi muatan.', en: 'Plan an indicative load.' },
-    'Container type': { id: 'Jenis kontainer', en: 'Container type' },
-    '20ft Standard': { id: '20ft standar', en: '20ft Standard' },
     '40ft High Cube': { id: '40ft High Cube', en: '40ft High Cube' },
     'Estimated weight per bale': { id: 'Estimasi berat per bal', en: 'Estimated weight per bale' },
     'Production & quality control': { id: 'Produksi & pengendalian mutu', en: 'Production & quality control' },
@@ -362,10 +327,8 @@
     'More from our product portfolio.': { id: 'Komoditas lain dalam portofolio kami.', en: 'More from our product portfolio.' },
     'Coconut by-product': { id: 'Produk turunan kelapa', en: 'Coconut by-product' },
     'Agricultural by-product': { id: 'Produk samping pertanian', en: 'Agricultural by-product' },
-    'Coco peat': { id: 'Coco peat', en: 'Coco peat' },
-    'Rice husk': { id: 'Rice husk', en: 'Rice husk' },
+    'Cocopeat': { id: 'Cocopeat', en: 'Cocopeat' },
     'Serbuk sabut kelapa untuk kebutuhan buyer hortikultura dan media tanam.': { id: 'Serbuk sabut kelapa untuk buyer hortikultura dan media tanam.', en: 'Coconut coir pith for horticulture and growing media buyers.' },
-    'Sekam padi untuk inquiry pasokan hasil pertanian.': { id: 'Sekam padi untuk permintaan pasokan hasil pertanian.', en: 'Rice husk supply available by inquiry.' },
     'Electrical conductivity (EC)': { id: 'Daya hantar listrik (EC)', en: 'Electrical conductivity (EC)' },
     'Confirm by grade': { id: 'Konfirmasi per grade', en: 'Confirm by grade' },
     'Expansion ratio': { id: 'Rasio ekspansi', en: 'Expansion ratio' },
@@ -377,8 +340,7 @@
     'Bulk / container loading': { id: 'Curah / muat kontainer', en: 'Bulk / container loading' },
     'Quantity & destination': { id: 'Kuantitas & tujuan', en: 'Quantity & destination' },
     'Discuss on inquiry': { id: 'Dibahas saat inquiry', en: 'Discuss on inquiry' },
-    'Request coco peat specs ↗': { id: 'Minta spesifikasi coco peat ↗', en: 'Request coco peat specs ↗' },
-    'Request rice husk specs ↗': { id: 'Minta spesifikasi sekam padi ↗', en: 'Request rice husk specs ↗' },
+    'Request Cocopeat specs ↗': { id: 'Minta spesifikasi Cocopeat ↗', en: 'Request Cocopeat specs ↗' },
     'Country / destination port *': { id: 'Negara / pelabuhan tujuan *', en: 'Country / destination port *' },
     'Product / grade *': { id: 'Produk / grade *', en: 'Product / grade *' },
     'Estimated volume *': { id: 'Estimasi volume *', en: 'Estimated volume *' },
@@ -399,25 +361,16 @@
     'Select language': { id: 'Pilih bahasa', en: 'Select language' },
     'Chat via WhatsApp': { id: 'Chat via WhatsApp', en: 'Chat via WhatsApp' },
     'Semua': { id: 'Semua', en: 'All' },
-    'Raw/Natural Fiber': { id: 'Serat mentah/alami', en: 'Raw/Natural Fiber' },
     'Baled Fiber': { id: 'Serat bal press', en: 'Baled Fiber' },
-    'Curled/Twisted': { id: 'Serat keriting/pilin', en: 'Curled/Twisted' },
     'Mattress/Short Fiber': { id: 'Serat matras/pendek', en: 'Mattress/Short Fiber' },
-    'Serat sabut kelapa alami berwarna cokelat keemasan dengan panjang serat optimal, disortir bersih dan dikeringkan secara alami untuk kebutuhan industri tali, geotekstil, dan kerajinan.': { id: 'Serat sabut kelapa cokelat keemasan dengan panjang optimal, disortir dan dikeringkan untuk industri tali, geotekstil, dan kerajinan.', en: 'Naturally dried golden-brown coir fiber, sorted for length and cleanliness for rope, geotextile, and craft applications.' },
     'Cocofiber yang dipadatkan menggunakan mesin press hidrolik bertekanan tinggi guna memaksimalkan tonase muatan kontainer dan efisiensi biaya freight internasional.': { id: 'Cocofiber dipadatkan dengan mesin press hidrolik untuk memaksimalkan muatan kontainer dan efisiensi biaya pengiriman.', en: 'Cocofiber compressed using a high-pressure hydraulic press to improve container payload and international freight efficiency.' },
     'Varian bal press dengan proses penyaringan ganda untuk menghasilkan kadar cocopeat/debu sangat rendah, ideal bagi manufaktur yang mensyaratkan lini produksi bersih.': { id: 'Bal press yang disaring dua kali untuk menekan kadar cocopeat dan debu, cocok bagi manufaktur yang memerlukan lini produksi bersih.', en: 'Double-screened baled fiber with reduced coir pith and dust for manufacturers requiring cleaner production lines.' },
-    'Serat sabut kelapa yang dipintal menjadi untaian keriting permanen untuk memberikan daya pegas alami (springiness) tinggi bagi industri matras karet dan jok otomotif.': { id: 'Serat sabut kelapa yang dipintal menjadi untaian keriting dengan daya pegas alami untuk matras karet dan jok otomotif.', en: 'Coconut fiber twisted into permanently curled strands with natural resilience for rubberized mattresses and automotive upholstery.' },
     'Kombinasi serat pendek hingga menengah dengan tekstur fleksibel, seragam, dan daya sirkulasi udara tinggi untuk bahan baku matras sehat serta panel akustik.': { id: 'Serat pendek hingga menengah yang fleksibel, seragam, dan berpori untuk matras serta panel akustik.', en: 'A flexible, uniform short-to-medium fiber blend with airflow for mattress materials and acoustic panels.' },
-    'Serat sabut kelapa ekstra panjang yang kaku dan tahan abrasi, disisir khusus untuk manufaktur sikat industri, sapu jalan, dan bahan tenun keset berkualitas tinggi.': { id: 'Serat sabut ekstra panjang, kaku, dan tahan abrasi untuk sikat industri, sapu jalan, dan keset tenun.', en: 'Extra-long, stiff, abrasion-resistant coir fiber combed for industrial brushes, street brooms, and quality woven mats.' },
-    'Export Best Seller': { id: 'Produk ekspor unggulan', en: 'Export Best Seller' },
     'High Density Load': { id: 'Muatan berdensitas tinggi', en: 'High Density Load' },
-    'Spring Elasticity': { id: 'Elastisitas pegas', en: 'Spring Elasticity' },
     'Mattress Standard': { id: 'Standar matras', en: 'Mattress Standard' },
-    'Extra Long Staple': { id: 'Serat ekstra panjang', en: 'Extra Long Staple' },
     'Bahan Baku Sabut Kelapa Pilihan': { id: 'Bahan baku sabut kelapa pilihan', en: 'Selected coconut husk raw material' },
     'Mesin Decorticator & Pengayakan': { id: 'Mesin decorticator & pengayakan', en: 'Decorticator & screening process' },
     'Inspeksi Kadar Air & Panjang Serat': { id: 'Inspeksi kadar air & panjang serat', en: 'Moisture & fiber-length inspection' },
-    'Proses Pemintalan Curled Fiber': { id: 'Proses pemintalan curled fiber', en: 'Curled fiber spinning process' },
     'Sortasi Serat Pendek / Mattress Grade': { id: 'Sortasi serat pendek / grade matras', en: 'Short fiber / mattress grade sorting' },
     'Bal Press Hidrolik & Gudang Ekspor': { id: 'Bal press hidrolik & gudang ekspor', en: 'Hydraulic baling & export warehouse' },
     'Bahan Baku': { id: 'Bahan baku', en: 'Raw material' },
@@ -428,7 +381,6 @@
     'Seleksi sabut kelapa kering dari sentra perkebunan kelapa Indonesia untuk menjamin warna serat alami dan kekuatan tarik optimal.': { id: 'Seleksi sabut kelapa kering dari sentra perkebunan Indonesia untuk menjaga warna alami dan kekuatan serat.', en: 'Dried coconut husks selected from Indonesian growing regions for natural fiber color and tensile strength.' },
     'Pemisahan serat dari cocopeat menggunakan mesin pengurai mekanis dan saringan putar (rotary sieve) untuk menekan kadar debu.': { id: 'Pemisahan serat dari cocopeat menggunakan mesin pengurai mekanis dan saringan putar untuk mengurangi debu.', en: 'Fiber separated from coir pith with mechanical decortication and rotary sieving to reduce dust.' },
     'Setiap batch melalui pengecekan kadar air (moisture meter), kadar pengotor, dan panjang serat sebelum masuk tahap pengepakan.': { id: 'Setiap batch diperiksa kadar air, pengotor, dan panjang serat sebelum dikemas.', en: 'Each batch is checked for moisture, impurities, and fiber length before packing.' },
-    'Pembuatan gulungan curled/twisted coir fiber dengan elastisitas pegas untuk industri matras dan jok internasional.': { id: 'Pembuatan gulungan curled/twisted coir fiber yang elastis untuk industri matras dan jok.', en: 'Curled or twisted coir fiber coils with spring resilience for mattress and upholstery industries.' },
     'Serat sabut pendek dan menengah yang bersih serta bebas benda asing, siap untuk kebutuhan matras dan felt industri.': { id: 'Serat sabut pendek dan menengah yang bersih untuk matras dan felt industri.', en: 'Clean short- and medium-length coir fiber for mattresses and industrial felt.' },
     'Bal press standar ekspor diikat kuat dengan strapping PP/baja dan ditata di atas palet di gudang kering siap muat kontainer.': { id: 'Bal press standar ekspor diikat dengan strapping PP/baja dan disimpan kering sebelum pemuatan kontainer.', en: 'Export bales are secured with PP or steel strapping and stored dry before container loading.' },
     'Select cocofiber grade': { id: 'Pilih produk', en: 'Select product' },
@@ -453,15 +405,14 @@
     'COO / SKA dapat diproses sesuai skema perdagangan dan persyaratan tarif negara tujuan.': { id: 'COO / SKA dapat diproses sesuai skema perdagangan dan persyaratan tarif negara tujuan.', en: 'A certificate of origin can be arranged according to the trade scheme and destination tariff requirements.' },
     'Sertifikasi karantina tumbuhan mengikuti pemeriksaan dan ketentuan yang berlaku untuk komoditas serta negara tujuan.': { id: 'Sertifikasi karantina tumbuhan mengikuti pemeriksaan dan ketentuan yang berlaku untuk komoditas serta negara tujuan.', en: 'Plant-quarantine certification follows inspection procedures and requirements for the commodity and destination.' },
     'Commercial Invoice, Packing List, Bill of Lading, Fumigation Certificate, dan dokumen kemasan kayu bila disyaratkan.': { id: 'Commercial Invoice, Packing List, Bill of Lading, Fumigation Certificate, dan dokumen kemasan kayu bila disyaratkan.', en: 'Commercial invoice, packing list, bill of lading, fumigation certificate, and wood-packaging documents where required.' },
-    'Pemasok cocofiber Indonesia untuk industri global. HS Code 5305.00.20 · Origin: Indonesia.': { id: 'Pemasok cocofiber Indonesia untuk industri global. Kode HS 5305.00.20 · Asal: Indonesia.', en: 'Indonesian cocofiber supplier for global industry. HS Code 5305.00.20 · Origin: Indonesia.' },
+    'Pemasok cocofiber Indonesia untuk industri global. HS Code 5305.00.21 · Indonesia.': { id: 'Pemasok cocofiber Indonesia untuk industri global. Kode HS 5305.00.21 · Indonesia.', en: 'Indonesian cocofiber supplier for global industry. HS Code 5305.00.21 · Indonesia.' },
     '110 kg / bal': { id: '110 kg / bal', en: '110 kg / bale' },
     'Panjang serat pilihan': { id: 'Panjang serat pilihan', en: 'Selected fiber length' },
     'Rentang berat bal': { id: 'Rentang berat bal', en: 'Bale weight range' },
     'Bal press hidrolik dan pengaturan muatan untuk efisiensi pengiriman.': { id: 'Bal press hidrolik dan pengaturan muatan untuk efisiensi pengiriman.', en: 'Hydraulic baling and load planning for shipping efficiency.' },
-    'Produsen dan pemasok cocofiber Indonesia untuk kebutuhan industri global. HS Code 5305.00.20 · Origin: Indonesia.': { id: 'Produsen dan pemasok cocofiber Indonesia untuk industri global. HS Code 5305.00.20 · Asal: Indonesia.', en: 'Indonesian cocofiber producer and supplier for global industry. HS Code 5305.00.20 · Origin: Indonesia.' },
+    'Produsen dan pemasok cocofiber Indonesia untuk kebutuhan industri global. HS Code 5305.00.21 · Indonesia.': { id: 'Produsen dan pemasok cocofiber Indonesia untuk industri global. HS Code 5305.00.21 · Indonesia.', en: 'Indonesian cocofiber producer and supplier for global industry. HS Code 5305.00.21 · Indonesia.' },
     'Start a conversation': { id: 'Mulai percakapan', en: 'Start a conversation' },
     'Agricultural product portfolio': { id: 'Portofolio produk pertanian', en: 'Agricultural product portfolio' },
-    'Three export commodities.': { id: 'Tiga komoditas ekspor.', en: 'Three export commodities.' },
     'Company profile': { id: 'Profil perusahaan', en: 'Company profile' },
     'Rooted in Indonesia.': { id: 'Berakar di Indonesia.', en: 'Rooted in Indonesia.' },
     'Ready for industry.': { id: 'Siap untuk industri.', en: 'Ready for industry.' },
@@ -473,14 +424,11 @@
     'Local value, responsibly sourced.': { id: 'Nilai lokal dari rantai pasok bertanggung jawab.', en: 'Local value, responsibly sourced.' },
     'Rantai pasok perusahaan berfokus pada pemberdayaan petani dan pengolah lokal di Sulawesi Tengah. Pemanfaatan cocofiber dan hasil pertanian membantu meningkatkan nilai tambah bahan lokal melalui praktik usaha yang adil, berkelanjutan, dan berintegritas.': { id: 'Rantai pasok perusahaan berfokus pada pemberdayaan petani dan pengolah lokal di Sulawesi Tengah. Cocofiber dan hasil pertanian meningkatkan nilai tambah bahan lokal melalui praktik usaha yang adil, berkelanjutan, dan berintegritas.', en: 'The company focuses on empowering farmers and local processors in Central Sulawesi. Cocofiber and agricultural products add value to local resources through fair, sustainable, and integrity-led business practices.' },
     'Operasi berbasis di Sulawesi Tengah, Indonesia Timur; alamat kantor atau gudang tidak dicantumkan sebagai pin publik.': { id: 'Wilayah operasi berada di Sulawesi Tengah, Indonesia Timur. Alamat kantor atau gudang tidak ditampilkan sebagai pin publik.', en: 'Operations are based in Central Sulawesi, Eastern Indonesia. No public office or warehouse pin is listed.' },
-    'Regional operating area': { id: 'Wilayah operasional', en: 'Regional operating area' },
     'Natural fiber, prepared with industrial needs in mind.': { id: 'Serat alami yang disiapkan untuk kebutuhan industri.', en: 'Natural fiber, prepared with industrial needs in mind.' },
     'Matras & jok otomotif': { id: 'Matras & jok otomotif', en: 'Mattress & automotive upholstery' },
     'Rubberized coir pad, kasur, bantalan kursi.': { id: 'Bantalan coir berlapis karet, kasur, dan jok.', en: 'Rubberized coir pads, mattresses, and seat cushions.' },
     'Geotekstil & sipil': { id: 'Geotekstil & sipil', en: 'Geotextiles & civil works' },
     'Pengendali erosi lereng, matras, bio-roll.': { id: 'Pengendali erosi lereng, matras, dan bio-roll.', en: 'Slope erosion control, mats, and bio-rolls.' },
-    'Sikat industri & tali': { id: 'Sikat industri & tali', en: 'Industrial brushes & rope' },
-    'Bristle fiber, sapu, sikat, dan coir twine.': { id: 'Serat bristle, sapu, sikat, dan tali coir.', en: 'Bristle fiber, brooms, brushes, and coir twine.' },
     'Hortikultura & komposit': { id: 'Hortikultura & komposit', en: 'Horticulture & composites' },
     'Mulsa, pot liner, dan material biokomposit.': { id: 'Mulsa, pelapis pot, dan material biokomposit.', en: 'Mulch, pot liners, and biocomposite materials.' },
     'Warehouse & baling': { id: 'Gudang & pengepresan bal', en: 'Warehouse & baling' },
@@ -506,8 +454,6 @@
     'Indonesia origin': { id: 'Asal Indonesia', en: 'Indonesia origin' },
     'Container load estimator': { id: 'Estimator muatan kontainer', en: 'Container load estimator' },
     'Plan an indicative load.': { id: 'Rencanakan estimasi muatan.', en: 'Plan an indicative load.' },
-    'Container type': { id: 'Jenis kontainer', en: 'Container type' },
-    '20ft Standard': { id: '20ft standar', en: '20ft Standard' },
     '40ft High Cube': { id: '40ft High Cube', en: '40ft High Cube' },
     'Estimated weight per bale': { id: 'Estimasi berat per bal', en: 'Estimated weight per bale' },
     'Production & quality control': { id: 'Produksi & pengendalian mutu', en: 'Production & quality control' },
@@ -524,10 +470,8 @@
     'More from our product portfolio.': { id: 'Komoditas lain dalam portofolio kami.', en: 'More from our product portfolio.' },
     'Coconut by-product': { id: 'Produk turunan kelapa', en: 'Coconut by-product' },
     'Agricultural by-product': { id: 'Produk samping pertanian', en: 'Agricultural by-product' },
-    'Coco peat': { id: 'Coco peat', en: 'Coco peat' },
-    'Rice husk': { id: 'Rice husk', en: 'Rice husk' },
+    'Cocopeat': { id: 'Cocopeat', en: 'Cocopeat' },
     'Serbuk sabut kelapa untuk kebutuhan buyer hortikultura dan media tanam.': { id: 'Serbuk sabut kelapa untuk buyer hortikultura dan media tanam.', en: 'Coconut coir pith for horticulture and growing media buyers.' },
-    'Sekam padi untuk inquiry pasokan hasil pertanian.': { id: 'Sekam padi untuk permintaan pasokan hasil pertanian.', en: 'Rice husk supply available by inquiry.' },
     'Electrical conductivity (EC)': { id: 'Daya hantar listrik (EC)', en: 'Electrical conductivity (EC)' },
     'Confirm by grade': { id: 'Konfirmasi per grade', en: 'Confirm by grade' },
     'Expansion ratio': { id: 'Rasio ekspansi', en: 'Expansion ratio' },
@@ -539,8 +483,7 @@
     'Bulk / container loading': { id: 'Curah / muat kontainer', en: 'Bulk / container loading' },
     'Quantity & destination': { id: 'Kuantitas & tujuan', en: 'Quantity & destination' },
     'Discuss on inquiry': { id: 'Dibahas saat inquiry', en: 'Discuss on inquiry' },
-    'Request coco peat specs ↗': { id: 'Minta spesifikasi coco peat ↗', en: 'Request coco peat specs ↗' },
-    'Request rice husk specs ↗': { id: 'Minta spesifikasi sekam padi ↗', en: 'Request rice husk specs ↗' },
+    'Request Cocopeat specs ↗': { id: 'Minta spesifikasi Cocopeat ↗', en: 'Request Cocopeat specs ↗' },
     'Country / destination port *': { id: 'Negara / pelabuhan tujuan *', en: 'Country / destination port *' },
     'Product / grade *': { id: 'Produk / grade *', en: 'Product / grade *' },
     'Estimated volume *': { id: 'Estimasi volume *', en: 'Estimated volume *' },
@@ -561,25 +504,16 @@
     'Select language': { id: 'Pilih bahasa', en: 'Select language' },
     'Chat via WhatsApp': { id: 'Chat via WhatsApp', en: 'Chat via WhatsApp' },
     'Semua': { id: 'Semua', en: 'All' },
-    'Raw/Natural Fiber': { id: 'Serat mentah/alami', en: 'Raw/Natural Fiber' },
     'Baled Fiber': { id: 'Serat bal press', en: 'Baled Fiber' },
-    'Curled/Twisted': { id: 'Serat keriting/pilin', en: 'Curled/Twisted' },
     'Mattress/Short Fiber': { id: 'Serat matras/pendek', en: 'Mattress/Short Fiber' },
-    'Serat sabut kelapa alami berwarna cokelat keemasan dengan panjang serat optimal, disortir bersih dan dikeringkan secara alami untuk kebutuhan industri tali, geotekstil, dan kerajinan.': { id: 'Serat sabut kelapa cokelat keemasan dengan panjang optimal, disortir dan dikeringkan untuk industri tali, geotekstil, dan kerajinan.', en: 'Naturally dried golden-brown coir fiber, sorted for length and cleanliness for rope, geotextile, and craft applications.' },
     'Cocofiber yang dipadatkan menggunakan mesin press hidrolik bertekanan tinggi guna memaksimalkan tonase muatan kontainer dan efisiensi biaya freight internasional.': { id: 'Cocofiber dipadatkan dengan mesin press hidrolik untuk memaksimalkan muatan kontainer dan efisiensi biaya pengiriman.', en: 'Cocofiber compressed using a high-pressure hydraulic press to improve container payload and international freight efficiency.' },
     'Varian bal press dengan proses penyaringan ganda untuk menghasilkan kadar cocopeat/debu sangat rendah, ideal bagi manufaktur yang mensyaratkan lini produksi bersih.': { id: 'Bal press yang disaring dua kali untuk menekan kadar cocopeat dan debu, cocok bagi manufaktur yang memerlukan lini produksi bersih.', en: 'Double-screened baled fiber with reduced coir pith and dust for manufacturers requiring cleaner production lines.' },
-    'Serat sabut kelapa yang dipintal menjadi untaian keriting permanen untuk memberikan daya pegas alami (springiness) tinggi bagi industri matras karet dan jok otomotif.': { id: 'Serat sabut kelapa yang dipintal menjadi untaian keriting dengan daya pegas alami untuk matras karet dan jok otomotif.', en: 'Coconut fiber twisted into permanently curled strands with natural resilience for rubberized mattresses and automotive upholstery.' },
     'Kombinasi serat pendek hingga menengah dengan tekstur fleksibel, seragam, dan daya sirkulasi udara tinggi untuk bahan baku matras sehat serta panel akustik.': { id: 'Serat pendek hingga menengah yang fleksibel, seragam, dan berpori untuk matras serta panel akustik.', en: 'A flexible, uniform short-to-medium fiber blend with airflow for mattress materials and acoustic panels.' },
-    'Serat sabut kelapa ekstra panjang yang kaku dan tahan abrasi, disisir khusus untuk manufaktur sikat industri, sapu jalan, dan bahan tenun keset berkualitas tinggi.': { id: 'Serat sabut ekstra panjang, kaku, dan tahan abrasi untuk sikat industri, sapu jalan, dan keset tenun.', en: 'Extra-long, stiff, abrasion-resistant coir fiber combed for industrial brushes, street brooms, and quality woven mats.' },
-    'Export Best Seller': { id: 'Produk ekspor unggulan', en: 'Export Best Seller' },
     'High Density Load': { id: 'Muatan berdensitas tinggi', en: 'High Density Load' },
-    'Spring Elasticity': { id: 'Elastisitas pegas', en: 'Spring Elasticity' },
     'Mattress Standard': { id: 'Standar matras', en: 'Mattress Standard' },
-    'Extra Long Staple': { id: 'Serat ekstra panjang', en: 'Extra Long Staple' },
     'Bahan Baku Sabut Kelapa Pilihan': { id: 'Bahan baku sabut kelapa pilihan', en: 'Selected coconut husk raw material' },
     'Mesin Decorticator & Pengayakan': { id: 'Mesin decorticator & pengayakan', en: 'Decorticator & screening process' },
     'Inspeksi Kadar Air & Panjang Serat': { id: 'Inspeksi kadar air & panjang serat', en: 'Moisture & fiber-length inspection' },
-    'Proses Pemintalan Curled Fiber': { id: 'Proses pemintalan curled fiber', en: 'Curled fiber spinning process' },
     'Sortasi Serat Pendek / Mattress Grade': { id: 'Sortasi serat pendek / grade matras', en: 'Short fiber / mattress grade sorting' },
     'Bal Press Hidrolik & Gudang Ekspor': { id: 'Bal press hidrolik & gudang ekspor', en: 'Hydraulic baling & export warehouse' },
     'Bahan Baku': { id: 'Bahan baku', en: 'Raw material' },
@@ -590,7 +524,6 @@
     'Seleksi sabut kelapa kering dari sentra perkebunan kelapa Indonesia untuk menjamin warna serat alami dan kekuatan tarik optimal.': { id: 'Seleksi sabut kelapa kering dari sentra perkebunan Indonesia untuk menjaga warna alami dan kekuatan serat.', en: 'Dried coconut husks selected from Indonesian growing regions for natural fiber color and tensile strength.' },
     'Pemisahan serat dari cocopeat menggunakan mesin pengurai mekanis dan saringan putar (rotary sieve) untuk menekan kadar debu.': { id: 'Pemisahan serat dari cocopeat menggunakan mesin pengurai mekanis dan saringan putar untuk mengurangi debu.', en: 'Fiber separated from coir pith with mechanical decortication and rotary sieving to reduce dust.' },
     'Setiap batch melalui pengecekan kadar air (moisture meter), kadar pengotor, dan panjang serat sebelum masuk tahap pengepakan.': { id: 'Setiap batch diperiksa kadar air, pengotor, dan panjang serat sebelum dikemas.', en: 'Each batch is checked for moisture, impurities, and fiber length before packing.' },
-    'Pembuatan gulungan curled/twisted coir fiber dengan elastisitas pegas untuk industri matras dan jok internasional.': { id: 'Pembuatan gulungan curled/twisted coir fiber yang elastis untuk industri matras dan jok.', en: 'Curled or twisted coir fiber coils with spring resilience for mattress and upholstery industries.' },
     'Serat sabut pendek dan menengah yang bersih serta bebas benda asing, siap untuk kebutuhan matras dan felt industri.': { id: 'Serat sabut pendek dan menengah yang bersih untuk matras dan felt industri.', en: 'Clean short- and medium-length coir fiber for mattresses and industrial felt.' },
     'Bal press standar ekspor diikat kuat dengan strapping PP/baja dan ditata di atas palet di gudang kering siap muat kontainer.': { id: 'Bal press standar ekspor diikat dengan strapping PP/baja dan disimpan kering sebelum pemuatan kontainer.', en: 'Export bales are secured with PP or steel strapping and stored dry before container loading.' },
     'Select cocofiber grade': { id: 'Pilih produk', en: 'Select product' },
@@ -615,11 +548,10 @@
     'COO / SKA dapat diproses sesuai skema perdagangan dan persyaratan tarif negara tujuan.': { id: 'COO / SKA dapat diproses sesuai skema perdagangan dan persyaratan tarif negara tujuan.', en: 'A certificate of origin can be arranged according to the trade scheme and destination tariff requirements.' },
     'Sertifikasi karantina tumbuhan mengikuti pemeriksaan dan ketentuan yang berlaku untuk komoditas serta negara tujuan.': { id: 'Sertifikasi karantina tumbuhan mengikuti pemeriksaan dan ketentuan yang berlaku untuk komoditas serta negara tujuan.', en: 'Plant-quarantine certification follows inspection procedures and requirements for the commodity and destination.' },
     'Commercial Invoice, Packing List, Bill of Lading, Fumigation Certificate, dan dokumen kemasan kayu bila disyaratkan.': { id: 'Commercial Invoice, Packing List, Bill of Lading, Fumigation Certificate, dan dokumen kemasan kayu bila disyaratkan.', en: 'Commercial invoice, packing list, bill of lading, fumigation certificate, and wood-packaging documents where required.' },
-    'Pemasok cocofiber Indonesia untuk industri global. HS Code 5305.00.20 · Origin: Indonesia.': { id: 'Pemasok cocofiber Indonesia untuk industri global. Kode HS 5305.00.20 · Asal: Indonesia.', en: 'Indonesian cocofiber supplier for global industry. HS Code 5305.00.20 · Origin: Indonesia.' },
+    'Pemasok cocofiber Indonesia untuk industri global. HS Code 5305.00.21 · Indonesia.': { id: 'Pemasok cocofiber Indonesia untuk industri global. Kode HS 5305.00.21 · Indonesia.', en: 'Indonesian cocofiber supplier for global industry. HS Code 5305.00.21 · Indonesia.' },
     '110 kg / bal': { id: '110 kg / bal', en: '110 kg / bale' },
     'Panjang serat pilihan': { id: 'Panjang serat pilihan', en: 'Selected fiber length' },
     'Rentang berat bal': { id: 'Rentang berat bal', en: 'Bale weight range' },
-    'Regional operating area, not an office pin': { id: 'Wilayah operasi, bukan pin kantor', en: 'Regional operating area, not an office pin' },
     'Hello PT Multi Agro Sulawesi, I am interested in getting a quotation for your agricultural products.': { id: 'Halo PT Multi Agro Sulawesi, saya tertarik untuk meminta penawaran produk pertanian Anda.', en: 'Hello PT Multi Agro Sulawesi, I am interested in getting a quotation for your agricultural products.' },
     'Mohon isi nama lengkap Anda.': { id: 'Mohon isi nama lengkap Anda.', en: 'Please enter your full name.' },
     'Mohon isi nama perusahaan.': { id: 'Mohon isi nama perusahaan.', en: 'Please enter your company name.' },
@@ -628,7 +560,6 @@
     'Mohon cantumkan estimasi volume / jumlah kontainer.': { id: 'Mohon cantumkan estimasi kuantitas dalam MT atau kontainer.', en: 'Please enter an estimated quantity in MT or containers.' },
     'Kapasitas aktual dan penawaran.': { id: 'Kapasitas aktual dan penawaran.', en: 'Actual capacity and quotation.' },
     'Muat via WhatsApp': { id: 'Kirim via WhatsApp', en: 'Send via WhatsApp' },
-    'Contact via WhatsApp · +62 851-5128-1115': { id: 'Hubungi via WhatsApp · +62 851-5128-1115', en: 'Contact via WhatsApp · +62 851-5128-1115' },
     'Central Sulawesi': { id: 'Sulawesi Tengah', en: 'Central Sulawesi' },
     'Sulawesi Tengah, Indonesia': { id: 'Sulawesi Tengah, Indonesia', en: 'Central Sulawesi, Indonesia' },
     'Sulawesi Tengah, Indonesia Timur': { id: 'Sulawesi Tengah, Indonesia Timur', en: 'Central Sulawesi, Eastern Indonesia' },
@@ -637,9 +568,7 @@
     'Email delivery was unavailable.': { id: 'Pengiriman email belum tersedia.', en: 'Email delivery was unavailable.' },
     'Select language': { id: 'Pilih bahasa', en: 'Select language' },
     'Estimate': { id: 'Estimasi', en: 'Estimate' },
-    'Golden Coco Fiber (Coconut Fiber)': { id: 'Cocofiber Emas (Serat Kelapa)', en: 'Golden Coco Fiber (Coconut Fiber)' },
-    'Organic Coco Peat (Coir Dust)': { id: 'Coco Peat Organik (Serbuk Sabut Kelapa)', en: 'Organic Coco Peat (Coir Dust)' },
-    'Natural Rice Husk': { id: 'Sekam Padi Alami', en: 'Natural Rice Husk' },
+    'Organic Cocopeat (Coir Dust)': { id: 'Cocopeat Organik (Serbuk Sabut Kelapa)', en: 'Organic Cocopeat (Coir Dust)' },
     'Low moisture content': { id: 'Kadar air rendah', en: 'Low moisture content' },
     'Low dust percentage': { id: 'Tingkat debu minimal', en: 'Low dust percentage' },
     'High tensile strength': { id: 'Kekuatan tarik tinggi', en: 'High tensile strength' },
@@ -648,12 +577,11 @@
     'Key Features': { id: 'Fitur Utama', en: 'Key Features' },
     'Export Packaging': { id: 'Pengemasan Ekspor', en: 'Export Packaging' },
     'Primary Industrial Applications': { id: 'Aplikasi Utama', en: 'Primary Applications' },
-    'Golden Coco Fiber': { id: 'Cocofiber Emas', en: 'Golden Coco Fiber' },
     'Natural coir fiber, prepared for global industry.': { id: 'Produsen & Eksportir Serat Kelapa Premium Sulawesi Tengah', en: 'Premium Indonesian Coco Fiber & Sustainable Coconut Derivatives' },
     'Established & Registered Indonesian Export Supplier': { id: 'Terdaftar Resmi sebagai Pemasok Ekspor Indonesia', en: 'Established & Registered Indonesian Export Supplier' },
     'Sustainable & Eco-Friendly Sourcing': { id: 'Bahan Baku Ramah Lingkungan & Berkelanjutan', en: 'Sustainable & Eco-Friendly Sourcing' },
     'Strategic Agricultural Export Hub': { id: 'Pusat Komoditas Kelapa Indonesia Timur', en: 'Strategic Agricultural Export Hub' },
-    'Contact our sales export team today to receive detailed specification sheets and competitive FOB/CIF shipping quotes.': { id: 'Hubungi tim ekspor kami hari ini untuk mendapatkan lembar spesifikasi teknis dan penawaran harga FOB/CIF terbaik.', en: 'Contact our sales export team today to receive detailed specification sheets and competitive FOB/CIF shipping quotes.' },
+    'Contact our sales export team today to receive detailed specification sheets and competitive FOB shipping quotes.': { id: 'Hubungi tim ekspor kami hari ini untuk mendapatkan lembar spesifikasi teknis dan penawaran harga FOB terbaik.', en: 'Contact our sales export team today to receive detailed specification sheets and competitive FOB shipping quotes.' },
     'Full Name': { id: 'Nama Lengkap', en: 'Full Name' },
     'Company Name': { id: 'Nama Perusahaan', en: 'Company Name' },
     'Business Email': { id: 'Email Bisnis', en: 'Business Email' },
@@ -693,8 +621,6 @@
     'Lihat foto serat alami': { id: 'Lihat foto serat alami', en: 'View natural fiber photo' },
     'Lihat foto pengolahan': { id: 'Lihat foto pengolahan', en: 'View processing photo' },
     'Lihat foto cocofiber grade matras': { id: 'Lihat foto cocofiber grade matras', en: 'View mattress-grade cocofiber photo' },
-    'Open map ↗': { id: 'Buka peta ↗', en: 'Open map ↗' },
-    'Regional operating area, not an office pin': { id: 'Area operasional regional, bukan pin kantor', en: 'Regional operating area, not an office pin' },
     'Rooted in Indonesia.': { id: 'Tentang Kami', en: 'About Us' },
     'Ready for industry.': { id: 'Profil Perusahaan', en: 'Company Profile' },
     'Natural fiber, prepared with industrial needs in mind.': { id: 'Profil Perusahaan', en: 'Company Profile' },
@@ -712,16 +638,12 @@
     'Mengolah 100% bahan alami yang dapat terurai secara alami dan ramah lingkungan.': { id: 'Mengolah 100% bahan alami yang dapat terurai secara alami dan ramah lingkungan.', en: 'Utilizing 100% natural, biodegradable agricultural byproducts.' },
     'Kemitraan': { id: 'Kemitraan', en: 'Partnership' },
     'Membangun hubungan jangka panjang yang saling menguntungkan dengan buyer internasional dan kelompok tani lokal.': { id: 'Membangun hubungan jangka panjang yang saling menguntungkan dengan buyer internasional dan kelompok tani lokal.', en: 'Fostering long-term relationships with international buyers and local farming communities.' },
-    'Hydraulic Compressed Baled Cocofiber': { id: 'Cocofiber Emas (Serat Kelapa)', en: 'Golden Coco Fiber (Coconut Fiber)' },
-    'Serat sabut kelapa yang dikeringkan, disortir, lalu dipadatkan dengan mesin press hidrolik untuk memaksimalkan efisiensi muatan. Ditujukan bagi kebutuhan industri matras, otomotif, geotekstil, hortikultura, dan komposit.': { id: 'Serat alami yang diekstraksi dari sabut kelapa berkualitas asal Sulawesi Tengah. Diproses secara cermat untuk menghasilkan serat kuning keemasan yang bersih, kuat, dan panjang.', en: 'Natural fiber extracted from the fibrous husk of Central Sulawesi coconuts. Processed using modern decorticating machinery to ensure long, clean, and golden-yellow fibers.' },
-    'Hydraulic high-density baled fiber': { id: 'Serat kelapa panjang, bersih, dan kuning keemasan', en: 'Long, clean, golden-yellow coconut fiber' },
-    'Max. 15–17%': { id: 'Kadar air rendah (sesuai grade)', en: 'Low moisture content (grade-specific)' },
-    'Max. 3% – 5%': { id: 'Tingkat debu rendah', en: 'Low dust percentage' },
-    '8 – 22 cm (Sorted Mix)': { id: 'Serat panjang (sesuai grade)', en: 'Long fiber (grade-specific)' },
-    '100 – 120 kg / Hydraulic Bale (PP/Steel Strapped)': { id: 'Berat bal kustom sesuai permintaan', en: 'Custom bale weight upon request' },
-    'Decorticated, Sun-Dried, Hydraulic Pressed': { id: 'Mesin decorticator modern; bal press hidrolik', en: 'Modern decorticating machinery; hydraulic pressed bales' },
+    'Max. 15% – 17%': { id: 'Maks. 15% – 17%', en: 'Max. 15% – 17%' },
+    'Max. 3% – 5%': { id: 'Maks. 3% – 5%', en: 'Max. 3% – 5%' },
+    '8 – 22 cm (Sorted Mix)': { id: '8 – 22 cm (campur ter sortir)', en: '8 – 22 cm (Sorted Mix)' },
+    '100 – 120 kg / Hydraulic Bale (PP/Steel Strapped)': { id: '100 – 120 kg / bal hidrolik (strapping PP/baja)', en: '100 – 120 kg / Hydraulic Bale (PP/Steel Strapped)' },
+    'Decorticated, Sun-Dried, Hydraulic Pressed': { id: 'Dekortikasi, dijemur, lalu dipress hidrolik', en: 'Decorticated, Sun-Dried, Hydraulic Pressed' },
     'Serbuk sabut kelapa untuk kebutuhan buyer hortikultura dan media tanam.': { id: 'Media tanam organik alami yang dihasilkan dari proses pemisahan serat kelapa. Memiliki kemampuan menyerap dan menyimpan air yang sangat baik.', en: 'Organic growing medium produced during coconut fiber extraction, with exceptional moisture retention and aeration properties.' },
-    'Sekam padi untuk inquiry pasokan hasil pertanian.': { id: 'Kulit biji padi kering hasil penggilingan Sulawesi yang telah dibersihkan.', en: 'Cleaned husk hulls obtained from dry paddy milling in agricultural hubs across Sulawesi.' },
     'Confirm by grade': { id: 'Tingkat EC optimal', en: 'Optimal EC levels' },
     'Expansion ratio': { id: 'Daya simpan air', en: 'Water-holding capacity' },
     'Provided on inquiry': { id: 'Daya simpan air tinggi', en: 'High water-holding capacity' },
@@ -731,10 +653,8 @@
     'Bulk / container loading': { id: 'Curah / muat kontainer', en: 'Bulk / container loading' },
     'Natural golden brown': { id: 'Kuning keemasan alami', en: 'Golden-yellow' },
     'Indonesia origin': { id: 'Asal Sulawesi Tengah', en: 'Central Sulawesi origin' },
-    'Request coco peat specs ↗': { id: 'Minta spesifikasi coco peat ↗', en: 'Request coco peat specifications ↗' },
-    'Request rice husk specs ↗': { id: 'Minta spesifikasi sekam padi ↗', en: 'Request rice husk specifications ↗' },
+    'Request Cocopeat specs ↗': { id: 'Minta spesifikasi Cocopeat ↗', en: 'Request Cocopeat specifications ↗' },
     'Natural coir fiber, prepared for global industry.': { id: 'Produsen & Eksportir Serat Kelapa Premium Sulawesi Tengah', en: 'Premium Indonesian Coco Fiber & Sustainable Coconut Derivatives' },
-    'Pemasok dan eksportir serat sabut kelapa langsung dari Indonesia. Cocofiber tersortir dengan kadar air terkontrol dan kemasan bal press untuk kebutuhan matras, geotekstil, sikat, hortikultura, serta komposit alami.': { id: 'Memasok bahan baku pertanian berkualitas tinggi langsung dari Indonesia Timur ke pasar global dengan jaminan standar ekspor, rantai pasok berkelanjutan, dan pelayanan terpercaya.', en: 'Exporting high-grade agricultural raw materials directly from Central Sulawesi to global markets with guaranteed quality, fair trade, and reliable supply chains.' },
     'Request Export Quote': { id: 'Minta Penawaran Harga', en: 'Request a Quote' },
     'Explore Cocofiber': { id: 'Lihat Katalog Produk', en: 'Explore Products' },
     'Quality control': { id: 'Bahan Baku Berkualitas', en: 'Superior Raw Material' },
@@ -746,16 +666,12 @@
     'Export support': { id: 'Pengiriman Tepat Waktu', en: 'Global Shipping Reliability' },
     'Dukungan spesifikasi dan koordinasi dokumen ekspor untuk buyer B2B.': { id: 'Komunikasi responsif dan kepastian jadwal kontainer untuk buyer internasional.', en: 'On-time container shipping and responsive communication for international buyers.' },
     'Natural coir fiber, prepared for global industry.': { id: 'Produsen & Eksportir Serat Kelapa Premium Sulawesi Tengah', en: 'Premium Indonesian Coco Fiber & Sustainable Coconut Derivatives' },
-    'Three export commodities.': { id: 'Ringkasan Produk Unggulan', en: 'Featured Products Teaser' },
-    'Cocofiber': { id: 'Cocofiber Emas', en: 'Golden Coco Fiber' },
-    'Coco peat': { id: 'Coco Peat Organik', en: 'Organic Coco Peat' },
-    'Rice husk': { id: 'Sekam Padi Alami', en: 'Natural Rice Husk' },
+    'Cocopeat': { id: 'Cocopeat Organik', en: 'Organic Cocopeat' },
     'Serat sabut kelapa': { id: 'Serat alam fleksibel dan kuat untuk bahan kasur, jok otomotif, dan sabut pengendali erosi.', en: 'High-tensile natural fiber for mattresses, automotive seating, and erosion-control mats.' },
     'Serbuk sabut kelapa': { id: 'Media tanam berkualitas dengan daya serap air tinggi untuk hortikultura dan rumah kaca.', en: 'High water-retention growing medium for horticulture, commercial greenhouses, and soil conditioning.' },
-    'Sekam padi': { id: 'Produk sampingan pertanian ramah lingkungan untuk bahan bakar industri dan alas kandang unggas.', en: 'Eco-friendly agricultural byproduct for industrial fuel, poultry bedding, and silica extraction.' },
     'Planning your next agricultural supply?': { id: 'Siap Mengimpor Cocofiber Berkualitas dari Indonesia?', en: 'Ready to Source Premium Coco Fiber from Indonesia?' },
     'Request a quotation': { id: 'Hubungi Tim Sales via WhatsApp', en: 'Contact Sales via WhatsApp' },
-    'Contact our sales export team today to receive detailed specification sheets and competitive FOB/CIF shipping quotes.': { id: 'Hubungi tim ekspor kami hari ini untuk mendapatkan lembar spesifikasi teknis dan penawaran harga FOB/CIF terbaik.', en: 'Contact our sales export team today to receive detailed specification sheets and competitive FOB/CIF shipping quotes.' },
+    'Contact our sales export team today to receive detailed specification sheets and competitive FOB shipping quotes.': { id: 'Hubungi tim ekspor kami hari ini untuk mendapatkan lembar spesifikasi teknis dan penawaran harga FOB terbaik.', en: 'Contact our sales export team today to receive detailed specification sheets and competitive FOB shipping quotes.' },
     'Rooted in Indonesia.': { id: 'Tentang Kami', en: 'About Us' },
     'Ready for industry.': { id: 'Profil Perusahaan', en: 'Company Profile' },
     'Natural fiber, prepared with industrial needs in mind.': { id: 'Profil Perusahaan', en: 'Company Profile' },
@@ -773,17 +689,13 @@
     'Mengolah 100% bahan alami yang dapat terurai secara alami dan ramah lingkungan.': { id: 'Mengolah 100% bahan alami yang dapat terurai secara alami dan ramah lingkungan.', en: 'Utilizing 100% natural, biodegradable agricultural byproducts.' },
     'Kemitraan': { id: 'Kemitraan', en: 'Partnership' },
     'Membangun hubungan jangka panjang yang saling menguntungkan dengan buyer internasional dan kelompok tani lokal.': { id: 'Membangun hubungan jangka panjang yang saling menguntungkan dengan buyer internasional dan kelompok tani lokal.', en: 'Fostering long-term relationships with international buyers and local farming communities.' },
-    'Golden Coco Fiber (Coconut Fiber)': { id: 'Cocofiber Emas (Serat Kelapa)', en: 'Golden Coco Fiber (Coconut Fiber)' },
-    'Natural fiber extracted from the fibrous husk of Central Sulawesi coconuts. Processed using modern decorticating machinery to ensure long, clean, and golden-yellow fibers.': { id: 'Serat alami yang diestraksi dari sabut kelapa berkualitas asal Sulawesi Tengah. Diproses secara cermat untuk menghasilkan serat berwarna kuning keemasan yang bersih, kuat, dan panjang.', en: 'Natural fiber extracted from the fibrous husk of Central Sulawesi coconuts. Processed using modern decorticating machinery to ensure long, clean, and golden-yellow fibers.' },
     'High water-retention growing medium for horticulture, commercial greenhouses, and soil conditioning.': { id: 'Media tanam berkualitas dengan daya serap air tinggi untuk hortikultura, rumah kaca, dan perbaikan tanah.', en: 'High water-retention growing medium ideal for horticulture, commercial greenhouses, and soil conditioning.' },
     'Eco-friendly agricultural byproduct for industrial fuel, poultry bedding, and silica extraction.': { id: 'Produk sampingan pertanian ramah lingkungan untuk bahan bakar industri, alas kandang unggas, dan ekstraksi silika.', en: 'Eco-friendly agricultural byproduct for industrial fuel, poultry bedding, and silica extraction.' },
-    'Long, clean, golden-yellow coconut fiber': { id: 'Serat kelapa panjang, bersih, dan kuning keemasan', en: 'Long, clean, golden-yellow coconut fiber' },
     'Low moisture content (grade-specific)': { id: 'Kadar air rendah (sesuai grade)', en: 'Low moisture content (grade-specific)' },
     'Custom bale weight upon request': { id: 'Berat bal kustom sesuai permintaan', en: 'Custom bale weight upon request' },
     'Modern decorticating machinery; hydraulic pressed bales': { id: 'Mesin decorticator modern; bal press hidrolik', en: 'Modern decorticating machinery; hydraulic pressed bales' },
     'Coconut fiber mats': { id: 'Matras serat kelapa', en: 'Coconut fiber mats' },
     'Erosion control netting': { id: 'Jaring pengendali erosi', en: 'Erosion control netting' },
-    'Acoustic insulation panels': { id: 'Panel insulasi akustik', en: 'Acoustic insulation panels' },
     'High water-holding capacity': { id: 'Daya simpan air tinggi', en: 'High water-holding capacity' },
     'Optimal EC levels': { id: 'Tingkat EC optimal', en: 'Optimal EC levels' },
     'Neutral pH range': { id: 'Rentang pH netral', en: 'Neutral pH range' },
@@ -793,14 +705,6 @@
     'Potting mixes': { id: 'Campuran media tanam', en: 'Potting mixes' },
     'Nursery bedding': { id: 'Media pembibitan', en: 'Nursery bedding' },
     'High-density blocks / briquettes or bulk bags': { id: 'Blok padat (briket) atau karung curah', en: 'High-density blocks/briquettes or bulk bags' },
-    'Dry material': { id: 'Bahan kering', en: 'Dry material' },
-    'High silica content': { id: 'Kandungan silika tinggi', en: 'High silica content' },
-    'Excellent thermal properties': { id: 'Sifat termal sangat baik', en: 'Excellent thermal properties' },
-    'Biomass industrial fuel': { id: 'Bahan bakar biomassa industri', en: 'Biomass industrial fuel' },
-    'Poultry bedding': { id: 'Alas kandang unggas', en: 'Poultry bedding' },
-    'Soil aeration additive': { id: 'Bahan tambahan aerasi tanah', en: 'Soil aeration additive' },
-    'Ash production': { id: 'Produksi abu', en: 'Ash production' },
-    'Pressed bags or woven polypropylene sacks': { id: 'Karung pres atau karung anyaman polypropylene', en: 'Pressed bags or woven polypropylene sacks' },
     'Isi formulir ini lalu teruskan inquiry melalui WhatsApp. Pengiriman email memerlukan endpoint perusahaan.': { id: 'Isi formulir ini lalu teruskan inquiry melalui WhatsApp. Pengiriman email memerlukan endpoint perusahaan.', en: 'Complete the form, then continue via WhatsApp to send your inquiry. Email delivery requires a company endpoint.' },
     'Country / destination port *': { id: 'Negara Tujuan *', en: 'Country of Destination *' },
     'Phone / WhatsApp Number': { id: 'Nomor HP / WhatsApp', en: 'Phone / WhatsApp Number' },
@@ -822,15 +726,11 @@
     '@ptmultiagrosulawesi (Instagram)': { id: '@ptmultiagrosulawesi (Instagram)', en: '@ptmultiagrosulawesi (Instagram)' },
     'Prepare email inquiry draft': { id: 'Siapkan Draf Email Penawaran', en: 'Prepare Email Inquiry Draft' },
     'Add the recipient address before sending; no company email was provided.': { id: 'Tambahkan alamat penerima sebelum mengirim; alamat email perusahaan belum tersedia.', en: 'Add the recipient address before sending; no company email was provided.' },
-    'Golden Coco Fiber': { id: 'Cocofiber Emas', en: 'Golden Coco Fiber' },
-    'Golden Coco Fiber (Coconut Fiber)': { id: 'Cocofiber Emas (Serat Kelapa)', en: 'Golden Coco Fiber (Coconut Fiber)' },
-    'Long, clean, golden-yellow coconut fiber': { id: 'Serat kelapa panjang, bersih, dan kuning keemasan', en: 'Long, clean, golden-yellow coconut fiber' },
     'Low moisture content (grade-specific)': { id: 'Kadar air rendah (sesuai grade)', en: 'Low moisture content (grade-specific)' },
     'Custom bale weight upon request': { id: 'Berat bal kustom sesuai permintaan', en: 'Custom bale weight upon request' },
     'Modern decorticating machinery; hydraulic pressed bales': { id: 'Mesin decorticator modern; bal press hidrolik', en: 'Modern decorticating machinery; hydraulic pressed bales' },
     'Coconut fiber mats': { id: 'Matras serat kelapa', en: 'Coconut fiber mats' },
     'Erosion control netting': { id: 'Jaring pengendali erosi', en: 'Erosion control netting' },
-    'Acoustic insulation panels': { id: 'Panel insulasi akustik', en: 'Acoustic insulation panels' },
     'High water-holding capacity': { id: 'Daya simpan air tinggi', en: 'High water-holding capacity' },
     'Optimal EC levels': { id: 'Tingkat EC optimal', en: 'Optimal EC levels' },
     'Neutral pH range': { id: 'Rentang pH netral', en: 'Neutral pH range' },
@@ -840,14 +740,6 @@
     'Potting mixes': { id: 'Campuran media tanam', en: 'Potting mixes' },
     'Nursery bedding': { id: 'Media pembibitan', en: 'Nursery bedding' },
     'High-density blocks / briquettes or bulk bags': { id: 'Blok padat (briket) atau karung curah', en: 'High-density blocks/briquettes or bulk bags' },
-    'Dry material': { id: 'Bahan kering', en: 'Dry material' },
-    'High silica content': { id: 'Kandungan silika tinggi', en: 'High silica content' },
-    'Excellent thermal properties': { id: 'Sifat termal sangat baik', en: 'Excellent thermal properties' },
-    'Biomass industrial fuel': { id: 'Bahan bakar biomassa industri', en: 'Biomass industrial fuel' },
-    'Poultry bedding': { id: 'Alas kandang unggas', en: 'Poultry bedding' },
-    'Soil aeration additive': { id: 'Bahan tambahan aerasi tanah', en: 'Soil aeration additive' },
-    'Ash production': { id: 'Produksi abu', en: 'Ash production' },
-    'Pressed bags or woven polypropylene sacks': { id: 'Karung pres atau karung anyaman polypropylene', en: 'Pressed bags or woven polypropylene sacks' },
     'Full Name': { id: 'Nama Lengkap', en: 'Full Name' },
     'Company Name': { id: 'Nama Perusahaan', en: 'Company Name' },
     'Business Email': { id: 'Email Bisnis', en: 'Business Email' },
@@ -955,14 +847,14 @@
     return template.innerHTML;
   }
 
-  function whatsappUrl(message) {
-    return `https://wa.me/${DATA.company.whatsappDigits}?text=${encodeURIComponent(message)}`;
+  function whatsappUrl(message, digits = DATA.company.whatsappDigits) {
+    return `https://wa.me/${digits}?text=${encodeURIComponent(message)}`;
   }
 
   function whatsappMessageTemplate(locale = currentLocale) {
     return locale === 'id'
-      ? 'Halo tim PT Multi Agro Sulawesi, saya tertarik untuk mempelajari produk Cocofiber / Coco Peat Anda. Mohon informasi lembar spesifikasi dan harga pengiriman.'
-      : 'Hello PT Multi Agro Sulawesi team, I am interested in importing your Coco Fiber / Coco Peat products. Please provide me with product specs and shipping rates.';
+      ? 'Halo tim PT Multi Agro Sulawesi, saya tertarik untuk mempelajari produk Cocofiber / Cocopeat Anda. Mohon informasi lembar spesifikasi dan harga pengiriman.'
+      : 'Hello PT Multi Agro Sulawesi team, I am interested in importing your Cocofiber / Cocopeat products. Please provide me with product specs and shipping rates.';
   }
 
   function initWhatsAppLinks() {
@@ -981,61 +873,58 @@
     if (document.body.dataset.page === 'contact') {
       const profileLink = qsa('main aside a').find((link) => link.href.includes('go4worldbusiness.com'));
       if (profileLink && !profileLink.parentElement.querySelector('[data-whatsapp-link]')) {
-        const cta = document.createElement('a');
-        cta.dataset.whatsappLink = '';
-        cta.className = 'mt-3 flex items-center justify-center gap-2 bg-leaf-green px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#245b34]';
-        cta.textContent = localizeText('Contact via WhatsApp · +62 851-5128-1115');
-        profileLink.after(cta);
+        const numbers = [
+          { digits: DATA.company.whatsappDigits, label: DATA.company.whatsapp },
+          { digits: DATA.company.whatsappAltDigits, label: DATA.company.whatsappAlt }
+        ];
+        let anchor = profileLink;
+        numbers.forEach((entry) => {
+          const cta = document.createElement('a');
+          cta.dataset.whatsappLink = '';
+          cta.dataset.whatsappNumber = entry.digits;
+          cta.className = 'mt-3 flex items-center justify-center gap-2 bg-leaf-green px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#245b34]';
+          cta.textContent = `${localizeText('Contact via WhatsApp')} · ${entry.label}`;
+          anchor.after(cta);
+          anchor = cta;
+        });
       }
     }
 
     qsa('[data-whatsapp-link]').forEach((link) => {
-      link.href = whatsappUrl(defaultMessage);
+      const digits = link.dataset.whatsappNumber || DATA.company.whatsappDigits;
+      link.href = whatsappUrl(defaultMessage, digits);
       link.target = '_blank';
       link.rel = 'noopener noreferrer';
     });
 
-    const floatingLink = qs('.whatsapp-float') || document.createElement('a');
-    floatingLink.className = 'whatsapp-float';
-    floatingLink.href = whatsappUrl(defaultMessage);
-    floatingLink.target = '_blank';
-    floatingLink.rel = 'noopener noreferrer';
-    floatingLink.setAttribute('aria-label', localizeText('Contact via WhatsApp'));
-    const icon = floatingLink.querySelector('svg')?.outerHTML || '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.52 3.48A11.83 11.83 0 0 0 12.08 0C5.5 0 .15 5.34.15 11.92c0 2.1.55 4.15 1.6 5.96L.05 24l6.27-1.64a11.9 11.9 0 0 0 5.76 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.49-8.43ZM12.09 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.72.98.99-3.63-.23-.37a9.84 9.84 0 0 1-1.51-5.27c0-5.46 4.45-9.91 9.92-9.91 2.64 0 5.12 1.03 6.99 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.45 9.9-9.94 9.9Zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.47-2.4-1.48-.89-.8-1.49-1.78-1.66-2.08-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.03-.53-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.38-.27.3-1.04 1.02-1.04 2.48s1.07 2.87 1.22 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.18-1.42-.08-.13-.28-.2-.58-.35Z"/></svg>';
-    floatingLink.innerHTML = `${icon}<span>${localizeText('Chat via WhatsApp')}</span>`;
-    if (!floatingLink.isConnected) document.body.append(floatingLink);
+    const icon = qs('.whatsapp-float svg')?.outerHTML || '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.52 3.48A11.83 11.83 0 0 0 12.08 0C5.5 0 .15 5.34.15 11.92c0 2.1.55 4.15 1.6 5.96L.05 24l6.27-1.64a11.9 11.9 0 0 0 5.76 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.49-8.43ZM12.09 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.72.98.99-3.63-.23-.37a9.84 9.84 0 0 1-1.51-5.27c0-5.46 4.45-9.91 9.92-9.91 2.64 0 5.12 1.03 6.99 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.45 9.9-9.94 9.9Zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.47-2.4-1.48-.89-.8-1.49-1.78-1.66-2.08-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.03-.53-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.38-.27.3-1.04 1.02-1.04 2.48s1.07 2.87 1.22 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.18-1.42-.08-.13-.28-.2-.58-.35Z"/></svg>';
+    const floatingNumbers = [{ digits: DATA.company.whatsappDigits, label: DATA.company.whatsapp }];
+    qsa('.whatsapp-float').forEach((node) => node.remove());
+    floatingNumbers.forEach((entry) => {
+      const floatingLink = document.createElement('a');
+      floatingLink.className = 'whatsapp-float';
+      floatingLink.href = whatsappUrl(defaultMessage, entry.digits);
+      floatingLink.target = '_blank';
+      floatingLink.rel = 'noopener noreferrer';
+      floatingLink.title = entry.label;
+      floatingLink.setAttribute('aria-label', `${localizeText('Contact via WhatsApp')} ${entry.label}`);
+      floatingLink.innerHTML = `${icon}<span>${localizeText('Chat via WhatsApp')}</span>`;
+      document.body.append(floatingLink);
+    });
     initContactExtras();
-  }
-
-  function initContactMap() {
-    if (document.body.dataset.page !== 'contact') return;
-    const aside = qs('main aside');
-    if (!aside) return;
-
-    const map = document.createElement('div');
-    map.className = 'mt-6 overflow-hidden border border-[#E5DACB] bg-white';
-    map.innerHTML = localizeMarkup(`
-      <iframe title="Map of Central Sulawesi, Indonesia" class="h-56 w-full border-0" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=119.2%2C-3.1%2C124.2%2C1.5&amp;layer=mapnik&amp;marker=-1.0%2C120.5" referrerpolicy="no-referrer-when-downgrade"></iframe>
-      <div class="p-3"><strong class="block text-xs text-espresso-950">Sulawesi Tengah, Indonesia</strong><span class="text-[10px] text-[#5A4A3F]">Regional operating area, not an office pin</span></div>
-    `);
-    const mapFrame = map.querySelector('iframe');
-    if (mapFrame) {
-      mapFrame.width = '640';
-      mapFrame.height = '320';
-    }
-    aside.append(map);
   }
 
   function initContactExtras() {
     if (document.body.dataset.page !== 'contact') return;
     const aside = qs('main aside');
-    const whatsappLink = qs('[data-whatsapp-link]', aside);
+    const whatsappLinks = qsa('[data-whatsapp-link]', aside);
+    const whatsappLink = whatsappLinks[whatsappLinks.length - 1];
     if (!aside || !whatsappLink) return;
 
     const phoneLabel = qsa('span', aside).find((element) => element.textContent.trim() === localizeText('Public telephone'));
     if (phoneLabel?.nextElementSibling) {
       phoneLabel.textContent = localizeText('Official WhatsApp');
-      phoneLabel.nextElementSibling.textContent = DATA.company.whatsapp;
+      phoneLabel.nextElementSibling.textContent = `${DATA.company.whatsapp} / ${DATA.company.whatsappAlt}`;
     }
     const contactNote = qsa('p', aside).find((element) => /nomor telepon tidak dipublikasikan|telephone is not listed/i.test(element.textContent));
     if (contactNote) contactNote.textContent = localizeText('Official WhatsApp is available for direct communication. Formal inquiries can also be sent through the go4WorldBusiness profile.');
@@ -1073,13 +962,11 @@
       ? 'Permintaan Penawaran Komoditas Ekspor - PT Multi Agro Sulawesi'
       : 'Trade Inquiry: Agricultural Commodity Import - PT Multi Agro Sulawesi';
     const body = currentLocale === 'id'
-      ? 'Kepada Tim Sales Ekspor,\n\nMelalui email ini, kami ingin mengajukan permintaan penawaran produk komoditas pertanian dari PT Multi Agro Sulawesi. Mohon kirimkan katalog resmi serta penawaran harga FOB/CIF sesuai rincian berikut:\n\nKami menantikan konfirmasi dan balasan dari tim Anda.\n\nHormat kami,\nNama Anda\nPerusahaan\nNegara'
-      : 'Dear Export Sales Team,\n\nI am writing to inquire about sourcing coconut fiber / agricultural derivatives from PT Multi Agro Sulawesi. Please send us your official catalog and best FOB/CIF quotation based on the details below:\n\nWe look forward to receiving your prompt response.\n\nBest regards,\nYour Name\nYour Company Name\nCountry';
-    emailLink.href = `mailto:?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      ? 'Kepada Tim Sales Ekspor,\n\nMelalui email ini, kami ingin mengajukan permintaan penawaran produk komoditas pertanian dari PT Multi Agro Sulawesi. Mohon kirimkan katalog resmi serta penawaran harga FOB sesuai rincian berikut:\n\nKami menantikan konfirmasi dan balasan dari tim Anda.\n\nHormat kami,\nNama Anda\nPerusahaan\nNegara'
+      : 'Dear Export Sales Team,\n\nI am writing to inquire about sourcing coconut fiber / agricultural derivatives from PT Multi Agro Sulawesi. Please send us your official catalog and best FOB quotation based on the details below:\n\nWe look forward to receiving your prompt response.\n\nBest regards,\nYour Name\nYour Company Name\nCountry';
+    emailLink.href = `mailto:${DATA.company.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     emailLink.textContent = currentLocale === 'id' ? 'Siapkan Draf Email Penawaran' : 'Prepare Email Inquiry Draft';
-    emailLink.title = currentLocale === 'id'
-      ? 'Tambahkan alamat penerima; alamat email perusahaan belum tersedia.'
-      : 'Add the recipient address; no company email was provided.';
+    emailLink.title = DATA.company.email;
 
     if (!qs('#buyer-trade-assurance')) {
       const rfqSection = qs('#rfq-form')?.closest('section');
@@ -1175,19 +1062,14 @@
     const loadOutput = qs('#load-estimate');
     const baleOutput = qs('#bale-estimate');
     const quoteLink = qs('#load-quote-link');
-    const featuredGrade = DATA.products.find((product) => product.id === 'cf-raw-golden') || DATA.products[0];
-    const capacity = {
-      '20ft': featuredGrade.containerLoad['20ft'],
-      '40hc': featuredGrade.containerLoad['40hc']
-    };
+    const featuredGrade = DATA.products.find((product) => product.id === 'cf-baled-std') || DATA.products[0];
+    const capacity = featuredGrade.containerLoad['40hc'];
 
     function updateEstimate() {
-      const type = qs('input[name="load-container"]:checked', estimator)?.value || '40hc';
       const weightKg = Number(weightSlider?.value) || 100;
-      const load = capacity[type];
-      const bales = Math.floor(load.bales * (featuredGrade.baleAvgKg / weightKg));
+      const bales = Math.floor(capacity.bales * (featuredGrade.baleAvgKg / weightKg));
       const totalMt = (bales * weightKg) / 1000;
-      const containerLabel = type === '40hc' ? '40ft HC' : '20ft';
+      const containerLabel = '40ft HC';
       const volume = currentLocale === 'id'
         ? `1 x ${containerLabel} (estimasi ${totalMt.toFixed(1)} MT / ${bales} bal @ ${weightKg} kg)`
         : `1 x ${containerLabel} (estimate ${totalMt.toFixed(1)} MT / ${bales} bales @ ${weightKg} kg)`;
@@ -1322,7 +1204,7 @@
               </span>
             </div>
             <div class="absolute bottom-3 left-3.5 right-3.5 flex items-center justify-between text-xs text-ivory-100">
-              <span class="font-medium">Origin: ${escapeHtml(product.specs.origin.split('(')[0].trim())}</span>
+              <span class="font-medium">${escapeHtml(product.specs.origin.split('(')[0].trim())}</span>
               <span class="text-gold-400 font-semibold">HS ${escapeHtml(product.specs.hsCode)}</span>
             </div>
           </div>
@@ -1431,10 +1313,6 @@
           </div>
           <div class="rounded-xl bg-espresso-950 text-white p-4 space-y-2 text-xs">
             <span class="text-gold-400 font-bold uppercase tracking-wider block">Container Loadability</span>
-            <div class="flex justify-between border-b border-white/10 pb-1.5">
-              <span class="text-ivory-200/80">20ft Standard Container</span>
-              <strong class="text-white">~${product.containerLoad['20ft'].mt} MT (${product.containerLoad['20ft'].bales} units)</strong>
-            </div>
             <div class="flex justify-between">
               <span class="text-ivory-200/80">40ft High Cube (HC)</span>
               <strong class="text-gold-400">~${product.containerLoad['40hc'].mt} MT (${product.containerLoad['40hc'].bales} units)</strong>
@@ -1676,7 +1554,7 @@
       const resLeadtime = qs('#calc-res-leadtime');
 
       resGrade.textContent = localizeText(product.shortName);
-      resBaleWeight.textContent = `\u00b1${product.baleAvgKg} kg / ${product.category === 'curled' ? (currentLocale === 'id' ? 'gulungan' : 'coil') : (currentLocale === 'id' ? 'bal' : 'bale')}`;
+      resBaleWeight.textContent = `\u00b1${product.baleAvgKg} kg / ${currentLocale === 'id' ? 'bal' : 'bale'}`;
 
       let totalMt = 0;
       let totalBales = 0;
@@ -1686,16 +1564,15 @@
       let leadTimeText = '';
 
       if (state.calcMode === 'container') {
-        const cType = qs('input[name="container-type"]:checked')?.value || '40hc';
         const qty = Number(qtySlider.value) || 1;
         qtyLabel.textContent = currentLocale === 'id' ? `${qty} kontainer` : `${qty} containers`;
 
-        const specLoad = product.containerLoad[cType];
+        const specLoad = product.containerLoad['40hc'];
         totalMt = specLoad.mt * qty;
         totalBales = specLoad.bales * qty;
-        badgeText = cType === '40hc' ? '40ft HC' : '20ft Std';
-        containerText = `${qty} x ${cType === '40hc' ? '40ft High Cube' : (currentLocale === 'id' ? 'kontainer standar 20ft' : '20ft Standard')}`;
-        utilizationText = cType === '40hc' ? (currentLocale === 'id' ? '95% \u2013 98% kapasitas muat' : '95% \u2013 98% max load') : (currentLocale === 'id' ? '90% \u2013 94% kapasitas muat' : '90% \u2013 94% max load');
+        badgeText = '40ft HC';
+        containerText = `${qty} x 40ft High Cube`;
+        utilizationText = currentLocale === 'id' ? '95% \u2013 98% kapasitas muat' : '95% \u2013 98% max load';
         leadTimeText = qty <= 2 ? (currentLocale === 'id' ? '10 \u2013 15 hari kerja' : '10 \u2013 15 business days') : qty <= 5 ? (currentLocale === 'id' ? '18 \u2013 24 hari kerja' : '18 \u2013 24 business days') : (currentLocale === 'id' ? '25 \u2013 35 hari kerja' : '25 \u2013 35 business days');
       } else {
         const unit = unitSelect.value;
@@ -1709,14 +1586,13 @@
           totalMt = (totalBales * product.baleAvgKg) / 1000;
         }
 
-        const cap20 = product.containerLoad['20ft'].mt;
         const cap40 = product.containerLoad['40hc'].mt;
 
-        if (totalMt <= cap20) {
-          const pct = Math.min(100, Math.round((totalMt / cap20) * 100));
-          badgeText = currentLocale === 'id' ? '20ft cocok' : '20ft fit';
-          containerText = currentLocale === 'id' ? '1 x kontainer standar 20ft' : '1 x 20ft Standard';
-          utilizationText = currentLocale === 'id' ? `${pct}% kapasitas 20ft` : `${pct}% of 20ft capacity`;
+        if (totalMt <= cap40) {
+          const pct = Math.min(100, Math.round((totalMt / cap40) * 100));
+          badgeText = '40ft HC';
+          containerText = '1 x 40ft High Cube';
+          utilizationText = currentLocale === 'id' ? `${pct}% kapasitas 40ft HC` : `${pct}% of 40ft HC capacity`;
           leadTimeText = currentLocale === 'id' ? '10 – 14 hari kerja' : '10 – 14 business days';
         } else {
           const count40 = Math.ceil(totalMt / cap40);
@@ -1728,7 +1604,7 @@
         }
       }
 
-      const unitLabel = product.category === 'curled' ? (currentLocale === 'id' ? 'gulungan' : 'coils') : (currentLocale === 'id' ? 'bal' : 'bales');
+      const unitLabel = currentLocale === 'id' ? 'bal' : 'bales';
       resBadge.textContent = badgeText;
       resMt.textContent = `${formatNumber(totalMt, 1)} MT`;
       resKg.textContent = `${formatInt(totalMt * 1000)} ${currentLocale === 'id' ? 'kg bersih' : 'kg net'}`;
@@ -1738,7 +1614,7 @@
       resLeadtime.textContent = leadTimeText;
 
       lastEstimateVolume = `${containerText} (\u00b1${formatNumber(totalMt, 1)} MT / ${formatInt(totalBales)} ${unitLabel})`;
-      lastEstimateSummary = currentLocale === 'id' ? `Estimasi kebutuhan: ${product.name}, volume ${lastEstimateVolume}, utilisasi ${utilizationText}. Mohon penawaran FOB/CIF dan jadwal kapal terdekat.` : `Calculator estimate: ${product.name}, volume ${lastEstimateVolume}, utilization ${utilizationText}. Please provide your best FOB/CIF quotation and nearest shipping schedule.`;
+      lastEstimateSummary = currentLocale === 'id' ? `Estimasi kebutuhan: ${product.name}, volume ${lastEstimateVolume}, utilisasi ${utilizationText}. Mohon penawaran FOB dan jadwal kapal terdekat.` : `Calculator estimate: ${product.name}, volume ${lastEstimateVolume}, utilization ${utilizationText}. Please provide your best FOB quotation and nearest shipping schedule.`;
     }
 
     modeButtons.forEach((btn) => {
@@ -1838,15 +1714,15 @@
 
     container.innerHTML = localizeMarkup(DATA.faqs
       .map(
-        (faq, idx) => `
+        (faq) => `
       <div
         class="faq-item rounded-2xl border border-ivory-200 bg-ivory-50/70"
-        data-open="${idx === 0 ? 'true' : 'false'}"
+        data-open="false"
       >
         <button
           type="button"
           class="faq-trigger w-full flex items-center justify-between gap-4 px-6 py-5 text-left"
-          aria-expanded="${idx === 0 ? 'true' : 'false'}"
+          aria-expanded="false"
         >
           <span class="font-display text-base sm:text-lg font-bold text-espresso-950">
             ${escapeHtml(currentLocale === 'id' ? faq.question : faq.questionEn || faq.question)}
@@ -2081,7 +1957,6 @@
     initFaqAccordion();
     initRfqForm();
     initRfqQuery();
-    initContactMap();
     initWhatsAppLinks();
   });
 })();
