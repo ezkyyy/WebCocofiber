@@ -2224,19 +2224,13 @@
       .forEach((el) => el.classList.add('cf-cursor-card'));
 
     scope
-      .querySelectorAll('main figure.overflow-hidden, .product-card .relative.h-52.overflow-hidden')
+      .querySelectorAll('main figure.overflow-hidden, .product-card .relative.h-52.overflow-hidden, main .product-thumbnail')
       .forEach((el) => el.classList.add('cf-cursor-media'));
 
     const productMainImg = scope.querySelector('#product-main-image');
     if (productMainImg?.parentElement?.classList.contains('overflow-hidden')) {
       productMainImg.parentElement.classList.add('cf-cursor-media');
     }
-
-    scope.querySelectorAll('main img[src*="processing-cocofiber"]').forEach((img) => {
-      if (img.parentElement?.classList.contains('overflow-hidden')) {
-        img.parentElement.classList.add('cf-cursor-media');
-      }
-    });
 
     scope.querySelectorAll('button:not(:disabled), a.whatsapp-float, main a.bg-gold-500, main a.bg-espresso-950, header a.bg-gold-500, main a[class*="border-white/"]').forEach((btn) => {
       if (btn.classList.contains('honeypot')) return;
