@@ -921,11 +921,6 @@
     const whatsappLink = whatsappLinks[whatsappLinks.length - 1];
     if (!aside || !whatsappLink) return;
 
-    const phoneLabel = qsa('span', aside).find((element) => element.textContent.trim() === localizeText('Public telephone'));
-    if (phoneLabel?.nextElementSibling) {
-      phoneLabel.textContent = localizeText('Official WhatsApp');
-      phoneLabel.nextElementSibling.textContent = `${DATA.company.whatsapp} / ${DATA.company.whatsappAlt}`;
-    }
     const contactNote = qsa('p', aside).find((element) => /nomor telepon tidak dipublikasikan|telephone is not listed/i.test(element.textContent));
     if (contactNote) contactNote.textContent = localizeText('Official WhatsApp is available for direct communication. Formal inquiries can also be sent through the go4WorldBusiness profile.');
 
